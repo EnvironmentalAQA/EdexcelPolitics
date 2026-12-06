@@ -1,0 +1,5905 @@
+[
+ {
+  "unit": "6GP01",
+  "series": "JUN09",
+  "qp": "LEG-6GP01-QP-JUN09.pdf",
+  "ms": "LEG-6GP01-MS-JUN09.pdf",
+  "ins": null,
+  "total": 160,
+  "items": [
+   {
+    "id": "L-6GP01-JUN09-01",
+    "q": 1,
+    "marks": 40,
+    "stem": "",
+    "subs": [
+     {
+      "part": "a",
+      "marks": 5,
+      "text": "What is meant by pluralism?"
+     },
+     {
+      "part": "b",
+      "marks": 10,
+      "text": "Why is it sometimes difficult to distinguish between pressure groups and political parties?"
+     },
+     {
+      "part": "c",
+      "marks": 25,
+      "text": "To what extent have pressure groups become more important in recent years?"
+     }
+    ],
+    "shared": false,
+    "page": 2,
+    "pages": [
+     2
+    ],
+    "img": "L-6GP01-JUN09-01.png",
+    "size": [
+     1164,
+     252
+    ],
+    "ms_page": 3,
+    "ms_img": "L-6GP01-JUN09-01-ms.png",
+    "ms_size": [
+     689,
+     1397
+    ]
+   },
+   {
+    "id": "L-6GP01-JUN09-02",
+    "q": 2,
+    "marks": 40,
+    "stem": "",
+    "subs": [
+     {
+      "part": "a",
+      "marks": 5,
+      "text": "Define liberal democracy."
+     },
+     {
+      "part": "b",
+      "marks": 10,
+      "text": "Explain the main features of the UK’s democratic system."
+     },
+     {
+      "part": "c",
+      "marks": 25,
+      "text": "To what extent is there a ‘democratic deficit’ in the UK?"
+     }
+    ],
+    "shared": false,
+    "page": 2,
+    "pages": [
+     2
+    ],
+    "img": "L-6GP01-JUN09-02.png",
+    "size": [
+     1164,
+     232
+    ],
+    "ms_page": 5,
+    "ms_img": "L-6GP01-JUN09-02-ms.png",
+    "ms_size": [
+     689,
+     3038
+    ]
+   },
+   {
+    "id": "L-6GP01-JUN09-03",
+    "q": 3,
+    "marks": 40,
+    "stem": "",
+    "subs": [
+     {
+      "part": "a",
+      "marks": 5,
+      "text": "What is the doctrine of the mandate?"
+     },
+     {
+      "part": "b",
+      "marks": 10,
+      "text": "Explain the workings of three electoral systems used in the UK."
+     },
+     {
+      "part": "c",
+      "marks": 25,
+      "text": "Assess the advantages of the ‘first past the post’ electoral system."
+     }
+    ],
+    "shared": false,
+    "page": 2,
+    "pages": [
+     2
+    ],
+    "img": "L-6GP01-JUN09-03.png",
+    "size": [
+     1164,
+     232
+    ],
+    "ms_page": 10,
+    "ms_img": "L-6GP01-JUN09-03-ms.png",
+    "ms_size": [
+     689,
+     4805
+    ]
+   },
+   {
+    "id": "L-6GP01-JUN09-04",
+    "q": 4,
+    "marks": 40,
+    "stem": "",
+    "subs": [
+     {
+      "part": "a",
+      "marks": 5,
+      "text": "Outline two functions of a political party."
+     },
+     {
+      "part": "b",
+      "marks": 10,
+      "text": "In what ways has the Conservative Party distanced itself from Thatcherism?"
+     },
+     {
+      "part": "c",
+      "marks": 25,
+      "text": "To what extent is the Labour Party still committed to its traditional principles?"
+     }
+    ],
+    "shared": false,
+    "page": 2,
+    "pages": [
+     2
+    ],
+    "img": "L-6GP01-JUN09-04.png",
+    "size": [
+     1164,
+     225
+    ],
+    "ms_page": 18,
+    "ms_img": "L-6GP01-JUN09-04-ms.png",
+    "ms_size": [
+     689,
+     387
+    ]
+   }
+  ]
+ },
+ {
+  "unit": "6GP01",
+  "series": "JAN10",
+  "qp": "LEG-6GP01-QP-JAN10.pdf",
+  "ms": "LEG-6GP01-MS-JAN10.pdf",
+  "ins": null,
+  "total": 160,
+  "items": [
+   {
+    "id": "L-6GP01-JAN10-01",
+    "q": 1,
+    "marks": 40,
+    "stem": "",
+    "subs": [
+     {
+      "part": "a",
+      "marks": 5,
+      "text": "Define proportional representation."
+     },
+     {
+      "part": "b",
+      "marks": 10,
+      "text": "Explain why proportional electoral systems have been more widely used in the UK since 1997."
+     },
+     {
+      "part": "c",
+      "marks": 25,
+      "text": "Assess the criticisms of the various electoral systems used in the UK."
+     }
+    ],
+    "shared": false,
+    "page": 2,
+    "pages": [
+     2
+    ],
+    "img": "L-6GP01-JAN10-01.png",
+    "size": [
+     1164,
+     243
+    ],
+    "ms_page": 3,
+    "ms_img": "L-6GP01-JAN10-01-ms.png",
+    "ms_size": [
+     689,
+     1319
+    ]
+   },
+   {
+    "id": "L-6GP01-JAN10-02",
+    "q": 2,
+    "marks": 40,
+    "stem": "",
+    "subs": [
+     {
+      "part": "a",
+      "marks": 5,
+      "text": "Using examples, distinguish between insider and outsider pressure groups."
+     },
+     {
+      "part": "b",
+      "marks": 10,
+      "text": "Explain the reasons why the success of pressure groups may be limited."
+     },
+     {
+      "part": "c",
+      "marks": 25,
+      "text": "To what extent do pressure groups promote political participation in the UK?"
+     }
+    ],
+    "shared": false,
+    "page": 2,
+    "pages": [
+     2
+    ],
+    "img": "L-6GP01-JAN10-02.png",
+    "size": [
+     1164,
+     223
+    ],
+    "ms_page": 5,
+    "ms_img": "L-6GP01-JAN10-02-ms.png",
+    "ms_size": [
+     689,
+     3221
+    ]
+   },
+   {
+    "id": "L-6GP01-JAN10-03",
+    "q": 3,
+    "marks": 40,
+    "stem": "",
+    "subs": [
+     {
+      "part": "a",
+      "marks": 5,
+      "text": "Using an example, define consensus politics."
+     },
+     {
+      "part": "b",
+      "marks": 10,
+      "text": "Explain the ideas and policies which link the modern Labour Party to socialism."
+     },
+     {
+      "part": "c",
+      "marks": 25,
+      "text": "To what extent is the modern Conservative Party influenced by ‘One Nation’ principles?"
+     }
+    ],
+    "shared": false,
+    "page": 2,
+    "pages": [
+     2
+    ],
+    "img": "L-6GP01-JAN10-03.png",
+    "size": [
+     1164,
+     244
+    ],
+    "ms_page": 9,
+    "ms_img": "L-6GP01-JAN10-03-ms.png",
+    "ms_size": [
+     689,
+     4905
+    ]
+   },
+   {
+    "id": "L-6GP01-JAN10-04",
+    "q": 4,
+    "marks": 40,
+    "stem": "",
+    "subs": [
+     {
+      "part": "a",
+      "marks": 5,
+      "text": "Define direct democracy."
+     },
+     {
+      "part": "b",
+      "marks": 10,
+      "text": "Explain three forms of democratic participation."
+     },
+     {
+      "part": "c",
+      "marks": 25,
+      "text": "Assess the arguments in favour of the greater use of direct democracy in the UK."
+     }
+    ],
+    "shared": false,
+    "page": 2,
+    "pages": [
+     2
+    ],
+    "img": "L-6GP01-JAN10-04.png",
+    "size": [
+     1164,
+     231
+    ],
+    "ms_page": 16,
+    "ms_img": "L-6GP01-JAN10-04-ms.png",
+    "ms_size": [
+     689,
+     422
+    ]
+   }
+  ]
+ },
+ {
+  "unit": "6GP01",
+  "series": "JUN10",
+  "qp": "LEG-6GP01-QP-JUN10.pdf",
+  "ms": "LEG-6GP01-MS-JUN10.pdf",
+  "ins": null,
+  "total": 160,
+  "items": [
+   {
+    "id": "L-6GP01-JUN10-01",
+    "q": 1,
+    "marks": 40,
+    "stem": "",
+    "subs": [
+     {
+      "part": "a",
+      "marks": 5,
+      "text": "Distinguish between elitism and pluralism."
+     },
+     {
+      "part": "b",
+      "marks": 10,
+      "text": "Explain three political functions of pressure groups."
+     },
+     {
+      "part": "c",
+      "marks": 25,
+      "text": "To what extent do pressure groups undermine democracy?"
+     }
+    ],
+    "shared": false,
+    "page": 2,
+    "pages": [
+     2
+    ],
+    "img": "L-6GP01-JUN10-01.png",
+    "size": [
+     1164,
+     229
+    ],
+    "ms_page": 4,
+    "ms_img": "L-6GP01-JUN10-01-ms.png",
+    "ms_size": [
+     689,
+     848
+    ]
+   },
+   {
+    "id": "L-6GP01-JUN10-02",
+    "q": 2,
+    "marks": 40,
+    "stem": "",
+    "subs": [
+     {
+      "part": "a",
+      "marks": 5,
+      "text": "What is meant by legitimacy?"
+     },
+     {
+      "part": "b",
+      "marks": 10,
+      "text": "Explain three strengths of representative democracy."
+     },
+     {
+      "part": "c",
+      "marks": 25,
+      "text": "How democratic is the UK?"
+     }
+    ],
+    "shared": false,
+    "page": 2,
+    "pages": [
+     2
+    ],
+    "img": "L-6GP01-JUN10-02.png",
+    "size": [
+     1164,
+     228
+    ],
+    "ms_page": 4,
+    "ms_img": "L-6GP01-JUN10-02-ms.png",
+    "ms_size": [
+     689,
+     3315
+    ]
+   },
+   {
+    "id": "L-6GP01-JUN10-03",
+    "q": 3,
+    "marks": 40,
+    "stem": "",
+    "subs": [
+     {
+      "part": "a",
+      "marks": 5,
+      "text": "Distinguish between left-wing and right-wing political ideas."
+     },
+     {
+      "part": "b",
+      "marks": 10,
+      "text": "Explain the differences within the Labour Party over ideas and policies."
+     },
+     {
+      "part": "c",
+      "marks": 25,
+      "text": "To what extent are the ideas and policies of the Labour and Conservative parties similar?"
+     }
+    ],
+    "shared": false,
+    "page": 2,
+    "pages": [
+     2
+    ],
+    "img": "L-6GP01-JUN10-03.png",
+    "size": [
+     1164,
+     249
+    ],
+    "ms_page": 8,
+    "ms_img": "L-6GP01-JUN10-03-ms.png",
+    "ms_size": [
+     689,
+     4983
+    ]
+   },
+   {
+    "id": "L-6GP01-JUN10-04",
+    "q": 4,
+    "marks": 40,
+    "stem": "",
+    "subs": [
+     {
+      "part": "a",
+      "marks": 5,
+      "text": "Outline two functions of elections."
+     },
+     {
+      "part": "b",
+      "marks": 10,
+      "text": "Explain three advantages of the ‘first past the post’ electoral system."
+     },
+     {
+      "part": "c",
+      "marks": 25,
+      "text": "Make out a case in favour of the introduction of proportional representation for Westminster elections."
+     }
+    ],
+    "shared": false,
+    "page": 2,
+    "pages": [
+     2
+    ],
+    "img": "L-6GP01-JUN10-04.png",
+    "size": [
+     1164,
+     247
+    ],
+    "ms_page": 15,
+    "ms_img": "L-6GP01-JUN10-04-ms.png",
+    "ms_size": [
+     689,
+     522
+    ]
+   }
+  ]
+ },
+ {
+  "unit": "6GP01",
+  "series": "JAN11",
+  "qp": "LEG-6GP01-QP-JAN11.pdf",
+  "ms": "LEG-6GP01-MS-JAN11.pdf",
+  "ins": null,
+  "total": 160,
+  "items": [
+   {
+    "id": "L-6GP01-JAN11-01",
+    "q": 1,
+    "marks": 40,
+    "stem": "",
+    "subs": [
+     {
+      "part": "a",
+      "marks": 5,
+      "text": "How do elections promote democracy?"
+     },
+     {
+      "part": "b",
+      "marks": 10,
+      "text": "Distinguish between majoritarian representation and proportional representation."
+     },
+     {
+      "part": "c",
+      "marks": 25,
+      "text": "How far does the Westminster electoral system ensure strong and stable government?"
+     }
+    ],
+    "shared": false,
+    "page": 2,
+    "pages": [
+     2
+    ],
+    "img": "L-6GP01-JAN11-01.png",
+    "size": [
+     794,
+     225
+    ],
+    "ms_page": 3,
+    "ms_img": "L-6GP01-JAN11-01-ms.png",
+    "ms_size": [
+     689,
+     1634
+    ]
+   },
+   {
+    "id": "L-6GP01-JAN11-02",
+    "q": 2,
+    "marks": 40,
+    "stem": "",
+    "subs": [
+     {
+      "part": "a",
+      "marks": 5,
+      "text": "Outline two differences between pressure groups and political parties."
+     },
+     {
+      "part": "b",
+      "marks": 10,
+      "text": "How and why do some pressure groups use direct action?"
+     },
+     {
+      "part": "c",
+      "marks": 25,
+      "text": "To what extent are the largest pressure groups the most successful ones?"
+     }
+    ],
+    "shared": false,
+    "page": 2,
+    "pages": [
+     2
+    ],
+    "img": "L-6GP01-JAN11-02.png",
+    "size": [
+     794,
+     208
+    ],
+    "ms_page": 5,
+    "ms_img": "L-6GP01-JAN11-02-ms.png",
+    "ms_size": [
+     689,
+     3741
+    ]
+   },
+   {
+    "id": "L-6GP01-JAN11-03",
+    "q": 3,
+    "marks": 40,
+    "stem": "",
+    "subs": [
+     {
+      "part": "a",
+      "marks": 5,
+      "text": "Define two functions of a political party."
+     },
+     {
+      "part": "b",
+      "marks": 10,
+      "text": "Explain what is meant by the term Thatcherism."
+     },
+     {
+      "part": "c",
+      "marks": 25,
+      "text": "To what extent do the UK’s major parties accept Thatcherite ideas and policies?"
+     }
+    ],
+    "shared": false,
+    "page": 2,
+    "pages": [
+     2
+    ],
+    "img": "L-6GP01-JAN11-03.png",
+    "size": [
+     794,
+     208
+    ],
+    "ms_page": 10,
+    "ms_img": "L-6GP01-JAN11-03-ms.png",
+    "ms_size": [
+     689,
+     5295
+    ]
+   },
+   {
+    "id": "L-6GP01-JAN11-04",
+    "q": 4,
+    "marks": 40,
+    "stem": "",
+    "subs": [
+     {
+      "part": "a",
+      "marks": 5,
+      "text": "Apart from voting in elections and referendums, describe two ways of participating in politics."
+     },
+     {
+      "part": "b",
+      "marks": 10,
+      "text": "Explain the arguments in favour of lowering the voting age."
+     },
+     {
+      "part": "c",
+      "marks": 25,
+      "text": "To what extent would the wider use of referendums improve democracy in the UK?"
+     }
+    ],
+    "shared": false,
+    "page": 2,
+    "pages": [
+     2
+    ],
+    "img": "L-6GP01-JAN11-04.png",
+    "size": [
+     794,
+     246
+    ],
+    "ms_page": 17,
+    "ms_img": "L-6GP01-JAN11-04-ms.png",
+    "ms_size": [
+     689,
+     559
+    ]
+   }
+  ]
+ },
+ {
+  "unit": "6GP01",
+  "series": "JUN11",
+  "qp": "LEG-6GP01-QP-JUN11.pdf",
+  "ms": "LEG-6GP01-MS-JUN11.pdf",
+  "ins": null,
+  "total": 160,
+  "items": [
+   {
+    "id": "L-6GP01-JUN11-01",
+    "q": 1,
+    "marks": 40,
+    "stem": "",
+    "subs": [
+     {
+      "part": "a",
+      "marks": 5,
+      "text": "Outline the key features of a referendum."
+     },
+     {
+      "part": "b",
+      "marks": 10,
+      "text": "Apart from referendums, explain three ways in which democracy in the UK could be improved."
+     },
+     {
+      "part": "c",
+      "marks": 25,
+      "text": "To what extent does democracy in the UK suffer from a ‘participation crisis’?"
+     }
+    ],
+    "shared": false,
+    "page": 2,
+    "pages": [
+     2
+    ],
+    "img": "L-6GP01-JUN11-01.png",
+    "size": [
+     794,
+     230
+    ],
+    "ms_page": 4,
+    "ms_img": "L-6GP01-JUN11-01-ms.png",
+    "ms_size": [
+     689,
+     1029
+    ]
+   },
+   {
+    "id": "L-6GP01-JUN11-02",
+    "q": 2,
+    "marks": 40,
+    "stem": "",
+    "subs": [
+     {
+      "part": "a",
+      "marks": 5,
+      "text": "Using examples, distinguish between promotional and sectional pressure groups."
+     },
+     {
+      "part": "b",
+      "marks": 10,
+      "text": "How and why do pressure groups seek to influence public opinion?"
+     },
+     {
+      "part": "c",
+      "marks": 25,
+      "text": "Is pressure group politics in the UK better described as pluralist or as elitist?"
+     }
+    ],
+    "shared": false,
+    "page": 2,
+    "pages": [
+     2
+    ],
+    "img": "L-6GP01-JUN11-02.png",
+    "size": [
+     794,
+     212
+    ],
+    "ms_page": 5,
+    "ms_img": "L-6GP01-JUN11-02-ms.png",
+    "ms_size": [
+     689,
+     2675
+    ]
+   },
+   {
+    "id": "L-6GP01-JUN11-03",
+    "q": 3,
+    "marks": 40,
+    "stem": "",
+    "subs": [
+     {
+      "part": "a",
+      "marks": 5,
+      "text": "What is meant by consensus politics?"
+     },
+     {
+      "part": "b",
+      "marks": 10,
+      "text": "Has consensus politics become more or less evident in the UK since May 2010?"
+     },
+     {
+      "part": "c",
+      "marks": 25,
+      "text": "To what extent are the major UK parties internally united over ideas and policies?"
+     }
+    ],
+    "shared": false,
+    "page": 2,
+    "pages": [
+     2
+    ],
+    "img": "L-6GP01-JUN11-03.png",
+    "size": [
+     794,
+     212
+    ],
+    "ms_page": 9,
+    "ms_img": "L-6GP01-JUN11-03-ms.png",
+    "ms_size": [
+     689,
+     4687
+    ]
+   },
+   {
+    "id": "L-6GP01-JUN11-04",
+    "q": 4,
+    "marks": 40,
+    "stem": "",
+    "subs": [
+     {
+      "part": "a",
+      "marks": 5,
+      "text": "Distinguish between a mandate and a manifesto."
+     },
+     {
+      "part": "b",
+      "marks": 10,
+      "text": "Explain the workings of three electoral systems used in the UK."
+     },
+     {
+      "part": "c",
+      "marks": 25,
+      "text": "Should the Westminster electoral system be reformed?"
+     }
+    ],
+    "shared": false,
+    "page": 2,
+    "pages": [
+     2
+    ],
+    "img": "L-6GP01-JUN11-04.png",
+    "size": [
+     794,
+     224
+    ],
+    "ms_page": 17,
+    "ms_img": "L-6GP01-JUN11-04-ms.png",
+    "ms_size": [
+     689,
+     422
+    ]
+   }
+  ]
+ },
+ {
+  "unit": "6GP01",
+  "series": "JAN12",
+  "qp": "LEG-6GP01-QP-JAN12.pdf",
+  "ms": "LEG-6GP01-MS-JAN12.pdf",
+  "ins": null,
+  "total": 160,
+  "items": [
+   {
+    "id": "L-6GP01-JAN12-01",
+    "q": 1,
+    "marks": 40,
+    "stem": "",
+    "subs": [
+     {
+      "part": "a",
+      "marks": 5,
+      "text": "How does a referendum differ from an election?"
+     },
+     {
+      "part": "b",
+      "marks": 10,
+      "text": "Explain the arguments in favour of making voting compulsory."
+     },
+     {
+      "part": "c",
+      "marks": 25,
+      "text": "How effectively does representative democracy operate in the UK?"
+     }
+    ],
+    "shared": false,
+    "page": 2,
+    "pages": [
+     2
+    ],
+    "img": "L-6GP01-JAN12-01.png",
+    "size": [
+     794,
+     204
+    ],
+    "ms_page": 3,
+    "ms_img": "L-6GP01-JAN12-01-ms.png",
+    "ms_size": [
+     689,
+     1396
+    ]
+   },
+   {
+    "id": "L-6GP01-JAN12-02",
+    "q": 2,
+    "marks": 40,
+    "stem": "",
+    "subs": [
+     {
+      "part": "a",
+      "marks": 5,
+      "text": "Outline two ideas associated with liberalism."
+     },
+     {
+      "part": "b",
+      "marks": 10,
+      "text": "Explain three policies of the modern Labour Party."
+     },
+     {
+      "part": "c",
+      "marks": 25,
+      "text": "To what extent have the parties involved in the Conservative-Liberal Democrat coalition remained faithful, since 2010, to their traditional principles and ideas?"
+     }
+    ],
+    "shared": false,
+    "page": 2,
+    "pages": [
+     2
+    ],
+    "img": "L-6GP01-JAN12-02.png",
+    "size": [
+     794,
+     229
+    ],
+    "ms_page": 4,
+    "ms_img": "L-6GP01-JAN12-02-ms.png",
+    "ms_size": [
+     689,
+     2902
+    ]
+   },
+   {
+    "id": "L-6GP01-JAN12-03",
+    "q": 3,
+    "marks": 40,
+    "stem": "",
+    "subs": [
+     {
+      "part": "a",
+      "marks": 5,
+      "text": "How do pressure groups promote functional representation?"
+     },
+     {
+      "part": "b",
+      "marks": 10,
+      "text": "Explain three factors which may restrict the influence of a pressure group."
+     },
+     {
+      "part": "c",
+      "marks": 25,
+      "text": "Are pressure groups becoming more powerful, or less powerful?"
+     }
+    ],
+    "shared": false,
+    "page": 2,
+    "pages": [
+     2
+    ],
+    "img": "L-6GP01-JAN12-03.png",
+    "size": [
+     794,
+     208
+    ],
+    "ms_page": 8,
+    "ms_img": "L-6GP01-JAN12-03-ms.png",
+    "ms_size": [
+     689,
+     176
+    ]
+   },
+   {
+    "id": "L-6GP01-JAN12-04",
+    "q": 4,
+    "marks": 40,
+    "stem": "",
+    "subs": [
+     {
+      "part": "a",
+      "marks": 5,
+      "text": "Outline the workings of the Party List electoral system."
+     },
+     {
+      "part": "b",
+      "marks": 10,
+      "text": "Explain three criticisms of the ‘first past the post’ electoral system."
+     },
+     {
+      "part": "c",
+      "marks": 25,
+      "text": "Make out a case in favour of retaining the ‘first past the post’ electoral system for the House of Commons."
+     }
+    ],
+    "shared": false,
+    "page": 2,
+    "pages": [
+     2
+    ],
+    "img": "L-6GP01-JAN12-04.png",
+    "size": [
+     794,
+     225
+    ]
+   }
+  ]
+ },
+ {
+  "unit": "6GP01",
+  "series": "JAN13",
+  "qp": "LEG-6GP01-QP-JAN13.pdf",
+  "ms": "LEG-6GP01-MS-JAN13.pdf",
+  "ins": null,
+  "total": 160,
+  "items": [
+   {
+    "id": "L-6GP01-JAN13-01",
+    "q": 1,
+    "marks": 40,
+    "stem": "",
+    "subs": [
+     {
+      "part": "a",
+      "marks": 5,
+      "text": "What is meant by the term ‘party system’?"
+     },
+     {
+      "part": "b",
+      "marks": 10,
+      "text": "Explain how and why party representation may be affected by any three different electoral systems."
+     },
+     {
+      "part": "c",
+      "marks": 25,
+      "text": "Assess the advantages of using proportional representation electoral systems."
+     }
+    ],
+    "shared": false,
+    "page": 2,
+    "pages": [
+     2
+    ],
+    "img": "L-6GP01-JAN13-01.png",
+    "size": [
+     794,
+     221
+    ],
+    "ms_page": 5,
+    "ms_img": "L-6GP01-JAN13-01-ms.png",
+    "ms_size": [
+     689,
+     1364
+    ]
+   },
+   {
+    "id": "L-6GP01-JAN13-02",
+    "q": 2,
+    "marks": 40,
+    "stem": "",
+    "subs": [
+     {
+      "part": "a",
+      "marks": 5,
+      "text": "Describe two political ideas that are considered to be right wing."
+     },
+     {
+      "part": "b",
+      "marks": 10,
+      "text": "Explain three ways in which any one of the major political parties is internally divided."
+     },
+     {
+      "part": "c",
+      "marks": 25,
+      "text": "To what extent do the major parties differ over policies and ideas?"
+     }
+    ],
+    "shared": false,
+    "page": 2,
+    "pages": [
+     2
+    ],
+    "img": "L-6GP01-JAN13-02.png",
+    "size": [
+     794,
+     222
+    ],
+    "ms_page": 6,
+    "ms_img": "L-6GP01-JAN13-02-ms.png",
+    "ms_size": [
+     689,
+     2994
+    ]
+   },
+   {
+    "id": "L-6GP01-JAN13-03",
+    "q": 3,
+    "marks": 40,
+    "stem": "",
+    "subs": [
+     {
+      "part": "a",
+      "marks": 5,
+      "text": "Describe two ways in which pressure groups promote political participation."
+     },
+     {
+      "part": "b",
+      "marks": 10,
+      "text": "Explain three reasons why pressure group activity may undermine democracy."
+     },
+     {
+      "part": "c",
+      "marks": 25,
+      "text": "To what extent is the success of pressure groups a reflection of their level of public support?"
+     }
+    ],
+    "shared": false,
+    "page": 2,
+    "pages": [
+     2
+    ],
+    "img": "L-6GP01-JAN13-03.png",
+    "size": [
+     794,
+     222
+    ],
+    "ms_page": 11,
+    "ms_img": "L-6GP01-JAN13-03-ms.png",
+    "ms_size": [
+     689,
+     4589
+    ]
+   },
+   {
+    "id": "L-6GP01-JAN13-04",
+    "q": 4,
+    "marks": 40,
+    "stem": "",
+    "subs": [
+     {
+      "part": "a",
+      "marks": 5,
+      "text": "Outline two features of the UK’s system of parliamentary democracy."
+     },
+     {
+      "part": "b",
+      "marks": 10,
+      "text": "Explain how and why the use of digital democracy could make the UK more democratic."
+     },
+     {
+      "part": "c",
+      "marks": 25,
+      "text": "Should direct democracy be more widely used in the UK?"
+     }
+    ],
+    "shared": false,
+    "page": 2,
+    "pages": [
+     2
+    ],
+    "img": "L-6GP01-JAN13-04.png",
+    "size": [
+     794,
+     237
+    ],
+    "ms_page": 19,
+    "ms_img": "L-6GP01-JAN13-04-ms.png",
+    "ms_size": [
+     689,
+     417
+    ]
+   }
+  ]
+ },
+ {
+  "unit": "6GP01",
+  "series": "JUN13",
+  "qp": "LEG-6GP01-QP-JUN13.pdf",
+  "ms": "LEG-6GP01-MS-JUN13.pdf",
+  "ins": null,
+  "total": 160,
+  "items": [
+   {
+    "id": "L-6GP01-JUN13-01",
+    "q": 1,
+    "marks": 40,
+    "stem": "",
+    "subs": [
+     {
+      "part": "a",
+      "marks": 5,
+      "text": "Using an example, define direct democracy."
+     },
+     {
+      "part": "b",
+      "marks": 10,
+      "text": "Explain three criticisms of representative democracy."
+     },
+     {
+      "part": "c",
+      "marks": 25,
+      "text": "Assess the various measures, other than electoral reform, that have been suggested to improve democracy in the UK."
+     }
+    ],
+    "shared": false,
+    "page": 2,
+    "pages": [
+     2
+    ],
+    "img": "L-6GP01-JUN13-01.png",
+    "size": [
+     879,
+     231
+    ],
+    "ms_page": 4,
+    "ms_img": "L-6GP01-JUN13-01-ms.png",
+    "ms_size": [
+     689,
+     1225
+    ]
+   },
+   {
+    "id": "L-6GP01-JUN13-02",
+    "q": 2,
+    "marks": 40,
+    "stem": "",
+    "subs": [
+     {
+      "part": "a",
+      "marks": 5,
+      "text": "What is the link between elitism and pressure groups?"
+     },
+     {
+      "part": "b",
+      "marks": 10,
+      "text": "Explain three ways in which pressure groups exert influence."
+     },
+     {
+      "part": "c",
+      "marks": 25,
+      "text": "To what extent is pressure group power in decline?"
+     }
+    ],
+    "shared": false,
+    "page": 2,
+    "pages": [
+     2
+    ],
+    "img": "L-6GP01-JUN13-02.png",
+    "size": [
+     879,
+     210
+    ],
+    "ms_page": 5,
+    "ms_img": "L-6GP01-JUN13-02-ms.png",
+    "ms_size": [
+     689,
+     2965
+    ]
+   },
+   {
+    "id": "L-6GP01-JUN13-03",
+    "q": 3,
+    "marks": 40,
+    "stem": "",
+    "subs": [
+     {
+      "part": "a",
+      "marks": 5,
+      "text": "How does factionalism apply to political parties?"
+     },
+     {
+      "part": "b",
+      "marks": 10,
+      "text": "Explain three functions of political parties."
+     },
+     {
+      "part": "c",
+      "marks": 25,
+      "text": "To what extent has the Conservative Party abandoned Thatcherism?"
+     }
+    ],
+    "shared": false,
+    "page": 2,
+    "pages": [
+     2
+    ],
+    "img": "L-6GP01-JUN13-03.png",
+    "size": [
+     879,
+     211
+    ],
+    "ms_page": 10,
+    "ms_img": "L-6GP01-JUN13-03-ms.png",
+    "ms_size": [
+     689,
+     4948
+    ]
+   },
+   {
+    "id": "L-6GP01-JUN13-04",
+    "q": 4,
+    "marks": 40,
+    "stem": "",
+    "subs": [
+     {
+      "part": "a",
+      "marks": 5,
+      "text": "Outline the workings of the single transferable vote electoral system."
+     },
+     {
+      "part": "b",
+      "marks": 10,
+      "text": "Using examples, distinguish between a two-party system and a multi-party system."
+     },
+     {
+      "part": "c",
+      "marks": 25,
+      "text": "Should ‘first past the post’ continue to be used for elections to the House of Commons?"
+     }
+    ],
+    "shared": false,
+    "page": 2,
+    "pages": [
+     2
+    ],
+    "img": "L-6GP01-JUN13-04.png",
+    "size": [
+     879,
+     248
+    ],
+    "ms_page": 19,
+    "ms_img": "L-6GP01-JUN13-04-ms.png",
+    "ms_size": [
+     689,
+     438
+    ]
+   }
+  ]
+ },
+ {
+  "unit": "6GP01",
+  "series": "JUN16",
+  "qp": "LEG-6GP01-QP-JUN16.pdf",
+  "ms": "LEG-6GP01-MS-JUN16.pdf",
+  "ins": null,
+  "total": 160,
+  "items": [
+   {
+    "id": "L-6GP01-JUN16-01",
+    "q": 1,
+    "marks": 40,
+    "stem": "",
+    "subs": [
+     {
+      "part": "a",
+      "marks": 5,
+      "text": "Outline two functions performed by political parties."
+     },
+     {
+      "part": "b",
+      "marks": 10,
+      "text": "Explain how ideological traditions have influenced policies within the Conservative Party."
+     },
+     {
+      "part": "c",
+      "marks": 25,
+      "text": "To what extent has the Labour Party moved away from its traditional principles?"
+     }
+    ],
+    "shared": false,
+    "page": 2,
+    "pages": [
+     2
+    ],
+    "img": "L-6GP01-JUN16-01.png",
+    "size": [
+     794,
+     229
+    ],
+    "ms_page": 4,
+    "ms_img": "L-6GP01-JUN16-01-ms.png",
+    "ms_size": [
+     711,
+     1537
+    ]
+   },
+   {
+    "id": "L-6GP01-JUN16-02",
+    "q": 2,
+    "marks": 40,
+    "stem": "",
+    "subs": [
+     {
+      "part": "a",
+      "marks": 5,
+      "text": "Outline two features of parliamentary democracy."
+     },
+     {
+      "part": "b",
+      "marks": 10,
+      "text": "Explain three reasons why voting in the UK should be made compulsory."
+     },
+     {
+      "part": "c",
+      "marks": 25,
+      "text": "To what extent have devolution and membership of the EU affected representative democracy in the UK?"
+     }
+    ],
+    "shared": false,
+    "page": 2,
+    "pages": [
+     2
+    ],
+    "img": "L-6GP01-JUN16-02.png",
+    "size": [
+     794,
+     229
+    ],
+    "ms_page": 6,
+    "ms_img": "L-6GP01-JUN16-02-ms.png",
+    "ms_size": [
+     711,
+     2946
+    ]
+   },
+   {
+    "id": "L-6GP01-JUN16-03",
+    "q": 3,
+    "marks": 40,
+    "stem": "",
+    "subs": [
+     {
+      "part": "a",
+      "marks": 5,
+      "text": "Outline two differences between elections and referendums."
+     },
+     {
+      "part": "b",
+      "marks": 10,
+      "text": "Explain three ways in which elections promote democracy."
+     },
+     {
+      "part": "c",
+      "marks": 25,
+      "text": "Assess the merits of the different electoral systems operating in the UK."
+     }
+    ],
+    "shared": false,
+    "page": 2,
+    "pages": [
+     2
+    ],
+    "img": "L-6GP01-JUN16-03.png",
+    "size": [
+     794,
+     208
+    ],
+    "ms_page": 10,
+    "ms_img": "L-6GP01-JUN16-03-ms.png",
+    "ms_size": [
+     711,
+     4990
+    ]
+   },
+   {
+    "id": "L-6GP01-JUN16-04",
+    "q": 4,
+    "marks": 40,
+    "stem": "",
+    "subs": [
+     {
+      "part": "a",
+      "marks": 5,
+      "text": "Using examples, identify two functions of pressure groups."
+     },
+     {
+      "part": "b",
+      "marks": 10,
+      "text": "Explain why some pressure groups choose to use illegal methods."
+     },
+     {
+      "part": "c",
+      "marks": 25,
+      "text": "To what extent has the power and influence of pressure groups changed in recent years?"
+     }
+    ],
+    "shared": false,
+    "page": 2,
+    "pages": [
+     2
+    ],
+    "img": "L-6GP01-JUN16-04.png",
+    "size": [
+     794,
+     228
+    ],
+    "ms_page": 19,
+    "ms_img": "L-6GP01-JUN16-04-ms.png",
+    "ms_size": [
+     711,
+     497
+    ]
+   }
+  ]
+ },
+ {
+  "unit": "6GP01",
+  "series": "JUN17",
+  "qp": "LEG-6GP01-QP-JUN17.pdf",
+  "ms": "LEG-6GP01-MS-JUN17.pdf",
+  "ins": null,
+  "total": 160,
+  "items": [
+   {
+    "id": "L-6GP01-JUN17-01",
+    "q": 1,
+    "marks": 40,
+    "stem": "",
+    "subs": [
+     {
+      "part": "a",
+      "marks": 5,
+      "text": "Outline three aspects of liberal democracy."
+     },
+     {
+      "part": "b",
+      "marks": 10,
+      "text": "Identify three ways in which legitimacy is obtained in a representative democracy."
+     },
+     {
+      "part": "c",
+      "marks": 25,
+      "text": "To what extent does the use of referendums weaken or improve representative democracy?"
+     }
+    ],
+    "shared": false,
+    "page": 2,
+    "pages": [
+     2
+    ],
+    "img": "L-6GP01-JUN17-01.png",
+    "size": [
+     794,
+     225
+    ],
+    "ms_page": 4,
+    "ms_img": "L-6GP01-JUN17-01-ms.png",
+    "ms_size": [
+     690,
+     1627
+    ]
+   },
+   {
+    "id": "L-6GP01-JUN17-02",
+    "q": 2,
+    "marks": 40,
+    "stem": "",
+    "subs": [
+     {
+      "part": "a",
+      "marks": 5,
+      "text": "Outline the differences between left wing and right wing political ideas."
+     },
+     {
+      "part": "b",
+      "marks": 10,
+      "text": "Explain how political parties differ from pressure groups."
+     },
+     {
+      "part": "c",
+      "marks": 25,
+      "text": "Is the current Conservative Party more influenced by One Nation principles than Thatcherism?"
+     }
+    ],
+    "shared": false,
+    "page": 2,
+    "pages": [
+     2
+    ],
+    "img": "L-6GP01-JUN17-02.png",
+    "size": [
+     794,
+     226
+    ],
+    "ms_page": 6,
+    "ms_img": "L-6GP01-JUN17-02-ms.png",
+    "ms_size": [
+     690,
+     3353
+    ]
+   },
+   {
+    "id": "L-6GP01-JUN17-03",
+    "q": 3,
+    "marks": 40,
+    "stem": "",
+    "subs": [
+     {
+      "part": "a",
+      "marks": 5,
+      "text": "How does the Additional Member System (AMS) operate?"
+     },
+     {
+      "part": "b",
+      "marks": 10,
+      "text": "Where and why have proportional electoral systems been used since 1997?"
+     },
+     {
+      "part": "c",
+      "marks": 25,
+      "text": "Should the ‘first past the post’ electoral system continue to be used to elect the House of Commons?"
+     }
+    ],
+    "shared": false,
+    "page": 2,
+    "pages": [
+     2
+    ],
+    "img": "L-6GP01-JUN17-03.png",
+    "size": [
+     794,
+     226
+    ],
+    "ms_page": 11,
+    "ms_img": "L-6GP01-JUN17-03-ms.png",
+    "ms_size": [
+     690,
+     5575
+    ]
+   },
+   {
+    "id": "L-6GP01-JUN17-04",
+    "q": 4,
+    "marks": 40,
+    "stem": "",
+    "subs": [
+     {
+      "part": "a",
+      "marks": 5,
+      "text": "Outline the differences between elitism and pluralism."
+     },
+     {
+      "part": "b",
+      "marks": 10,
+      "text": "Using examples, explain three limitations on the effectiveness of pressure groups."
+     },
+     {
+      "part": "c",
+      "marks": 25,
+      "text": "To what extent do pressure groups encourage both responsive government and political participation? Indicate your first question choice on this page. You will be asked to indicate your second question choice on page 13. Put a cross in the box indicating the first question that you have chosen. If you change your mind, put a line through the box and then indicate your new question with a cross . Chosen question number: Question 1 Question 2 Question 3 Question 4"
+     },
+     {
+      "part": "a",
+      "marks": 0,
+      "text": "You should start the answer to part (b) on page 5 ((a) continued) .......................................................................................................................................................................................................................................... You should start the answer to part (b) on page 5"
+     },
+     {
+      "part": "b",
+      "marks": 0,
+      "text": "You should start the answer to part (c) on page 8 ((b) continued) .......................................................................................................................................................................................................................................... You should start the answer to part (c) on page 8 ((b) continued) .......................................................................................................................................................................................................................................... You should start the answer to part (c) on page 8"
+     },
+     {
+      "part": "c",
+      "marks": 0,
+      "text": "You should start the answer to your second question choice on page 13 ((c) continued) .......................................................................................................................................................................................................................................... You should start the answer to your second question choice on page 13 ((c) continued) .......................................................................................................................................................................................................................................... You should start the answer to your second question choice on page 13 ((c) continued) .......................................................................................................................................................................................................................................... You should start the answer to your second question choice on page 13 ((c) continued) .......................................................................................................................................................................................................................................... (Total for Question = 40 marks) Indicate your second question choice on this page. Put a cross in the box indicating the second question that you have chosen. If you change your mind, put a line through the box and then indicate your new question with a cross . Chosen question number: Question 1 Question 2 Question 3 Question 4"
+     },
+     {
+      "part": "a",
+      "marks": 0,
+      "text": "You should start the answer to part (b) on page 15 ((a) continued) .......................................................................................................................................................................................................................................... You should start the answer to part (b) on page 15"
+     },
+     {
+      "part": "b",
+      "marks": 0,
+      "text": "You should start the answer to part (c) on page 18 ((b) continued) .......................................................................................................................................................................................................................................... You should start the answer to part (c) on page 18 ((b) continued) .......................................................................................................................................................................................................................................... You should start the answer to part (c) on page 18"
+     },
+     {
+      "part": "c",
+      "marks": 0,
+      "text": "((c) continued) .......................................................................................................................................................................................................................................... ((c) continued) .......................................................................................................................................................................................................................................... ((c) continued) .......................................................................................................................................................................................................................................... ((c) continued) .......................................................................................................................................................................................................................................... (Total for Question = 40 marks)"
+     }
+    ],
+    "shared": false,
+    "page": 2,
+    "pages": [
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15,
+     16,
+     17,
+     18,
+     19,
+     20,
+     21,
+     22
+    ],
+    "img": "L-6GP01-JUN17-04.png",
+    "size": [
+     794,
+     2421
+    ],
+    "ms_page": 20,
+    "ms_img": "L-6GP01-JUN17-04-ms.png",
+    "ms_size": [
+     690,
+     621
+    ]
+   }
+  ]
+ },
+ {
+  "unit": "6GP01",
+  "series": "JUN18",
+  "qp": "LEG-6GP01-QP-JUN18.pdf",
+  "ms": "LEG-6GP01-MS-JUN18.pdf",
+  "ins": null,
+  "total": 160,
+  "items": [
+   {
+    "id": "L-6GP01-JUN18-01",
+    "q": 1,
+    "marks": 40,
+    "stem": "",
+    "subs": [
+     {
+      "part": "a",
+      "marks": 5,
+      "text": "Using examples, outline two ways in which insider groups differ from outsider groups."
+     },
+     {
+      "part": "b",
+      "marks": 10,
+      "text": "Explain three ways in which pressure groups improve the democratic process."
+     },
+     {
+      "part": "c",
+      "marks": 25,
+      "text": "To what extent is pressure group success primarily dependent on membership?"
+     }
+    ],
+    "shared": false,
+    "page": 2,
+    "pages": [
+     2
+    ],
+    "img": "L-6GP01-JUN18-01.png",
+    "size": [
+     794,
+     230
+    ],
+    "ms_page": 4,
+    "ms_img": "L-6GP01-JUN18-01-ms.png",
+    "ms_size": [
+     690,
+     2035
+    ]
+   },
+   {
+    "id": "L-6GP01-JUN18-02",
+    "q": 2,
+    "marks": 40,
+    "stem": "",
+    "subs": [
+     {
+      "part": "a",
+      "marks": 5,
+      "text": "Outline two ways by which political parties promote participation."
+     },
+     {
+      "part": "b",
+      "marks": 10,
+      "text": "Using examples, explain the difference between consensus and adversary politics."
+     },
+     {
+      "part": "c",
+      "marks": 25,
+      "text": "Is the current Labour Party influenced more by Old Labour than by New Labour?"
+     }
+    ],
+    "shared": false,
+    "page": 2,
+    "pages": [
+     2
+    ],
+    "img": "L-6GP01-JUN18-02.png",
+    "size": [
+     794,
+     209
+    ],
+    "ms_page": 8,
+    "ms_img": "L-6GP01-JUN18-02-ms.png",
+    "ms_size": [
+     690,
+     3682
+    ]
+   },
+   {
+    "id": "L-6GP01-JUN18-03",
+    "q": 3,
+    "marks": 40,
+    "stem": "",
+    "subs": [
+     {
+      "part": "a",
+      "marks": 5,
+      "text": "Outline the meaning of the term ‘party system’ as used in the UK."
+     },
+     {
+      "part": "b",
+      "marks": 10,
+      "text": "Explain the meaning and significance of the mandate."
+     },
+     {
+      "part": "c",
+      "marks": 25,
+      "text": "Assess the advantages and disadvantages of three different electoral systems used in the UK."
+     }
+    ],
+    "shared": false,
+    "page": 2,
+    "pages": [
+     2
+    ],
+    "img": "L-6GP01-JUN18-03.png",
+    "size": [
+     794,
+     230
+    ],
+    "ms_page": 13,
+    "ms_img": "L-6GP01-JUN18-03-ms.png",
+    "ms_size": [
+     690,
+     5304
+    ]
+   },
+   {
+    "id": "L-6GP01-JUN18-04",
+    "q": 4,
+    "marks": 40,
+    "stem": "",
+    "subs": [
+     {
+      "part": "a",
+      "marks": 5,
+      "text": "State three factors that influence the timing of a general election."
+     },
+     {
+      "part": "b",
+      "marks": 10,
+      "text": "Explain three differences between direct and representative democracy."
+     },
+     {
+      "part": "c",
+      "marks": 25,
+      "text": "To what extent are compulsory voting and lowering the voting age the best ways to improve participation in the UK? Indicate your first question choice on this page. You will be asked to indicate your second question choice on page 13. Put a cross in the box indicating the first question that you have chosen. If you change your mind, put a line through the box and then indicate your new question with a cross . Chosen question number: Question 1 Question 2 Question 3 Question 4"
+     },
+     {
+      "part": "a",
+      "marks": 0,
+      "text": "You should start the answer to part (b) on page 5 ((a) continued) ........................................................................................................................................................................................................................................... You should start the answer to part (b) on page 5"
+     },
+     {
+      "part": "b",
+      "marks": 0,
+      "text": "You should start the answer to part (c) on page 8 ((b) continued) .......................................................................................................................................................................................................................................... You should start the answer to part (c) on page 8 ((b) continued) .......................................................................................................................................................................................................................................... You should start the answer to part (c) on page 8"
+     },
+     {
+      "part": "c",
+      "marks": 0,
+      "text": "You should start the answer to your second question choice on page 13 ((c) continued) ........................................................................................................................................................................................................................................... You should start the answer to your second question choice on page 13 ((c) continued) ........................................................................................................................................................................................................................................... You should start the answer to your second question choice on page 13 ((c) continued) ........................................................................................................................................................................................................................................... You should start the answer to your second question choice on page 13 ((c) continued) ........................................................................................................................................................................................................................................... (Total for Question = 40 marks) Indicate your second question choice on this page. Put a cross in the box indicating the second question that you have chosen. If you change your mind, put a line through the box and then indicate your new question with a cross . Chosen question number: Question 1 Question 2 Question 3 Question 4"
+     },
+     {
+      "part": "a",
+      "marks": 0,
+      "text": "You should start the answer to part (b) on page 15 ((a) continued) ........................................................................................................................................................................................................................................... You should start the answer to part (b) on page 15"
+     },
+     {
+      "part": "b",
+      "marks": 0,
+      "text": "You should start the answer to part (c) on page 18 ((b) continued) .......................................................................................................................................................................................................................................... You should start the answer to part (c) on page 18 ((b) continued) .......................................................................................................................................................................................................................................... You should start the answer to part (c) on page 18"
+     },
+     {
+      "part": "c",
+      "marks": 0,
+      "text": "((c) continued) ........................................................................................................................................................................................................................................... ((c) continued) ........................................................................................................................................................................................................................................... ((c) continued) ........................................................................................................................................................................................................................................... ((c) continued) ........................................................................................................................................................................................................................................... (Total for Question = 40 marks)"
+     }
+    ],
+    "shared": false,
+    "page": 2,
+    "pages": [
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15,
+     16,
+     17,
+     18,
+     19,
+     20,
+     21,
+     22
+    ],
+    "img": "L-6GP01-JUN18-04.png",
+    "size": [
+     794,
+     2427
+    ],
+    "ms_page": 21,
+    "ms_img": "L-6GP01-JUN18-04-ms.png",
+    "ms_size": [
+     690,
+     586
+    ]
+   }
+  ]
+ },
+ {
+  "unit": "6GP02",
+  "series": "JUN09",
+  "qp": "LEG-6GP02-QP-JUN09.pdf",
+  "ms": "LEG-6GP02-MS-JUN09.pdf",
+  "ins": null,
+  "total": 160,
+  "items": [
+   {
+    "id": "L-6GP02-JUN09-01",
+    "q": 1,
+    "marks": 40,
+    "stem": "The role of Parliament Study the following passage and answer the questions that follow. Citizens need an effective Parliament. They need a body that can call the government to account, that can ensure that government answers for its actions and the actions of civil servants. They need a body that can scrutinise and, if necessary, change the legislative proposals brought forward by government. They need a body that can ensure that their voice is heard by government when they have a grievance, be it about the impact of a policy or the absence of a policy. They need the security of knowing that, if there is a problem, there is a body to which they can turn for help, a body that can force public officials to listen. Government needs an effective Parliament. It needs it because its authority derives from Parliament. The more government distances itself from Parliament, the more it undermines popular consent for the system of government. It needs Parliament to give its approval to measures and, prior to doing so, to scrutinise those measures. Adapted from Report of the Commission to Strengthen Parliament.",
+    "subs": [
+     {
+      "part": "a",
+      "marks": 5,
+      "text": "With reference to the source, describe three functions of Parliament."
+     },
+     {
+      "part": "b",
+      "marks": 10,
+      "text": "With reference to the source, and your own knowledge, explain why government needs an effective Parliament."
+     },
+     {
+      "part": "c",
+      "marks": 25,
+      "text": "Analyse the main factors that limit the effectiveness of Parliament."
+     }
+    ],
+    "shared": false,
+    "page": 2,
+    "pages": [
+     2,
+     3
+    ],
+    "img": "L-6GP02-JUN09-01.png",
+    "size": [
+     1164,
+     1140
+    ],
+    "ms_page": 3,
+    "ms_img": "L-6GP02-JUN09-01-ms.png",
+    "ms_size": [
+     689,
+     2456
+    ]
+   },
+   {
+    "id": "L-6GP02-JUN09-02",
+    "q": 2,
+    "marks": 40,
+    "stem": "Prime Ministerial Power Study the following passage and answer the questions that follow. For centuries Prime Ministers have exercised authority in the name of the monarchy without the people or their elected representatives being consulted. So now I propose that in key areas important to our national life, the Prime Minister and executive should surrender or limit their powers. The exclusive exercise of these powers by the Government should have no place in a modern democracy. These include: • the power of the executive to declare war • the power to request the dissolution of Parliament • the power over recall of Parliament • the power of the executive to ratify international treaties • the power to make key public appointments without effective scrutiny • the power to restrict parliamentary oversight of the intelligence services • the power to choose bishops • the power to appoint judges I now propose to surrender or limit these powers to make for a more open twenty-first century British democracy. Adapted from Gordon Brown, speech in Parliament, July 3rd 2007.",
+    "subs": [
+     {
+      "part": "a",
+      "marks": 5,
+      "text": "With reference to the source, outline the reasons Gordon Brown gave for proposing that prime ministerial powers be surrendered or limited."
+     },
+     {
+      "part": "b",
+      "marks": 10,
+      "text": "With reference to the source, and your own knowledge, explain the ways in which Prime Ministers are able to control Parliament."
+     },
+     {
+      "part": "c",
+      "marks": 25,
+      "text": "To what extent has prime ministerial power grown in recent years? Indicate your first question choice on this page. Put a cross in the box indicating the first question that you have chosen. If you change your mind, put a line through the box and then indicate your new question with a cross Chosen Question Number: Question 1 Question 2"
+     },
+     {
+      "part": "a",
+      "marks": 5,
+      "text": "((a) continued) ......................................................................................................................................................................................................................................."
+     },
+     {
+      "part": "b",
+      "marks": 10,
+      "text": "((b) continued) ...................................................................................................................................................................................................................................... ((b) continued) ......................................................................................................................................................................................................................................"
+     },
+     {
+      "part": "c",
+      "marks": 25,
+      "text": "((c) continued) ....................................................................................................................................................................................................................................... ((c) continued) ....................................................................................................................................................................................................................................... ((c) continued) ....................................................................................................................................................................................................................................... ((c) continued) ....................................................................................................................................................................................................................................... (Total for Question = 40 marks) SECTION B Answer EITHER Question 3 OR Question 4. EITHER"
+     }
+    ],
+    "shared": false,
+    "page": 3,
+    "pages": [
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14
+    ],
+    "img": "L-6GP02-JUN09-02.png",
+    "size": [
+     1164,
+     14529
+    ],
+    "ms_page": 8,
+    "ms_img": "L-6GP02-JUN09-02-ms.png",
+    "ms_size": [
+     689,
+     2653
+    ]
+   },
+   {
+    "id": "L-6GP02-JUN09-03",
+    "q": 3,
+    "marks": 40,
+    "stem": "",
+    "subs": [
+     {
+      "part": null,
+      "marks": 40,
+      "text": "How effectively can the judiciary control executive and legislative power in the UK? OR"
+     }
+    ],
+    "shared": false,
+    "page": 14,
+    "pages": [
+     14
+    ],
+    "img": "L-6GP02-JUN09-03.png",
+    "size": [
+     1164,
+     117
+    ],
+    "ms_page": 12,
+    "ms_img": "L-6GP02-JUN09-03-ms.png",
+    "ms_size": [
+     689,
+     1591
+    ]
+   },
+   {
+    "id": "L-6GP02-JUN09-04",
+    "q": 4,
+    "marks": 40,
+    "stem": "",
+    "subs": [
+     {
+      "part": null,
+      "marks": 40,
+      "text": "‘Constitutional reform since 1997 has not gone far enough.’ Discuss. Indicate your second question choice on this page. Put a cross in the box indicating the second question that you have chosen. If you change your mind, put a line through the box and then indicate your new question with a cross Chosen Question Number: Question 3 Question 4 (Total for Question = 40 marks)"
+     }
+    ],
+    "shared": false,
+    "page": 14,
+    "pages": [
+     14,
+     15,
+     16,
+     17,
+     18,
+     19,
+     20,
+     21,
+     22,
+     23,
+     24
+    ],
+    "img": "L-6GP02-JUN09-04.png",
+    "size": [
+     1164,
+     13876
+    ],
+    "ms_page": 15,
+    "ms_img": "L-6GP02-JUN09-04-ms.png",
+    "ms_size": [
+     689,
+     671
+    ]
+   }
+  ]
+ },
+ {
+  "unit": "6GP02",
+  "series": "JAN10",
+  "qp": "LEG-6GP02-QP-JAN10.pdf",
+  "ms": "LEG-6GP02-MS-JAN10.pdf",
+  "ins": null,
+  "total": 160,
+  "items": [
+   {
+    "id": "L-6GP02-JAN10-01",
+    "q": 1,
+    "marks": 40,
+    "stem": "The Judiciary Study the following passage and answer the questions that follow. The judiciary is considered to be independent of the other two branches of government. Judges’ salaries are paid from the Consolidated Fund; this means that they do not have to be voted upon each year by Parliament. The House of Commons generally forbids MPs from making any reference to matters before the criminal and civil courts. By convention, a similar restriction is observed by ministers and civil servants. For their part, judges by convention do not engage in politically partisan activity, thus upholding their neutrality. Indeed, they have generally avoided commenting on matters of public policy. However, the dividing line between judges and politicians was never quite as sharp as these features would suggest. The most obvious example used to be found in the figure of the Lord Chancellor. Prior to the passage of the 2005 Constitutional Reform Act, he was head of the judiciary, the presiding officer of the House of Lords and a member of the Cabinet. The 2005 Act, which also proposed the establishment of a new Supreme Court by 2009, changed this situation, providing for the transfer of his judicial role to the Lord Chief Justice. Adapted from: ` The Judiciary’, by Philip Norton in Politics UK , Bill Jones et al., 6th edition, Pearson Education, 2007.",
+    "subs": [
+     {
+      "part": "a",
+      "marks": 5,
+      "text": "With reference to the source, describe the measures that exist to maintain the independence and neutrality of the judiciary."
+     },
+     {
+      "part": "b",
+      "marks": 10,
+      "text": "With reference to the source, and your own knowledge, explain how the judiciary has been reformed since 2005."
+     },
+     {
+      "part": "c",
+      "marks": 25,
+      "text": "To what extent are UK judges both independent and neutral?"
+     }
+    ],
+    "shared": false,
+    "page": 2,
+    "pages": [
+     2,
+     3
+    ],
+    "img": "L-6GP02-JAN10-01.png",
+    "size": [
+     995,
+     1124
+    ],
+    "ms_page": 4,
+    "ms_img": "L-6GP02-JAN10-01-ms.png",
+    "ms_size": [
+     689,
+     1473
+    ]
+   },
+   {
+    "id": "L-6GP02-JAN10-02",
+    "q": 2,
+    "marks": 40,
+    "stem": "Parliament Study the following passage and answer the questions that follow. White Paper on reform of the House of Lords This White Paper sets out the government’s proposals for a reformed second chamber of the UK Parliament. The proposals are based on the House of Commons votes for an 80% or 100% elected second chamber and follow cross-party talks on how this could be achieved. The White Paper makes proposals for reform in a number of areas: • Role and composition The House of Lords plays a valuable role in holding the government to account and revising legislation. The reforms would strengthen those roles and make the second chamber more accountable. The House of Commons would continue to be the primary chamber in the UK legislature. • Membership of the chamber The proposed reforms would create a second chamber with directly elected members, which would be smaller than the House of Commons. The remaining rights of hereditary peers to sit and vote in the second chamber would be removed. • Powers of the new chamber The government proposes no changes to the powers of a reformed second chamber. • The possible role of appointed members to ensure independence If it is decided that there should be a 20% appointed element, the government proposes that its key purpose would be to provide a significant independent element in the second chamber. A statutory appointments commission would seek nominations and applications for membership. The government is also proposing changes to the arrangements for eligibility, remuneration and accountability. Source: White Paper, An Elected Second Chamber , July 14, 2008.",
+    "subs": [
+     {
+      "part": "a",
+      "marks": 5,
+      "text": "With reference to the source, what changes to the second chamber are proposed?"
+     },
+     {
+      "part": "b",
+      "marks": 10,
+      "text": "With reference to the source, and your own knowledge, explain the arguments for a fully or partly elected second chamber."
+     },
+     {
+      "part": "c",
+      "marks": 25,
+      "text": "Make out a case against an elected second chamber. Indicate your first question choice on this page. Put a cross in the box indicating the first question that you have chosen. If you change your mind, put a line through the box and then indicate your new question with a cross Chosen Question Number: Question 1 Question 2"
+     },
+     {
+      "part": "a",
+      "marks": 5,
+      "text": "((a) continued) ......................................................................................................................................................................................................................................."
+     },
+     {
+      "part": "b",
+      "marks": 10,
+      "text": "((b) continued) ...................................................................................................................................................................................................................................... ((b) continued) ......................................................................................................................................................................................................................................"
+     },
+     {
+      "part": "c",
+      "marks": 25,
+      "text": "((c) continued) ....................................................................................................................................................................................................................................... ((c) continued) ....................................................................................................................................................................................................................................... ((c) continued) ....................................................................................................................................................................................................................................... ((c) continued) ....................................................................................................................................................................................................................................... (Total for Question = 40 marks) SECTION B Answer EITHER Question 3 OR Question 4. EITHER"
+     }
+    ],
+    "shared": false,
+    "page": 3,
+    "pages": [
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14
+    ],
+    "img": "L-6GP02-JAN10-02.png",
+    "size": [
+     995,
+     14507
+    ],
+    "ms_page": 6,
+    "ms_img": "L-6GP02-JAN10-02-ms.png",
+    "ms_size": [
+     689,
+     3321
+    ]
+   },
+   {
+    "id": "L-6GP02-JAN10-03",
+    "q": 3,
+    "marks": 40,
+    "stem": "",
+    "subs": [
+     {
+      "part": null,
+      "marks": 40,
+      "text": "‘The advantages of a codified constitution now outweigh its disadvantages’. Discuss. OR"
+     }
+    ],
+    "shared": false,
+    "page": 14,
+    "pages": [
+     14
+    ],
+    "img": "L-6GP02-JAN10-03.png",
+    "size": [
+     995,
+     118
+    ],
+    "ms_page": 12,
+    "ms_img": "L-6GP02-JAN10-03-ms.png",
+    "ms_size": [
+     689,
+     3344
+    ]
+   },
+   {
+    "id": "L-6GP02-JAN10-04",
+    "q": 4,
+    "marks": 40,
+    "stem": "",
+    "subs": [
+     {
+      "part": null,
+      "marks": 40,
+      "text": "To what extent does the prime minister dominate the political system in the UK? Indicate your second question choice on this page. Put a cross in the box indicating the second question that you have chosen. If you change your mind, put a line through the box and then indicate your new question with a cross Chosen Question Number: Question 3 Question 4 (Total for Question = 40 marks)"
+     }
+    ],
+    "shared": false,
+    "page": 14,
+    "pages": [
+     14,
+     15,
+     16,
+     17,
+     18,
+     19,
+     20,
+     21,
+     22,
+     23,
+     24
+    ],
+    "img": "L-6GP02-JAN10-04.png",
+    "size": [
+     995,
+     13896
+    ],
+    "ms_page": 18,
+    "ms_img": "L-6GP02-JAN10-04-ms.png",
+    "ms_size": [
+     689,
+     553
+    ]
+   }
+  ]
+ },
+ {
+  "unit": "6GP02",
+  "series": "JUN10",
+  "qp": "LEG-6GP02-QP-JUN10.pdf",
+  "ms": "LEG-6GP02-MS-JUN10.pdf",
+  "ins": null,
+  "total": 160,
+  "items": [
+   {
+    "id": "L-6GP02-JUN10-01",
+    "q": 1,
+    "marks": 40,
+    "stem": "The British Constitution Study the following passage and answer the questions that follow. A Possible Codified Constitution for the UK Jack Straw, the Justice Secretary, has used a visit to Washington to hint that Britain could finally get a codified constitution spelling out citizens’ rights and codifying this country’s political system. He is already working on a new Bill of Rights and Responsibilities, clearly defining people’s relationship to the state, as part of a wide-ranging package of constitutional reform. But he has, for the first time, also said that the Bill could be a step towards a fully codified constitution to ‘bring us in line with the most progressive democracies around the world’. Britain’s constitution has developed in a haphazard fashion, building on common law, conventions, case law, historical documents, Acts of Parliament and European legislation. It is not set out clearly in any one document. Nor is there a single statement of citizens’ rights and freedoms. As Jack Straw put it yesterday: ‘Most people might struggle to put their finger on where their rights are’. Supporters argue that producing such a document could tackle disillusionment with politics, at the same time as setting new, clear limits on the power of the executive. Opponents of a codified constitution argue, ‘If it ain’t broke, don’t fix it,’ insisting that the existing arrangements, however piecemeal their development has been, have worked well in practice. There are, moreover, formidable practical problems to be overcome before such a document could be drawn up. Source: adapted from an article by Nigel Morris in The Independent , 14 February 2008",
+    "subs": [
+     {
+      "part": "a",
+      "marks": 5,
+      "text": "With reference to the source, describe three sources of the UK constitution."
+     },
+     {
+      "part": "b",
+      "marks": 10,
+      "text": "With reference to the source, and your own knowledge, explain the arguments in favour of a codified constitution for the UK."
+     },
+     {
+      "part": "c",
+      "marks": 25,
+      "text": "Make out a case against the adoption of a codified constitution for the UK."
+     }
+    ],
+    "shared": false,
+    "page": 2,
+    "pages": [
+     2,
+     3
+    ],
+    "img": "L-6GP02-JUN10-01.png",
+    "size": [
+     1164,
+     1164
+    ],
+    "ms_page": 4,
+    "ms_img": "L-6GP02-JUN10-01-ms.png",
+    "ms_size": [
+     689,
+     1445
+    ]
+   },
+   {
+    "id": "L-6GP02-JUN10-02",
+    "q": 2,
+    "marks": 40,
+    "stem": "The Prime Minister and the Cabinet Study the following two passages and answer the questions that follow. Source 1 A Cabinet Meeting The Prime Minister’s Spokesman began by giving a brief summary of Cabinet of the previous day to the assembled press. Cabinet had met for an hour and 40 minutes that morning. There had been the usual update from Geoff Hoon (Leader of the House of Commons) on parliamentary business, there had been a brief discussion on the Draft Legislative Programme being published tomorrow and there was an update from the Foreign Secretary on the situation in Burma. Most of the Cabinet was spent discussing the economy in a discussion led by the Chancellor of the Exchequer, where he emphasised the global nature of the economic situation we were facing at the moment – not only the global credit crunch, but also rising oil and food prices. Source: Prime Minister’s Office press briefing, 14 May 2008 Source 2 Gordon Brown’s First Cabinet Gordon Brown unveiled an almost completely new Cabinet today as he attempted to make good on his pledge for a ‘politics of change’ after the Blair years, including Britain’s first ever female Home Secretary and its youngest Foreign Secretary for 30 years. As part of a huge overhaul, the Prime Minister appointed Jacqui Smith, formerly the Chief Whip, as Home Secretary, and David Miliband as Foreign Secretary. As head of the Home Office, Ms Smith will be in charge of the battle against himself widely tipped as Mr Brown’s rival for the Labour leadership, before ruling himself out – said: ‘I’m tremendously honoured’. Source: adapted from ‘ Brown shuffles the pack for new Cabinet ’ in Times Online, 28 June 2007",
+    "subs": [
+     {
+      "part": "a",
+      "marks": 5,
+      "text": "With reference to Source 1, describe two types of issues discussed by the Cabinet."
+     },
+     {
+      "part": "b",
+      "marks": 10,
+      "text": "With reference to Source 2, and your own knowledge, what factors does the Prime Minister take into account when appointing cabinet ministers?"
+     },
+     {
+      "part": "c",
+      "marks": 25,
+      "text": "To what extent is the Cabinet an important body? Indicate your first question choice on this page. Put a cross in the box indicating the first question that you have chosen. If you change your mind, put a line through the box and then indicate your new question with a cross Chosen Question Number: Question 1 Question 2"
+     },
+     {
+      "part": "a",
+      "marks": 5,
+      "text": "((a) continued) ......................................................................................................................................................................................................................................."
+     },
+     {
+      "part": "b",
+      "marks": 10,
+      "text": "((b) continued) ...................................................................................................................................................................................................................................... ((b) continued) ......................................................................................................................................................................................................................................"
+     },
+     {
+      "part": "c",
+      "marks": 25,
+      "text": "((c) continued) ....................................................................................................................................................................................................................................... ((c) continued) ....................................................................................................................................................................................................................................... ((c) continued) ....................................................................................................................................................................................................................................... ((c) continued) ....................................................................................................................................................................................................................................... (Total for Question = 40 marks) SECTION B Answer EITHER Question 3 OR Question 4. EITHER"
+     }
+    ],
+    "shared": false,
+    "page": 3,
+    "pages": [
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14
+    ],
+    "img": "L-6GP02-JUN10-02.png",
+    "size": [
+     1164,
+     14508
+    ],
+    "ms_page": 6,
+    "ms_img": "L-6GP02-JUN10-02-ms.png",
+    "ms_size": [
+     689,
+     3008
+    ]
+   },
+   {
+    "id": "L-6GP02-JUN10-03",
+    "q": 3,
+    "marks": 40,
+    "stem": "",
+    "subs": [
+     {
+      "part": null,
+      "marks": 40,
+      "text": "To what extent does Parliament control executive power? OR"
+     }
+    ],
+    "shared": false,
+    "page": 14,
+    "pages": [
+     14
+    ],
+    "img": "L-6GP02-JUN10-03.png",
+    "size": [
+     1164,
+     117
+    ],
+    "ms_page": 11,
+    "ms_img": "L-6GP02-JUN10-03-ms.png",
+    "ms_size": [
+     689,
+     4084
+    ]
+   },
+   {
+    "id": "L-6GP02-JUN10-04",
+    "q": 4,
+    "marks": 40,
+    "stem": "",
+    "subs": [
+     {
+      "part": null,
+      "marks": 40,
+      "text": "How effectively does the judiciary protect civil liberties in the UK? Indicate your second question choice on this page. Put a cross in the box indicating the second question that you have chosen. If you change your mind, put a line through the box and then indicate your new question with a cross Chosen Question Number: Question 3 Question 4 (Total for Question = 40 marks)"
+     }
+    ],
+    "shared": false,
+    "page": 14,
+    "pages": [
+     14,
+     15,
+     16,
+     17,
+     18,
+     19,
+     20,
+     21,
+     22,
+     23,
+     24
+    ],
+    "img": "L-6GP02-JUN10-04.png",
+    "size": [
+     1164,
+     13897
+    ],
+    "ms_page": 18,
+    "ms_img": "L-6GP02-JUN10-04-ms.png",
+    "ms_size": [
+     689,
+     705
+    ]
+   }
+  ]
+ },
+ {
+  "unit": "6GP02",
+  "series": "JAN11",
+  "qp": "LEG-6GP02-QP-JAN11.pdf",
+  "ms": "LEG-6GP02-MS-JAN11.pdf",
+  "ins": null,
+  "total": 160,
+  "items": [
+   {
+    "id": "L-6GP02-JAN11-01",
+    "q": 1,
+    "marks": 40,
+    "stem": "House of Commons Study the following passage and answer the questions that follow. Extracts from three days proceedings of the House of Commons January 12, 2010 x\u0003 Questions to the Secretary of State for Health x\u0003 Third Reading of the Personal Care at Home Bill January 13, 2010 x\u0003 Questions to the Secretary of State for Scotland x\u0003 Questions to the Prime Minister x\u0003 Opposition Motion presented by the Leader of the Opposition: ‘ That this House notes with concern the increase in the number of young people not in employment, education or training….[continued]’ x\u0003 Report presented by the Select Committee on Foreign Affairs on global security in Afghanistan and Pakistan January 14, 2010 x\u0003 Public Bill Committee on the Financial Services Bill to consider proposed amendments to clause 26. Source: www.parliament.gov.uk, January, 2010.",
+    "subs": [
+     {
+      "part": "a",
+      "marks": 5,
+      "text": "With reference to the source , describe two functions of the House of Commons."
+     },
+     {
+      "part": "b",
+      "marks": 10,
+      "text": "With reference to the source, and your own knowledge, explain how the House of Commons can control the power of government."
+     },
+     {
+      "part": "c",
+      "marks": 25,
+      "text": "To what extent is the House of Commons effective in carrying out its various functions?"
+     }
+    ],
+    "shared": false,
+    "page": 2,
+    "pages": [
+     2
+    ],
+    "img": "L-6GP02-JAN11-01.png",
+    "size": [
+     794,
+     824
+    ],
+    "ms_page": 4,
+    "ms_img": "L-6GP02-JAN11-01-ms.png",
+    "ms_size": [
+     689,
+     1387
+    ]
+   },
+   {
+    "id": "L-6GP02-JAN11-02",
+    "q": 2,
+    "marks": 40,
+    "stem": "Prime Ministerial Power Study the following passage and answer the questions that follow. It is often asserted that ‘the British prime minister is as powerful as he or she wants to be’. Margaret Thatcher wanted to be dominant and ensured this by removing her political opponents in the cabinet and replacing them with people she could rely on. Tony Blair similarly strengthened his position by including his closest allies in the cabinet. Prime ministers who want to be dominant will take their prerogative powers and stretch them to the limits. This can also be seen in the area of foreign affairs. Both Tony Blair and Gordon Brown spent much time attempting to take a leading role in world affairs, including conducting wars and negotiating international treaties. This picture may nevertheless be misleading. There are powerful forces which can be ranged against them. The prime minister’s cabinet colleagues can turn against him or her, as occurred with Thatcher in 1990. In the case of Blair, his position was undermined by growing criticism within the party, particularly after the 2003 invasion of Iraq. The media, too, can become hostile. Brown received unfavourable press coverage and he was presented as a weak and indecisive leader. A prime minister’s strength also depends on many factors beyond his or her direct control. These include the size of the parliamentary majority and the course of world events. April, 2010.",
+    "subs": [
+     {
+      "part": "a",
+      "marks": 5,
+      "text": "With reference to the source, describe two limitations on prime ministerial power."
+     },
+     {
+      "part": "b",
+      "marks": 10,
+      "text": "With reference to the source, and your own knowledge, explain the prime minister’s prerogative powers."
+     },
+     {
+      "part": "c",
+      "marks": 25,
+      "text": "To what extent can the Prime Minister control the Cabinet? (Total for Section A = 40 marks) Indicate your first question choice on this page. Put a cross in the box indicating the first question that you have chosen. If you change your mind, put a line through the box and then indicate your new question with a cross Chosen Question Number: Question 1 Question 2"
+     },
+     {
+      "part": "a",
+      "marks": 5,
+      "text": "You should start the answer to part (b) on page 6 ((a) continued) ....................................................................................................................................................................................................................................... You should start the answer to part (b) on page 6"
+     },
+     {
+      "part": "b",
+      "marks": 10,
+      "text": "You should start the answer to part (c) on page 9 ((b) continued) ...................................................................................................................................................................................................................................... You should start the answer to part (c) on page 9 ((b) continued) ...................................................................................................................................................................................................................................... You should start the answer to part (c) on page 9"
+     },
+     {
+      "part": "c",
+      "marks": 25,
+      "text": "You should start the answer to Section B on page 15 ((c) continued) ....................................................................................................................................................................................................................................... You should start the answer to Section B on page 15 ((c) continued) ....................................................................................................................................................................................................................................... You should start the answer to Section B on page 15 ((c) continued) ....................................................................................................................................................................................................................................... You should start the answer to Section B on page 15 ((c) continued) ....................................................................................................................................................................................................................................... (Total for Question = 40 marks) (Total for Section A = 40 marks) SECTION B Answer EITHER Question 3 OR Question 4. EITHER"
+     }
+    ],
+    "shared": false,
+    "page": 3,
+    "pages": [
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14
+    ],
+    "img": "L-6GP02-JAN11-02.png",
+    "size": [
+     794,
+     2163
+    ],
+    "ms_page": 6,
+    "ms_img": "L-6GP02-JAN11-02-ms.png",
+    "ms_size": [
+     689,
+     2736
+    ]
+   },
+   {
+    "id": "L-6GP02-JAN11-03",
+    "q": 3,
+    "marks": 40,
+    "stem": "",
+    "subs": [
+     {
+      "part": null,
+      "marks": 40,
+      "text": "‘The UK constitution is no longer fit for purpose.’ Discuss. OR"
+     }
+    ],
+    "shared": false,
+    "page": 14,
+    "pages": [
+     14
+    ],
+    "img": "L-6GP02-JAN11-03.png",
+    "size": [
+     794,
+     113
+    ],
+    "ms_page": 10,
+    "ms_img": "L-6GP02-JAN11-03-ms.png",
+    "ms_size": [
+     689,
+     2905
+    ]
+   },
+   {
+    "id": "L-6GP02-JAN11-04",
+    "q": 4,
+    "marks": 40,
+    "stem": "",
+    "subs": [
+     {
+      "part": null,
+      "marks": 40,
+      "text": "Is the judiciary too powerful, or is it not powerful enough? (Total for Section B = 40 marks) Indicate your second question choice on this page. Put a cross in the box indicating the second question that you have chosen. If you change your mind, put a line through the box and then indicate your new question with a cross Chosen Question Number: Question 3 Question 4 (Total for Question = 40 marks) (Total for Section B = 40 marks)"
+     }
+    ],
+    "shared": false,
+    "page": 14,
+    "pages": [
+     14,
+     15,
+     16,
+     17,
+     18,
+     19,
+     20,
+     21,
+     22,
+     23
+    ],
+    "img": "L-6GP02-JAN11-04.png",
+    "size": [
+     794,
+     568
+    ],
+    "ms_page": 16,
+    "ms_img": "L-6GP02-JAN11-04-ms.png",
+    "ms_size": [
+     689,
+     608
+    ]
+   }
+  ]
+ },
+ {
+  "unit": "6GP02",
+  "series": "JUN11",
+  "qp": "LEG-6GP02-QP-JUN11.pdf",
+  "ms": "LEG-6GP02-MS-JUN11.pdf",
+  "ins": null,
+  "total": 160,
+  "items": [
+   {
+    "id": "L-6GP02-JUN11-01",
+    "q": 1,
+    "marks": 40,
+    "stem": "The Judiciary Study the following passage and answer the questions that follow. The government was slapped down in a judicial review by the Supreme Court when it ruled that a Treasury freeze on the bank accounts of suspected terrorists was illegal. A panel of seven judges allowed a challenge by five men (all suspected terrorists) who had had all their assets frozen under orders made when Gordon Brown was Chancellor of the Exchequer. The terrorists’ assets were frozen in 2006 as a result of an executive order. This had been issued in response to UN Security Council resolutions calling for steps to be taken to hit the financing of international terrorism. But the orders were not voted on in Parliament. Today the Supreme Court ruled that the Treasury had exceeded its powers, meaning that the orders were unlawful. The justices declared that if the Government considered ‘far-reaching measures’ were necessary to combat terrorism, ‘it must first obtain approval for them from Parliament’. The government has responded by saying it will ‘fast-track legislation’ through the Commons to make sure it can continue to freeze terrorists’ assets. Liberal Democrat home affairs spokesman Chris Huhne said: ‘It is simply not acceptable for Labour to behave as if we are a police state and go around arbitrarily arresting people or confiscating their property without due process under the rule of law. The Government’s desperation to avoid consulting Parliament is creating bad laws, legal defeats and hefty bills for the taxpayer. It has to stop.’ Source: adapted from Sky News online , January 27, 2010.",
+    "subs": [
+     {
+      "part": "a",
+      "marks": 5,
+      "text": "With reference to the source, why was the government criticised over the decision to freeze the assets of the suspected terrorists?"
+     },
+     {
+      "part": "b",
+      "marks": 10,
+      "text": "With reference to the source, and your own knowledge, explain judicial review and its importance."
+     },
+     {
+      "part": "c",
+      "marks": 25,
+      "text": "To what extent is there conflict between the judiciary and the executive in the UK?"
+     }
+    ],
+    "shared": false,
+    "page": 2,
+    "pages": [
+     2
+    ],
+    "img": "L-6GP02-JUN11-01.png",
+    "size": [
+     794,
+     744
+    ],
+    "ms_page": 4,
+    "ms_img": "L-6GP02-JUN11-01-ms.png",
+    "ms_size": [
+     689,
+     1326
+    ]
+   },
+   {
+    "id": "L-6GP02-JUN11-02",
+    "q": 2,
+    "marks": 40,
+    "stem": "Parliamentary reform Study the following passage and answer the questions that follow. Extracts from the document: ‘ The Coalition: our programme for government ’. We will establish five-year fixed term Parliaments. We will put a binding motion before the House of Commons stating that the next general election will be held on the first Thursday of May, 2015. Following this motion, we will legislate to make provision for fixed term Parliaments of five years. We will bring forward a Referendum Bill on electoral reform, which includes provision for the introduction of the Alternative Vote in the event of a positive result in the referendum, as well as for the creation of fewer and more equal sized constituencies. We will bring forward early legislation to introduce a power of recall, allowing voters to force a by-election where an MP is found to have engaged in serious wrongdoing. We will establish a committee to bring forward proposals for a wholly or mainly elected upper chamber on the basis of proportional representation. We will bring forward proposals… for reform to the House of Commons… starting with the proposed committee for management of backbench business. A House Business Committee, to consider government business, will be established by the third year of the Parliament. We will ensure that any petition that secures 100,000 signatures will be eligible for public debate in Parliament. Source: ‘ The Coalition: our programme for government ’, Cabinet Office, May 2010",
+    "subs": [
+     {
+      "part": "a",
+      "marks": 5,
+      "text": "With reference to the source, describe three proposals that seek to strengthen parliamentary representation by increasing popular participation."
+     },
+     {
+      "part": "b",
+      "marks": 10,
+      "text": "With reference to the source, and your own knowledge, explain how three of these proposals seek to make government more accountable to Parliament."
+     },
+     {
+      "part": "c",
+      "marks": 25,
+      "text": "To what extent will the coalition government’s proposals bring about an effective reform of Parliament? (Total for Section A = 40 marks) Indicate your first question choice on this page. Put a cross in the box indicating the first question that you have chosen. If you change your mind, put a line through the box and then indicate your new question with a cross Chosen Question Number: Question 1 Question 2"
+     },
+     {
+      "part": "a",
+      "marks": 5,
+      "text": "You should start the answer to part (b) on page 6 ((a) continued) ....................................................................................................................................................................................................................................... You should start the answer to part (b) on page 6"
+     },
+     {
+      "part": "b",
+      "marks": 10,
+      "text": "You should start the answer to part (c) on page 9 ((b) continued) ...................................................................................................................................................................................................................................... You should start the answer to part (c) on page 9 ((b) continued) ...................................................................................................................................................................................................................................... You should start the answer to part (c) on page 9"
+     },
+     {
+      "part": "c",
+      "marks": 25,
+      "text": "You should start the answer to Section B on page 15 ((c) continued) ....................................................................................................................................................................................................................................... You should start the answer to Section B on page 15 ((c) continued) ....................................................................................................................................................................................................................................... You should start the answer to Section B on page 15 ((c) continued) ....................................................................................................................................................................................................................................... You should start the answer to Section B on page 15 ((c) continued) ....................................................................................................................................................................................................................................... (Total for Question = 40 marks) (Total for Section A = 40 marks) SECTION B Answer EITHER Question 3 OR Question 4. EITHER"
+     }
+    ],
+    "shared": false,
+    "page": 3,
+    "pages": [
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14
+    ],
+    "img": "L-6GP02-JUN11-02.png",
+    "size": [
+     794,
+     2359
+    ],
+    "ms_page": 5,
+    "ms_img": "L-6GP02-JUN11-02-ms.png",
+    "ms_size": [
+     689,
+     2944
+    ]
+   },
+   {
+    "id": "L-6GP02-JUN11-03",
+    "q": 3,
+    "marks": 40,
+    "stem": "",
+    "subs": [
+     {
+      "part": null,
+      "marks": 40,
+      "text": "To what extent has the location of sovereignty in the UK changed in recent years? OR"
+     }
+    ],
+    "shared": false,
+    "page": 14,
+    "pages": [
+     14
+    ],
+    "img": "L-6GP02-JUN11-03.png",
+    "size": [
+     794,
+     113
+    ],
+    "ms_page": 10,
+    "ms_img": "L-6GP02-JUN11-03-ms.png",
+    "ms_size": [
+     689,
+     2814
+    ]
+   },
+   {
+    "id": "L-6GP02-JUN11-04",
+    "q": 4,
+    "marks": 40,
+    "stem": "",
+    "subs": [
+     {
+      "part": null,
+      "marks": 40,
+      "text": "Is the UK Prime Minister now effectively a president? (Total for Section B = 40 marks) Indicate your second question choice on this page. Put a cross in the box indicating the second question that you have chosen. If you change your mind, put a line through the box and then indicate your new question with a cross Chosen Question Number: Question 3 Question 4 (Total for Question = 40 marks) (Total for Section B = 40 marks)"
+     }
+    ],
+    "shared": false,
+    "page": 14,
+    "pages": [
+     14,
+     15,
+     16,
+     17,
+     18,
+     19,
+     20,
+     21,
+     22,
+     23,
+     24
+    ],
+    "img": "L-6GP02-JUN11-04.png",
+    "size": [
+     794,
+     582
+    ],
+    "ms_page": 15,
+    "ms_img": "L-6GP02-JUN11-04-ms.png",
+    "ms_size": [
+     689,
+     714
+    ]
+   }
+  ]
+ },
+ {
+  "unit": "6GP02",
+  "series": "JAN12",
+  "qp": "LEG-6GP02-QP-JAN12.pdf",
+  "ms": "LEG-6GP02-MS-JAN12.pdf",
+  "ins": null,
+  "total": 160,
+  "items": [
+   {
+    "id": "L-6GP02-JAN12-01",
+    "q": 1,
+    "marks": 40,
+    "stem": "Parliament Study the following passage and answer the questions that follow. Select Committees There is a House of Commons select committee for each government department, examining three aspects: spending, policies and administration. These departmental select committees have a minimum of 11 members, who decide upon a line of inquiry and then gather written and oral evidence. Findings are reported to the Commons, printed, and published on the Parliament website. The government then usually has 60 days to reply to the committee’s recommendations. Following the adoption by the House of Commons of recommendations from the Reform of the House of Commons Committee: x\u0003 Departmental select committee chairs are elected by their fellow MPs x\u0003 A backbench business committee has been established with the ability to schedule business in the Commons chamber and in Westminster Hall on days, or parts of days, set aside for non-government business. Legislative committees Both Houses of Parliament refer legislation to committees for detailed discussion and approval. These committees are part of the process of making laws. They scrutinise proposed laws and may consider amendments to improve the legislation. Amendments approved in legislative committees must be approved by the whole House. Source: adapted from www.parliament.gov.uk, October, 2010.",
+    "subs": [
+     {
+      "part": "a",
+      "marks": 5,
+      "text": "With reference to the source, why are legislative committees needed?"
+     },
+     {
+      "part": "b",
+      "marks": 10,
+      "text": "With reference to the source and your own knowledge, explain the ways in which backbench MPs can call government to account."
+     },
+     {
+      "part": "c",
+      "marks": 25,
+      "text": "To what extent has the formation of a coalition altered the relationship between Parliament and government?"
+     }
+    ],
+    "shared": false,
+    "page": 2,
+    "pages": [
+     2
+    ],
+    "img": "L-6GP02-JAN12-01.png",
+    "size": [
+     794,
+     863
+    ],
+    "ms_page": 3,
+    "ms_img": "L-6GP02-JAN12-01-ms.png",
+    "ms_size": [
+     689,
+     1062
+    ]
+   },
+   {
+    "id": "L-6GP02-JAN12-02",
+    "q": 2,
+    "marks": 40,
+    "stem": "The Judiciary Study the following passage and answer the questions that follow. The Constitutional Reform Act of 2005 guaranteed the rule of law. The rule of law is the foundation stone of any healthy democracy, in that it establishes that all conduct and behaviour throughout society should conform to a framework of law. Its principles include equality before the law and punishment only for breaches of law. The Constitutional Reform Act drew a better division between the roles of the Lord Chancellor and the Lord Chief Justice, as well as between the Lord Chancellor and the House of Lords, which now has its own Lord Speaker. The Lord Chancellor is bound by oath to preserve the principle of judicial independence. The Act also created the UK’s Supreme Court. Its opening in October 2009, together with the other reforms, marked the end of a long process towards establishing the separation of powers and the independence of the judiciary. The process by which judicial appointments are made is also more independent and distanced from government. Indeed, there is now no meaningful role for the government in the appointment of judges, except for the most senior. Even in the case of senior judges, the government’s influence is extremely limited. Source: adapted from a memorandum by Jack Straw to the Justice Select Committee, March, 2010.",
+    "subs": [
+     {
+      "part": "a",
+      "marks": 5,
+      "text": "With reference to the source, what is the rule of law?"
+     },
+     {
+      "part": "b",
+      "marks": 10,
+      "text": "With reference to the source and your own knowledge, explain how the independence of the judiciary is guaranteed."
+     },
+     {
+      "part": "c",
+      "marks": 25,
+      "text": "To what extent can judges check the power of the executive and the legislature? (Total for Section A = 40 marks) Indicate your first question choice on this page. Put a cross in the box indicating the first question that you have chosen. If you change your mind, put a line through the box and then indicate your new question with a cross Chosen Question Number: Question 1 Question 2"
+     },
+     {
+      "part": "a",
+      "marks": 5,
+      "text": "You should start the answer to part (b) on page 6 ((a) continued) ....................................................................................................................................................................................................................................... You should start the answer to part (b) on page 6"
+     },
+     {
+      "part": "b",
+      "marks": 10,
+      "text": "You should start the answer to part (c) on page 9 ((b) continued) ...................................................................................................................................................................................................................................... You should start the answer to part (c) on page 9 ((b) continued) ...................................................................................................................................................................................................................................... You should start the answer to part (c) on page 9"
+     },
+     {
+      "part": "c",
+      "marks": 25,
+      "text": "You should start the answer to Section B on page 15 ((c) continued) ....................................................................................................................................................................................................................................... You should start the answer to Section B on page 15 ((c) continued) ....................................................................................................................................................................................................................................... You should start the answer to Section B on page 15 ((c) continued) ....................................................................................................................................................................................................................................... You should start the answer to Section B on page 15 ((c) continued) ....................................................................................................................................................................................................................................... (Total for Question = 40 marks) (Total for Section A = 40 marks) SECTION B Answer EITHER Question 3 OR Question 4. EITHER"
+     }
+    ],
+    "shared": false,
+    "page": 3,
+    "pages": [
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14
+    ],
+    "img": "L-6GP02-JAN12-02.png",
+    "size": [
+     794,
+     2189
+    ],
+    "ms_page": 4,
+    "ms_img": "L-6GP02-JAN12-02-ms.png",
+    "ms_size": [
+     689,
+     503
+    ]
+   },
+   {
+    "id": "L-6GP02-JAN12-03",
+    "q": 3,
+    "marks": 40,
+    "stem": "",
+    "subs": [
+     {
+      "part": null,
+      "marks": 40,
+      "text": "To what extent have constitutional reforms since 1997 reduced the powers of UK governments? OR"
+     }
+    ],
+    "shared": false,
+    "page": 14,
+    "pages": [
+     14
+    ],
+    "img": "L-6GP02-JAN12-03.png",
+    "size": [
+     794,
+     134
+    ],
+    "ms_page": 5,
+    "ms_img": "L-6GP02-JAN12-03-ms.png",
+    "ms_size": [
+     689,
+     6726
+    ]
+   },
+   {
+    "id": "L-6GP02-JAN12-04",
+    "q": 4,
+    "marks": 40,
+    "stem": "",
+    "subs": [
+     {
+      "part": null,
+      "marks": 40,
+      "text": "Are UK prime ministers as powerful as is sometimes claimed? (Total for Section B = 40 marks) Indicate your second question choice on this page. Put a cross in the box indicating the second question that you have chosen. If you change your mind, put a line through the box and then indicate your new question with a cross Chosen Question Number: Question 3 Question 4 (Total for Question = 40 marks) (Total for Section B = 40 marks)"
+     }
+    ],
+    "shared": false,
+    "page": 14,
+    "pages": [
+     14,
+     15,
+     16,
+     17,
+     18,
+     19,
+     20,
+     21,
+     22,
+     23
+    ],
+    "img": "L-6GP02-JAN12-04.png",
+    "size": [
+     794,
+     568
+    ],
+    "ms_page": 16,
+    "ms_img": "L-6GP02-JAN12-04-ms.png",
+    "ms_size": [
+     689,
+     733
+    ]
+   }
+  ]
+ },
+ {
+  "unit": "6GP02",
+  "series": "JUN12",
+  "qp": "LEG-6GP02-QP-JUN12.pdf",
+  "ms": "LEG-6GP02-MS-JUN12.pdf",
+  "ins": null,
+  "total": 0,
+  "items": [
+   {
+    "id": "L-6GP02-JUN12-01",
+    "q": 1,
+    "marks": 0,
+    "stem": "",
+    "subs": [
+     {
+      "part": null,
+      "marks": 0,
+      "text": "*$*! 1/<A*ADA*1/6 \u0002DA G1; < G!;! /!F!; AD;/! */A1 \u0018 A*1/ \u0018/ G! /!F!; ;!\u0018A! \u0018 3\u0018A(G\u0018I A1 \u0018 1 *$*! 1/<A*ADA*1/6 G\u0018/A \u0018\u00191D; A1 \u0019! A(! 3\u0018;AI 1$ ;\u0018 * \u0018- !.1 ;\u0018A* \u0018/ 1/<A*ADA*1/\u0018- ;!$1;.6 \u0013(*< *< (1G G! \u0019!'*/ A1 ;!<(\u00183! A(! G\u0018I G! 1 31-*A* < <1 A(\u0018A *A *< .1;! 13!/ .1;! 3-D;\u0018- \u0018/ .1;! ;!\u0018- $1; *A*J!/<6 \u00121D; ! \u0018 \u00183A! $;1. \u0004\u0018F* *-*\u0019\u0018/ :< \u0019-1' \u0012!3A!.\u0019!; CK2K ; 4\u00185 \u0016*A( ;!$!;!/ ! A1 A(! <1D; ! 1DA-*/! 9>* 1/<A*ADA*1/\u0018- ;!$1;.< 3;131<! \u0019I \u0004\u0018F* *-*\u0019\u0018/ 6 - / 4\u00195 \u0016*A( ;!$!;!/ ! A1 A(! <1D; ! \u0018/ I1D; 1G/ ,/1G-! '! !H3-\u0018*/ A(! \u0018;'D.!/A< */ $\u0018F1D; 1$ */A;1 D */' \u0018 1 *$*! 1/<A*ADA*1/6 -+A/ 4 5 \u00131 G(\u0018A !HA!/A (\u0018F! A(! 1\u0018-*A*1/ '1F!;/.!/A:< 3;131<\u0018-< A1 ;!$1;. A(! \u0014 1/<A*ADA*1/ \u0019!!/ 1/A;1F!;<*\u0018-8 -; / -\u0012*9\u0016& *3 \u000f< 49$*( ; !A '\u00163%4/ .\u0012*9\u0016& *3 \u0011 \u00189$*( \u0001 !A '\u00163%40 \b(\u001b$\u0018\u00169 @*<3 $349 2< 49$*( \u0018#*$\u0018 *( 9#$4 ,\u0016\" 1 \u000e<9 \u0016 \u00183*44 $( 9# \u0017*? $(\u001b$\u0018\u00169$(\" 9# $349 2< 49$*( 9#\u00169 @*< #\u0016= \u0018#*4 (1 \b @*< \u0018#\u0016(\" @*<3 '$(\u001b\u001a ,<9 \u0016 &$( 9#3*<\"# 9# \u0017*? \u0016(\u001b 9# ( $(\u001b$\u0018\u00169 @*<3 ( > 2< 49$*( >$9# \u0016 \u00183*44 \u0003(1<!/ \u0010D!<A*1/ D.\u0019!; \u000f< 49$*( + \u000f< 49$*( ; 4\u00185 666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666 \u00171D <(1D- <A\u0018;A A(! \u0018/<G!; A1 3\u0018;A 4\u00195 1/ 3\u0018'! > 44\u00185 1/A*/D! 5 666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666 - / \u00171D <(1D- <A\u0018;A A(! \u0018/<G!; A1 3\u0018;A 4\u00195 1/ 3\u0018'! > 4\u00195 666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666 \u00171D <(1D- <A\u0018;A A(! \u0018/<G!; A1 3\u0018;A 4 5 1/ 3\u0018'! 0 44\u00195 1/A*/D! 5 66666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666 \u00171D <(1D- <A\u0018;A A(! \u0018/<G!; A1 3\u0018;A 4 5 1/ 3\u0018'! 0 44\u00195 1/A*/D! 5 66666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666 -+A/ \u00171D <(1D- <A\u0018;A A(! \u0018/<G!; A1 3\u0018;A 4 5 1/ 3\u0018'! 0 4 5 666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666 \u00171D <(1D- <A\u0018;A A(! \u0018/<G!; A1 \u0012! A*1/ \u0002 1/ 3\u0018'! 2% 44 5 1/A*/D! 5 666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666 \u00171D <(1D- <A\u0018;A A(! \u0018/<G!; A1 \u0012! A*1/ \u0002 1/ 3\u0018'! 2% 44 5 1/A*/D! 5 666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666 \u00171D <(1D- <A\u0018;A A(! \u0018/<G!; A1 \u0012! A*1/ \u0002 1/ 3\u0018'! 2% 44 5 1/A*/D! 5 666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666 \u00171D <(1D- <A\u0018;A A(! \u0018/<G!; A1 \u0012! A*1/ \u0002 1/ 3\u0018'! 2% 44 5 1/A*/D! 5 666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666 -; / -\u0012*9\u0016& *3 \u000f< 49$*( !A '\u00163%4/ .\u0012*9\u0016& *3 \u0011 \u00189$*( \u0001 !A '\u00163%40 \u0011\u0004\u0003\u0012\b \u0002 \u0001(4> 3 \u0004\b\u0012\u0007\u0004\u0010 \u000f< 49$*( : \u0010 \u000f< 49$*( !1 \u0004\b\u0012\u0007\u0004\u0010 : \b1G !$$! A*F! \u0018;! \u0019\u0018 ,\u0019!/ ( \u000f<8 -\u0012*9\u0016& *3 \u000f< 49$*( : !A '\u00163%4/ \u0010 ! \u00131 G(\u0018A !HA!/A 1 +D '!< 3;1A! A */ *F* D\u0018- ;*'(A< \u0018/ $;!! 1.< */ A(! \u0014 8 -\u0012*9\u0016& *3 \u000f< 49$*( ! !A '\u00163%4/ .\u0012*9\u0016& *3 \u0011 \u00189$*( \u0002 !A '\u00163%40 \b(\u001b$\u0018\u00169 @*<3 4 \u0018*(\u001b 2< 49$*( \u0018#*$\u0018 *( 9#$4 ,\u0016\" 1 \u000e<9 \u0016 \u00183*44 $( 9# \u0017*? $(\u001b$\u0018\u00169$(\" 9# 4 \u0018*(\u001b 2< 49$*( 9#\u00169 @*< #\u0016= \u0018#*4 (1 \b @*< \u0018#\u0016(\" @*<3 '$(\u001b\u001a ,<9 \u0016 &$( 9#3*<\"# 9# \u0017*? \u0016(\u001b 9# ( $(\u001b$\u0018\u00169 @*<3 ( > 2< 49$*( >$9# \u0016 \u00183*44 \u0003(1<!/ \u0010D!<A*1/ D.\u0019!; \u000f< 49$*( : \u000f< 49$*( ! -\u0012*9\u0016& *3 \u000f< 49$*( !A '\u00163%4/ .\u0012*9\u0016& *3 \u0011 \u00189$*( \u0002 !A '\u00163%40 \u0012 \u0012\u0001 \u0005 \u0010 \u000e\u0001\u000e\u0004\u0010 A \u0001\u0010 \u0011 \u0002 \u0001 \u000e\u0001\u0006\u0004"
+     }
+    ],
+    "shared": false,
+    "page": 3,
+    "pages": [
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15,
+     23,
+     24
+    ],
+    "img": "L-6GP02-JUN12-01.png",
+    "size": [
+     794,
+     8865
+    ],
+    "ms_page": 3,
+    "ms_img": "L-6GP02-JUN12-01-ms.png",
+    "ms_size": [
+     690,
+     416
+    ]
+   }
+  ]
+ },
+ {
+  "unit": "6GP02",
+  "series": "JUN16",
+  "qp": "LEG-6GP02-QP-JUN16.pdf",
+  "ms": "LEG-6GP02-MS-JUN16.pdf",
+  "ins": null,
+  "total": 160,
+  "items": [
+   {
+    "id": "L-6GP02-JUN16-01",
+    "q": 1,
+    "marks": 40,
+    "stem": "Study the following passage and answer the questions that follow. Parliament Committee work is an important aspect of Parliament’s role; both Houses refer legislation to committees for detailed discussion and approval. These legislative committees are part of the process of making laws. House of Commons Select Committees are largely concerned with examining the work of government departments. There is a Commons Select Committee for each government department, examining three aspects: spending, policies and administration. Some committees have a non-departmental role that crosses boundaries, such as the Public Accounts or Environmental Audit Committees. Other Commons Committees are involved in a range of ongoing investigations, like administration of the House itself or allegations about the conduct of individual MPs. Findings of the committees are reported to the Commons, printed, and published on the Parliament website. The government then usually has 60 days to reply to a committee’s recommendations. Particularly influential have been the televised sessions and subsequent hard-hitting reports issued by the Home Affairs Committee concerning immigration, the performance of the Border Agency and the relationships between police, media and a high profile criminal investigation. Similarly, the Culture, Media and Sport Committee attracted much attention for its intense questioning of witnesses when it looked into phone hacking allegations by the media and in its pre- appointment hearing for the Government’s preferred candidate as Chair of the BBC Trust, Rona Fairhead, CBE. Following the adoption by the House of recommendations from the Reform of the House of Commons Committee (which was chaired by the former MP, Dr Tony Wright) the majority of Select Committee Chairs are now elected by their fellow MPs. This applies both to departmental committees and non-departmental ones, which include Political & Constitutional Reform, Procedure and Public Administration committees. There is also a Backbench Business Committee, which has been established with the ability to decide business in the Commons Chamber and in Westminster Hall on days, or parts of days, set aside for non-government business. (Source: adapted from http://www.parliament.uk/about/how/committees/select/ (2014))",
+    "subs": [
+     {
+      "part": "a",
+      "marks": 5,
+      "text": "With reference to the source, outline three types of committees operating in the House of Commons."
+     },
+     {
+      "part": "b",
+      "marks": 10,
+      "text": "With reference to the source and your own knowledge, how effective are the Commons committees?"
+     },
+     {
+      "part": "c",
+      "marks": 25,
+      "text": "Excluding committees, assess the means by which Parliament is able to control the executive."
+     }
+    ],
+    "shared": false,
+    "page": 2,
+    "pages": [
+     2
+    ],
+    "img": "L-6GP02-JUN16-01.png",
+    "size": [
+     794,
+     948
+    ],
+    "ms_page": 4,
+    "ms_img": "L-6GP02-JUN16-01-ms.png",
+    "ms_size": [
+     711,
+     1357
+    ]
+   },
+   {
+    "id": "L-6GP02-JUN16-02",
+    "q": 2,
+    "marks": 40,
+    "stem": "Study the following passage and answer the questions that follow. The Prime Minister and Cabinet There is no constitutional definition of the British Prime Minister’s (PM) role or any authoritative specification of the office’s functions, powers and responsibilities. They are a matter of convention and usage, not statute, and are thus, to a large degree, flexible and subject to variation and change over time. Official guidance on the PM’s role is limited. The draft Cabinet Manual describes the PM as head of the government, chief adviser to the Sovereign, and chair of the Cabinet. The PM is thus responsible for appointing ministers, orchestrating the Cabinet committee system, and the overall organisation of the executive and allocation of functions between ministers and departments (this latter role is also noted in the Ministerial Code ). The PM also has responsibility for dismissing ministers. The Cabinet is described in the Cabinet Manual as ‘the ultimate decision-making body of the UK Executive’, while the PM is said to ‘usually take the lead on significant matters of state’. In our view, the Prime Minister’s role and powers cannot and should not be considered as separate from the role of the Cabinet in our system of government. Effective and successful Cabinet government needs a strong Prime Minister (and in the coalition context a strong Deputy Prime Minister too) to set the tone and provide a sense of direction and overall strategy. The advent of coalition government in May 2010 impacted on powers and responsibilities normally regarded as belonging to the Prime Minister alone. Under the Coalition Agreement for Stability and Reform , the Prime Minister was obliged to consult and agree with the Deputy Prime Minister over the appointment, reshuffling and sacking of ministers. The PM hires and fires but must fully consult, and the allocation of posts between the parties in the coalition is expected to operate on a ‘one-in, one-out’ rule to maintain the agreed balance between the two coalition partners. The Prime Minister’s patronage power in all governments is subject in practice to political constraints, but during the 2010 coalition this was a new formal limitation. (Source: adapted from Professor K Theakston and Dr. T Heppell (2012) www.parliament.uk, http://www.publications.parliament.uk/pa/cm201012/cmselect/cmpolcon/writev/842/m9.htm)",
+    "subs": [
+     {
+      "part": "a",
+      "marks": 5,
+      "text": "With reference to the source, outline three aspects of the Prime Minister’s role in relation to ministers and their departments."
+     },
+     {
+      "part": "b",
+      "marks": 10,
+      "text": "With reference to the source and your own knowledge, what impact has coalition government had on the office of Prime Minister?"
+     },
+     {
+      "part": "c",
+      "marks": 25,
+      "text": "To what extent is the Prime Minister free from effective political constraints? TOTAL FOR SECTION A = 40 MARKS Indicate which question you are answering by marking a cross in the box . If you change your mind, put a line through the box and then indicate your new question with a cross . Chosen question number: Question 1 Question 2"
+     },
+     {
+      "part": "a",
+      "marks": 0,
+      "text": "You should start the answer to part (b) on page 6 ((a) continued) .......................................................................................................................................................................................................................................... You should start the answer to part (b) on page 6"
+     },
+     {
+      "part": "b",
+      "marks": 0,
+      "text": "You should start the answer to part (c) on page 9 ((b) continued) .......................................................................................................................................................................................................................................... You should start the answer to part (c) on page 9 ((b) continued) .......................................................................................................................................................................................................................................... You should start the answer to part (c) on page 9"
+     },
+     {
+      "part": "c",
+      "marks": 0,
+      "text": "You should start the answer to Section B on page 15 ((c) continued) ........................................................................................................................................................................................................................................... You should start the answer to Section B on page 15 ((c) continued) ........................................................................................................................................................................................................................................... You should start the answer to Section B on page 15 ((c) continued) ........................................................................................................................................................................................................................................... You should start the answer to Section B on page 15 ((c) continued) .......................................................................................................................................................................................................................................... (Total for Question = 40 marks) TOTAL FOR SECTION A = 40 MARKS SECTION B Answer EITHER Question 3 OR Question 4. EITHER"
+     }
+    ],
+    "shared": false,
+    "page": 3,
+    "pages": [
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14
+    ],
+    "img": "L-6GP02-JUN16-02.png",
+    "size": [
+     794,
+     2261
+    ],
+    "ms_page": 6,
+    "ms_img": "L-6GP02-JUN16-02-ms.png",
+    "ms_size": [
+     711,
+     2795
+    ]
+   },
+   {
+    "id": "L-6GP02-JUN16-03",
+    "q": 3,
+    "marks": 40,
+    "stem": "",
+    "subs": [
+     {
+      "part": null,
+      "marks": 40,
+      "text": "‘Arguments in favour of further constitutional reform are more convincing than those against.’ Discuss. OR"
+     }
+    ],
+    "shared": false,
+    "page": 14,
+    "pages": [
+     14
+    ],
+    "img": "L-6GP02-JUN16-03.png",
+    "size": [
+     794,
+     131
+    ],
+    "ms_page": 11,
+    "ms_img": "L-6GP02-JUN16-03-ms.png",
+    "ms_size": [
+     711,
+     3063
+    ]
+   },
+   {
+    "id": "L-6GP02-JUN16-04",
+    "q": 4,
+    "marks": 40,
+    "stem": "",
+    "subs": [
+     {
+      "part": null,
+      "marks": 40,
+      "text": "To what extent are judges better guardians of rights and civil liberties than Parliament or the executive? TOTAL FOR SECTION B = 40 MARKS Indicate which question you are answering by marking a cross in the box . If you change your mind, put a line through the box and then indicate your new question with a cross . Chosen question number: Question 3 Question 4 (Total for Question = 40 marks) TOTAL FOR SECTION B = 40 MARKS"
+     }
+    ],
+    "shared": false,
+    "page": 14,
+    "pages": [
+     14,
+     15,
+     16,
+     17,
+     18,
+     19,
+     20,
+     21,
+     22,
+     23
+    ],
+    "img": "L-6GP02-JUN16-04.png",
+    "size": [
+     794,
+     507
+    ],
+    "ms_page": 17,
+    "ms_img": "L-6GP02-JUN16-04-ms.png",
+    "ms_size": [
+     711,
+     807
+    ]
+   }
+  ]
+ },
+ {
+  "unit": "6GP02",
+  "series": "JUN17",
+  "qp": "LEG-6GP02-QP-JUN17.pdf",
+  "ms": "LEG-6GP02-MS-JUN17.pdf",
+  "ins": null,
+  "total": 160,
+  "items": [
+   {
+    "id": "L-6GP02-JUN17-01",
+    "q": 1,
+    "marks": 40,
+    "stem": "Study the following passage and answer the questions that follow. Judges and Civil Liberties The work of judges is subject to scrutiny more than ever before; our work is now being discussed far more by politicians, journalists and indeed members of the public. This is because judges are being asked to determine more public policy issues, with the growth of judicial review, human rights, EU treaty matters and the ever- increasing power of the executive. There is a consequent need for a judiciary which protects citizens from administrative abuses and maintains the rule of law. The impact of the Human Rights Act 1998 has been revolutionary. It has inevitably heightened tensions in judicial decision-making. The 1998 Act is a command by Parliament to the judiciary to ‘make law’ in areas in which the judiciary has traditionally been reluctant to intervene or even prohibited from intervening. The effect of the 1998 Act is, in summary terms, threefold. Firstly, judges are now called upon more frequently to rule on moral and political issues, given that is what human rights involve. This means that we have to engage in a review of the merits of any decision or action which impinges on an individual’s fundamental rights. Before the 1998 Act, our role in relation to government acts was more limited. Secondly, judges must perform a quasi-statute-writing function, the Act requires judges to read and give effect to legislation ‘so far as it is possible to do so … in a way which is compatible with the Convention rights’. If legislation does not appear to comply, we must, if we can, recast it so that it does comply. Thirdly, under section 4 of that Act, judges must tell Parliament when legislation cannot be made to comply and, with one exception (prisoners’ votes), it has made changes to comply. These judicial powers are new in the United Kingdom; they were conferred by Parliament not grabbed by the judges. In a country with a written constitution (i.e. in almost every other democratic country in the world) these powers would be unsurprising. At least in the view of many legal and political thinkers, these powers are necessary if the rule of law is to prevail, particularly considering the ever-greater powers of the executive branch of government. (Source: adapted from Lord Neuberger ‘Judge not, that ye be not judged’ FA Mann Lecture Jan 2015)",
+    "subs": [
+     {
+      "part": "a",
+      "marks": 5,
+      "text": "With reference to the source, outline three reasons why judges are now subject to greater scrutiny."
+     },
+     {
+      "part": "b",
+      "marks": 10,
+      "text": "With reference to the source and your own knowledge, explain how the Human Rights Act has changed the role of judges."
+     },
+     {
+      "part": "c",
+      "marks": 25,
+      "text": "To what extent are judges free from bias (neutral) and sufficiently independent from other branches of government? OR"
+     }
+    ],
+    "shared": false,
+    "page": 2,
+    "pages": [
+     2,
+     3
+    ],
+    "img": "L-6GP02-JUN17-01.png",
+    "size": [
+     794,
+     1001
+    ],
+    "ms_page": 4,
+    "ms_img": "L-6GP02-JUN17-01-ms.png",
+    "ms_size": [
+     690,
+     1481
+    ]
+   },
+   {
+    "id": "L-6GP02-JUN17-02",
+    "q": 2,
+    "marks": 40,
+    "stem": "Study the following passage and answer the questions which follow. Parliament Parliament came under heavy criticism in the 20th century and was seen to be failing in its core functions. However, much has changed in the last twenty years and the topic of ‘Does Parliament matter?’ needs to be revisited and reconsidered. In this period, we have seen Parliament reassert its power. Parliament has benefited from a decline in the cohesion of political parties, which were constraining its independence. Next, there has been a growth in the independence and importance of Select Committees, whose reports make a difference to policy decisions. Also, the changes in the structure of the House of Lords since 1999 have made that House much more dynamic by removing the in-built Conservative majority. Finally, the role of backbench MPs has been improved through their ability to set agenda items. All of these factors make a difference to Parliament and how it functions. In addition, we have seen subtle changes to the process of passing legislation. The actual process remains unchanged and goes through the same mechanisms. However, there have emerged ‘handling strategies’ with legislation, whereby there are a series of consultations between both houses of Parliament to smooth out potential problems around certain bills. In particular, a department that is sponsoring a bill now goes to greater lengths to ensure that Parliament will accept its proposals and knows that the bill may come under more intense scrutiny in both houses and in the committee stages. Dissent among government backbenchers will be exploited by the House of Lords. If dissent exists, then ministers will know they will have to make concessions in the Commons and that this will strengthen the hand of the Lords, who may become more assertive. Evidence of Parliament’s revival can be seen in the defeats of both Blair and Brown over their attempts to increase the number of days suspects can be held in detention. Cameron suffered a defeat as head of the coalition in asking for support to take military action against Syria. Similarly, as head of a Conservative-only government, Cameron was concerned that he did not have strong enough backbench support to reform human rights legislation as the manifesto had promised, and this measure was omitted from the first Queen’s Speech in summer 2015. (Source: adapted from Professor Meg Russell UCL Constitution Unit ‘Does Parliament matter?’ Lecture 14th October 2014)",
+    "subs": [
+     {
+      "part": "a",
+      "marks": 5,
+      "text": "With reference to the source, outline three ways in which Parliamentary power has been strengthened."
+     },
+     {
+      "part": "b",
+      "marks": 10,
+      "text": "With reference to the source and your own knowledge, how significant has the role of the House of Lords become in the passing of legislation?"
+     },
+     {
+      "part": "c",
+      "marks": 25,
+      "text": "To what extent and in what ways does Parliament still require major reform? Indicate which question you are answering by marking a cross in the box . If you change your mind, put a line through the box and then indicate your new question with a cross . Chosen question number: Question 1 Question 2"
+     },
+     {
+      "part": "a",
+      "marks": 0,
+      "text": "You should start the answer to part (b) on page 6 ((a) continued) .......................................................................................................................................................................................................................................... You should start the answer to part (b) on page 6"
+     },
+     {
+      "part": "b",
+      "marks": 0,
+      "text": "You should start the answer to part (c) on page 9 ((b) continued) .......................................................................................................................................................................................................................................... You should start the answer to part (c) on page 9 ((b) continued) .......................................................................................................................................................................................................................................... You should start the answer to part (c) on page 9"
+     },
+     {
+      "part": "c",
+      "marks": 0,
+      "text": "You should start the answer to Section B on page 15 ((c) continued) ........................................................................................................................................................................................................................................... You should start the answer to Section B on page 15 ((c) continued) ........................................................................................................................................................................................................................................... You should start the answer to Section B on page 15 ((c) continued) ........................................................................................................................................................................................................................................... You should start the answer to Section B on page 15 ((c) continued) .......................................................................................................................................................................................................................................... (Total for Question = 40 marks) TOTAL FOR SECTION A = 40 MARKS SECTION B Answer EITHER Question 3 OR Question 4. EITHER"
+     }
+    ],
+    "shared": false,
+    "page": 3,
+    "pages": [
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14
+    ],
+    "img": "L-6GP02-JUN17-02.png",
+    "size": [
+     794,
+     2274
+    ],
+    "ms_page": 6,
+    "ms_img": "L-6GP02-JUN17-02-ms.png",
+    "ms_size": [
+     690,
+     3050
+    ]
+   },
+   {
+    "id": "L-6GP02-JUN17-03",
+    "q": 3,
+    "marks": 40,
+    "stem": "",
+    "subs": [
+     {
+      "part": null,
+      "marks": 40,
+      "text": "‘The Cabinet is the most important limitation on Prime Ministerial power.’ Discuss. OR"
+     }
+    ],
+    "shared": false,
+    "page": 14,
+    "pages": [
+     14
+    ],
+    "img": "L-6GP02-JUN17-03.png",
+    "size": [
+     794,
+     113
+    ],
+    "ms_page": 11,
+    "ms_img": "L-6GP02-JUN17-03-ms.png",
+    "ms_size": [
+     690,
+     3034
+    ]
+   },
+   {
+    "id": "L-6GP02-JUN17-04",
+    "q": 4,
+    "marks": 40,
+    "stem": "",
+    "subs": [
+     {
+      "part": null,
+      "marks": 40,
+      "text": "To what extent has Scottish and Welsh devolution been the most significant change to the constitution of the UK in modern times? Indicate which question you are answering by marking a cross in the box . If you change your mind, put a line through the box and then indicate your new question with a cross . Chosen question number: Question 3 Question 4 (Total for Question = 40 marks) TOTAL FOR SECTION B = 40 MARKS"
+     }
+    ],
+    "shared": false,
+    "page": 14,
+    "pages": [
+     14,
+     15,
+     16,
+     17,
+     18,
+     19,
+     20,
+     21,
+     22,
+     23
+    ],
+    "img": "L-6GP02-JUN17-04.png",
+    "size": [
+     794,
+     518
+    ],
+    "ms_page": 16,
+    "ms_img": "L-6GP02-JUN17-04-ms.png",
+    "ms_size": [
+     690,
+     876
+    ]
+   }
+  ]
+ },
+ {
+  "unit": "6GP02",
+  "series": "JUN18",
+  "qp": "LEG-6GP02-QP-JUN18.pdf",
+  "ms": "LEG-6GP02-MS-JUN18.pdf",
+  "ins": null,
+  "total": 160,
+  "items": [
+   {
+    "id": "L-6GP02-JUN18-01",
+    "q": 1,
+    "marks": 40,
+    "stem": "Study the following passage and answer the questions that follow. The Constitution The absence of a UK codified constitution is regarded by some to be of substantial significance and a major problem, but this position is not shared by all. There is disagreement about whether existing UK arrangements are desirable, or whether a codified constitution of some kind should be adopted. It is often held that establishing a codified UK constitution, where none already exists, would be a difficult task because of the antiquity and continuity of the UK constitution and its flexibility. It is also suggested that the lack of a critical moment at some point in history provided by military defeat, colonial independence or revolution, helps explain why the UK does not have a codified constitution. At the heart of the debate surrounding the reform of the UK’s constitution lie assessments of ‘parliamentary sovereignty’. This is a controversial subject, with disputes about both its nature and desirability. Many see the loss of parliamentary sovereignty as politically destabilising for the country. There is a debate over whether a Parliament can create a codified constitution, given the principle of parliamentary sovereignty and it not being able to bind its successors. In addition, who other than a supreme parliament could construct a codified constitution and how could it do that and please all political viewpoints? The commonly held view is that there is, in practice, a direct choice between either the retention of parliamentary sovereignty or the establishment of a codified constitution. On the other hand some suggest that a codified constitution could be compatible with continuation of parliamentary sovereignty. According to this view, it is possible that the content of a codified UK settlement could include reference to parliamentary sovereignty. A text could bring together the fundamental principles, sometimes called conventions, of our constitutional arrangements the most important of which is that Parliament is sovereign. (Source: adapted from Dr Andrew Blick Kings College London ‘Codifying - or not codifying - the UK constitution.’ 2007)",
+    "subs": [
+     {
+      "part": "a",
+      "marks": 5,
+      "text": "With reference to the source, why is codification seen as a difficult task?"
+     },
+     {
+      "part": "b",
+      "marks": 10,
+      "text": "With reference to the source and your own knowledge, what tensions exist between creating a codified constitution and retaining the principle of parliamentary sovereignty?"
+     },
+     {
+      "part": "c",
+      "marks": 25,
+      "text": "Assess the impact of the reforms that have been made to the UK constitution since 1997. OR"
+     }
+    ],
+    "shared": false,
+    "page": 2,
+    "pages": [
+     2,
+     3
+    ],
+    "img": "L-6GP02-JUN18-01.png",
+    "size": [
+     794,
+     1011
+    ],
+    "ms_page": 4,
+    "ms_img": "L-6GP02-JUN18-01-ms.png",
+    "ms_size": [
+     690,
+     1768
+    ]
+   },
+   {
+    "id": "L-6GP02-JUN18-02",
+    "q": 2,
+    "marks": 40,
+    "stem": "Study the following passage and answer the questions that follow . The Prime Minister and Cabinet The rise in the power of the Prime Minister at the expense of the Cabinet did not begin in 1997; it can be traced back more than four decades ago when Richard Crossman highlighted the phrase ‘Prime Ministerial government’. The period since 1997 has seen an unprecedented further concentration of power in the Prime Minister and the decline of the Cabinet. Cabinet Ministers have seen their power fall owing to a number of factors. Primarily, Cabinet Ministers have lost their collective voice in preference for ‘sofa government’ where decisions are not made as a group but in one-to-one meetings. The media and the message have become all important and this has been centralised through the office of the Prime Minister. Most ministers have become little more than spokespersons for the policies of political appointees in Number Ten. The situation is further compromised for Cabinet Ministers who are not fully consulted on new legislation and merely nod things through at Cabinet; they are effectively by-passed. In essence this is part of a wider problem for Cabinet Ministers for the load of government business is too heavy for them, and there are limitations of a twenty or so strong body for effective decision making. However, there is a case that the Cabinet can and does fight back. Mrs. Thatcher declared it was a loss of confidence in her Cabinet that led to her resignation. John Major had trouble in ensuring he had Cabinet loyalty and indeed one member of his Cabinet, John Redwood, challenged Major for the leadership in 1995. A Prime Minister can become weak if the Cabinet is divided on major issues. This happened to David Cameron when senior figures such as Boris Johnson and Michael Gove became central figures in the Leave Campaign, and as this camp ultimately won the Referendum in June 2016, these Cabinet colleagues undermined his authority as Prime Minister. (Source: adapted from Roger Gough ‘An end to sofa government: better workings of Prime Minister and Cabinet.’ 2011)",
+    "subs": [
+     {
+      "part": "a",
+      "marks": 5,
+      "text": "With reference to the source, how have Cabinet Ministers seen their power decline?"
+     },
+     {
+      "part": "b",
+      "marks": 10,
+      "text": "With reference to the source and your own knowledge, how can the Cabinet effectively challenge a Prime Minister?"
+     },
+     {
+      "part": "c",
+      "marks": 25,
+      "text": "To what extent has the office of Prime Minister become ‘presidential’? TOTAL FOR SECTION A = 40 MARKS Indicate which question you are answering by marking a cross in the box . If you change your mind, put a line through the box and then indicate your new question with a cross . Chosen question number: Question 1 Question 2"
+     },
+     {
+      "part": "a",
+      "marks": 0,
+      "text": "You should start the answer to part (b) on page 6 ((a) continued) . ........................................................................................................................................................................................................................................ You should start the answer to part (b) on page 6"
+     },
+     {
+      "part": "b",
+      "marks": 0,
+      "text": "You should start the answer to part (c) on page 9 ((b) continued) ......................................................................................................................................................................................................................................... You should start the answer to part (c) on page 9 ((b) continued) ......................................................................................................................................................................................................................................... You should start the answer to part (c) on page 9"
+     },
+     {
+      "part": "c",
+      "marks": 0,
+      "text": "You should start the answer to Section B on page 15 ((c) continued) .......................................................................................................................................................................................................................................... You should start the answer to Section B on page 15 ((c) continued) .......................................................................................................................................................................................................................................... You should start the answer to Section B on page 15 ((c) continued) .......................................................................................................................................................................................................................................... You should start the answer to Section B on page 15 ((c) continued) ........................................................................................................................................................................................................................................... (Total for Question = 40 marks) TOTAL FOR SECTION A = 40 MARKS SECTION B Answer EITHER Question 3 OR Question 4. EITHER"
+     }
+    ],
+    "shared": false,
+    "page": 3,
+    "pages": [
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14
+    ],
+    "img": "L-6GP02-JUN18-02.png",
+    "size": [
+     794,
+     2246
+    ],
+    "ms_page": 6,
+    "ms_img": "L-6GP02-JUN18-02-ms.png",
+    "ms_size": [
+     690,
+     3085
+    ]
+   },
+   {
+    "id": "L-6GP02-JUN18-03",
+    "q": 3,
+    "marks": 40,
+    "stem": "",
+    "subs": [
+     {
+      "part": null,
+      "marks": 40,
+      "text": "To what extent do both Houses of Parliament fail to carry out their main functions? OR"
+     }
+    ],
+    "shared": false,
+    "page": 14,
+    "pages": [
+     14
+    ],
+    "img": "L-6GP02-JUN18-03.png",
+    "size": [
+     794,
+     111
+    ],
+    "ms_page": 11,
+    "ms_img": "L-6GP02-JUN18-03-ms.png",
+    "ms_size": [
+     690,
+     3594
+    ]
+   },
+   {
+    "id": "L-6GP02-JUN18-04",
+    "q": 4,
+    "marks": 40,
+    "stem": "",
+    "subs": [
+     {
+      "part": null,
+      "marks": 40,
+      "text": "‘Civil liberties and human rights have been eroded in recent years.’ Discuss. Indicate which question you are answering by marking a cross in the box . If you change your mind, put a line through the box and then indicate your new question with a cross . Chosen question number: Question 3 Question 4 (Total for Question = 40 marks) TOTAL FOR SECTION B = 40 MARKS"
+     }
+    ],
+    "shared": false,
+    "page": 14,
+    "pages": [
+     14,
+     15,
+     16,
+     17,
+     18,
+     19,
+     20,
+     21,
+     22,
+     23
+    ],
+    "img": "L-6GP02-JUN18-04.png",
+    "size": [
+     794,
+     499
+    ],
+    "ms_page": 15,
+    "ms_img": "L-6GP02-JUN18-04-ms.png",
+    "ms_size": [
+     690,
+     488
+    ]
+   }
+  ]
+ },
+ {
+  "unit": "6GP03B",
+  "series": "JUN10",
+  "qp": "LEG-6GP03B-QP-JUN10.pdf",
+  "ms": "LEG-6GP03B-MS-JUN10.pdf",
+  "ins": null,
+  "total": 210,
+  "items": [
+   {
+    "id": "L-6GP03B-JUN10-01",
+    "q": 1,
+    "marks": 15,
+    "stem": "",
+    "subs": [
+     {
+      "part": null,
+      "marks": 15,
+      "text": "Why has socialism been viewed as a form of class politics?"
+     }
+    ],
+    "shared": false,
+    "page": 2,
+    "pages": [
+     2
+    ],
+    "img": "L-6GP03B-JUN10-01.png",
+    "size": [
+     1164,
+     75
+    ],
+    "ms_page": 4,
+    "ms_img": "L-6GP03B-JUN10-01-ms.png",
+    "ms_size": [
+     689,
+     963
+    ]
+   },
+   {
+    "id": "L-6GP03B-JUN10-02",
+    "q": 2,
+    "marks": 15,
+    "stem": "",
+    "subs": [
+     {
+      "part": null,
+      "marks": 15,
+      "text": "How have conservatives justified private property?"
+     }
+    ],
+    "shared": false,
+    "page": 2,
+    "pages": [
+     2
+    ],
+    "img": "L-6GP03B-JUN10-02.png",
+    "size": [
+     1164,
+     76
+    ],
+    "ms_page": 5,
+    "ms_img": "L-6GP03B-JUN10-02-ms.png",
+    "ms_size": [
+     689,
+     1020
+    ]
+   },
+   {
+    "id": "L-6GP03B-JUN10-03",
+    "q": 3,
+    "marks": 15,
+    "stem": "",
+    "subs": [
+     {
+      "part": null,
+      "marks": 15,
+      "text": "Why and how have liberals supported the fragmentation of political power?"
+     }
+    ],
+    "shared": false,
+    "page": 2,
+    "pages": [
+     2
+    ],
+    "img": "L-6GP03B-JUN10-03.png",
+    "size": [
+     1164,
+     76
+    ],
+    "ms_page": 7,
+    "ms_img": "L-6GP03B-JUN10-03-ms.png",
+    "ms_size": [
+     689,
+     963
+    ]
+   },
+   {
+    "id": "L-6GP03B-JUN10-04",
+    "q": 4,
+    "marks": 15,
+    "stem": "",
+    "subs": [
+     {
+      "part": null,
+      "marks": 15,
+      "text": "On what grounds do anarchists believe in the possibility of a stateless society?"
+     }
+    ],
+    "shared": false,
+    "page": 2,
+    "pages": [
+     2
+    ],
+    "img": "L-6GP03B-JUN10-04.png",
+    "size": [
+     1164,
+     76
+    ],
+    "ms_page": 8,
+    "ms_img": "L-6GP03B-JUN10-04-ms.png",
+    "ms_size": [
+     689,
+     963
+    ]
+   },
+   {
+    "id": "L-6GP03B-JUN10-05",
+    "q": 5,
+    "marks": 15,
+    "stem": "",
+    "subs": [
+     {
+      "part": null,
+      "marks": 15,
+      "text": "Why did Marx believe that capitalism was doomed to collapse? (Total for Section A = 45 marks) Indicate your first question choice on this page. You will be asked to indicate your second question choice on page 6. Put a cross in the box indicating the first question that you have chosen. If you change your mind, put a line through the box and then indicate your new question with a cross Chosen Question Number: Question 1 Question 2 Question 3 Question 4 Question 5 (Total for Question = 15 marks) Indicate your second question choice on this page. You will be asked to indicate your third question choice on page 9. Put a cross in the box indicating the second question that you have chosen. If you change your mind, put a line through the box and then indicate your new question with a cross Chosen Question Number: Question 1 Question 2 Question 3 Question 4 Question 5 (Total for Question = 15 marks) Indicate your third question choice on this page. Put a cross in the box indicating the third question that you have chosen. If you change your mind, put a line through the box and then indicate your new question with a cross Chosen Question Number: Question 1 Question 2 Question 3 Question 4 Question 5 (Total for Question = 15 marks) SECTION B Answer ONE question from this section."
+     }
+    ],
+    "shared": false,
+    "page": 2,
+    "pages": [
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12
+    ],
+    "img": "L-6GP03B-JUN10-05.png",
+    "size": [
+     1164,
+     12697
+    ],
+    "ms_page": 9,
+    "ms_img": "L-6GP03B-JUN10-05-ms.png",
+    "ms_size": [
+     689,
+     953
+    ]
+   },
+   {
+    "id": "L-6GP03B-JUN10-06",
+    "q": 6,
+    "marks": 45,
+    "stem": "",
+    "subs": [
+     {
+      "part": null,
+      "marks": 45,
+      "text": "To what extent do conservatives believe in tradition and continuity?"
+     }
+    ],
+    "shared": false,
+    "page": 12,
+    "pages": [
+     12
+    ],
+    "img": "L-6GP03B-JUN10-06.png",
+    "size": [
+     1164,
+     75
+    ],
+    "ms_page": 10,
+    "ms_img": "L-6GP03B-JUN10-06-ms.png",
+    "ms_size": [
+     689,
+     1942
+    ]
+   },
+   {
+    "id": "L-6GP03B-JUN10-07",
+    "q": 7,
+    "marks": 45,
+    "stem": "",
+    "subs": [
+     {
+      "part": null,
+      "marks": 45,
+      "text": "‘Anarchism is closer to liberalism than it is to socialism.’ Discuss."
+     }
+    ],
+    "shared": false,
+    "page": 12,
+    "pages": [
+     12
+    ],
+    "img": "L-6GP03B-JUN10-07.png",
+    "size": [
+     1164,
+     76
+    ],
+    "ms_page": 12,
+    "ms_img": "L-6GP03B-JUN10-07-ms.png",
+    "ms_size": [
+     689,
+     1922
+    ]
+   },
+   {
+    "id": "L-6GP03B-JUN10-08",
+    "q": 8,
+    "marks": 45,
+    "stem": "",
+    "subs": [
+     {
+      "part": null,
+      "marks": 45,
+      "text": "To what extent is there tension between liberalism and the principle of equality? (Total for Section B = 45 marks) Put a cross in the box indicating the question that you have chosen. If you change your mind, put a line through the box and then indicate your new question with a cross Chosen Question Number: Question 6 Question 7 Question 8 (Total for Question = 45 marks)"
+     }
+    ],
+    "shared": false,
+    "page": 12,
+    "pages": [
+     12,
+     13,
+     14,
+     15,
+     16,
+     17,
+     18,
+     19,
+     20
+    ],
+    "img": "L-6GP03B-JUN10-08.png",
+    "size": [
+     1164,
+     11305
+    ],
+    "ms_page": 14,
+    "ms_img": "L-6GP03B-JUN10-08-ms.png",
+    "ms_size": [
+     689,
+     944
+    ]
+   }
+  ]
+ },
+ {
+  "unit": "6GP03B",
+  "series": "JAN11",
+  "qp": "LEG-6GP03B-QP-JAN11.pdf",
+  "ms": "LEG-6GP03B-MS-JAN11.pdf",
+  "ins": null,
+  "total": 210,
+  "items": [
+   {
+    "id": "L-6GP03B-JAN11-01",
+    "q": 1,
+    "marks": 15,
+    "stem": "",
+    "subs": [
+     {
+      "part": null,
+      "marks": 15,
+      "text": "Distinguish between neoliberalism and neoconservatism."
+     }
+    ],
+    "shared": false,
+    "page": 2,
+    "pages": [
+     2
+    ],
+    "img": "L-6GP03B-JAN11-01.png",
+    "size": [
+     794,
+     76
+    ],
+    "ms_page": 4,
+    "ms_img": "L-6GP03B-JAN11-01-ms.png",
+    "ms_size": [
+     689,
+     1081
+    ]
+   },
+   {
+    "id": "L-6GP03B-JAN11-02",
+    "q": 2,
+    "marks": 15,
+    "stem": "",
+    "subs": [
+     {
+      "part": null,
+      "marks": 15,
+      "text": "How and why has anarchism been linked to communism?"
+     }
+    ],
+    "shared": false,
+    "page": 2,
+    "pages": [
+     2
+    ],
+    "img": "L-6GP03B-JAN11-02.png",
+    "size": [
+     794,
+     76
+    ],
+    "ms_page": 6,
+    "ms_img": "L-6GP03B-JAN11-02-ms.png",
+    "ms_size": [
+     689,
+     1162
+    ]
+   },
+   {
+    "id": "L-6GP03B-JAN11-03",
+    "q": 3,
+    "marks": 15,
+    "stem": "",
+    "subs": [
+     {
+      "part": null,
+      "marks": 15,
+      "text": "To what extent do liberals disagree over freedom?"
+     }
+    ],
+    "shared": false,
+    "page": 2,
+    "pages": [
+     2
+    ],
+    "img": "L-6GP03B-JAN11-03.png",
+    "size": [
+     794,
+     76
+    ],
+    "ms_page": 8,
+    "ms_img": "L-6GP03B-JAN11-03-ms.png",
+    "ms_size": [
+     689,
+     1115
+    ]
+   },
+   {
+    "id": "L-6GP03B-JAN11-04",
+    "q": 4,
+    "marks": 15,
+    "stem": "",
+    "subs": [
+     {
+      "part": null,
+      "marks": 15,
+      "text": "Distinguish between fundamentalist socialism and revisionist socialism."
+     }
+    ],
+    "shared": false,
+    "page": 2,
+    "pages": [
+     2
+    ],
+    "img": "L-6GP03B-JAN11-04.png",
+    "size": [
+     794,
+     76
+    ],
+    "ms_page": 10,
+    "ms_img": "L-6GP03B-JAN11-04-ms.png",
+    "ms_size": [
+     689,
+     1035
+    ]
+   },
+   {
+    "id": "L-6GP03B-JAN11-05",
+    "q": 5,
+    "marks": 15,
+    "stem": "",
+    "subs": [
+     {
+      "part": null,
+      "marks": 15,
+      "text": "On what grounds have conservatives supported tradition and continuity? (Total for Section A = 45 marks) Indicate your first question choice on this page. You will be asked to indicate your second question choice on page 6. Put a cross in the box indicating the first question that you have chosen. If you change your mind, put a line through the box and then indicate your new question with a cross Chosen Question Number: Question 1 Question 2 Question 3 Question 4 Question 5 You should start the answer to your second question choice on page 6 You should start the answer to your second question choice on page 6 (Total for Question = 15 marks) Indicate your second question choice on this page. You will be asked to indicate your third question choice on page 9. Put a cross in the box indicating the second question that you have chosen. If you change your mind, put a line through the box and then indicate your new question with a cross Chosen Question Number: Question 1 Question 2 Question 3 Question 4 Question 5 You should start the answer to your third question choice on page 9 You should start the answer to your third question choice on page 9 (Total for Question = 15 marks) Indicate your third question choice on this page. Put a cross in the box indicating the third question that you have chosen. If you change your mind, put a line through the box and then indicate your new question with a cross Chosen Question Number: Question 1 Question 2 Question 3 Question 4 Question 5 You should start the answer to Section B on page 13 You should start the answer to Section B on page 13 (Total for Question = 15 marks) (Total for Section A = 45 marks) SECTION B Answer ONE question from this section."
+     }
+    ],
+    "shared": false,
+    "page": 2,
+    "pages": [
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12
+    ],
+    "img": "L-6GP03B-JAN11-05.png",
+    "size": [
+     794,
+     1570
+    ],
+    "ms_page": 12,
+    "ms_img": "L-6GP03B-JAN11-05-ms.png",
+    "ms_size": [
+     689,
+     1115
+    ]
+   },
+   {
+    "id": "L-6GP03B-JAN11-06",
+    "q": 6,
+    "marks": 45,
+    "stem": "",
+    "subs": [
+     {
+      "part": null,
+      "marks": 45,
+      "text": "‘A fear of democracy runs throughout liberalism.’ Discuss."
+     }
+    ],
+    "shared": false,
+    "page": 12,
+    "pages": [
+     12
+    ],
+    "img": "L-6GP03B-JAN11-06.png",
+    "size": [
+     794,
+     76
+    ],
+    "ms_page": 14,
+    "ms_img": "L-6GP03B-JAN11-06-ms.png",
+    "ms_size": [
+     689,
+     2223
+    ]
+   },
+   {
+    "id": "L-6GP03B-JAN11-07",
+    "q": 7,
+    "marks": 45,
+    "stem": "",
+    "subs": [
+     {
+      "part": null,
+      "marks": 45,
+      "text": "To what extent have socialists disagreed about the means of achieving socialism?"
+     }
+    ],
+    "shared": false,
+    "page": 12,
+    "pages": [
+     12
+    ],
+    "img": "L-6GP03B-JAN11-07.png",
+    "size": [
+     794,
+     76
+    ],
+    "ms_page": 17,
+    "ms_img": "L-6GP03B-JAN11-07-ms.png",
+    "ms_size": [
+     689,
+     2189
+    ]
+   },
+   {
+    "id": "L-6GP03B-JAN11-08",
+    "q": 8,
+    "marks": 45,
+    "stem": "",
+    "subs": [
+     {
+      "part": null,
+      "marks": 45,
+      "text": "‘Anarchism is merely free market liberalism taken to its extreme.’ Discuss. (Total for Section B = 45 marks) Put a cross in the box indicating the question that you have chosen. If you change your mind, put a line through the box and then indicate your new question with a cross Chosen Question Number: Question 6 Question 7 Question 8 (Total for Question = 45 marks) (Total for Section B = 45 marks)"
+     }
+    ],
+    "shared": false,
+    "page": 12,
+    "pages": [
+     12,
+     13,
+     14,
+     15,
+     16,
+     17,
+     18,
+     19,
+     20
+    ],
+    "img": "L-6GP03B-JAN11-08.png",
+    "size": [
+     794,
+     646
+    ],
+    "ms_page": 20,
+    "ms_img": "L-6GP03B-JAN11-08-ms.png",
+    "ms_size": [
+     689,
+     739
+    ]
+   }
+  ]
+ },
+ {
+  "unit": "6GP03B",
+  "series": "JUN11",
+  "qp": "LEG-6GP03B-QP-JUN11.pdf",
+  "ms": "LEG-6GP03B-MS-JUN11.pdf",
+  "ins": null,
+  "total": 210,
+  "items": [
+   {
+    "id": "L-6GP03B-JUN11-01",
+    "q": 1,
+    "marks": 15,
+    "stem": "",
+    "subs": [
+     {
+      "part": null,
+      "marks": 15,
+      "text": "How and why have socialists endorsed collectivism?"
+     }
+    ],
+    "shared": false,
+    "page": 2,
+    "pages": [
+     2
+    ],
+    "img": "L-6GP03B-JUN11-01.png",
+    "size": [
+     794,
+     76
+    ]
+   },
+   {
+    "id": "L-6GP03B-JUN11-02",
+    "q": 2,
+    "marks": 15,
+    "stem": "",
+    "subs": [
+     {
+      "part": null,
+      "marks": 15,
+      "text": "On what grounds have liberals defended constitutionalism?"
+     }
+    ],
+    "shared": false,
+    "page": 2,
+    "pages": [
+     2
+    ],
+    "img": "L-6GP03B-JUN11-02.png",
+    "size": [
+     794,
+     76
+    ]
+   },
+   {
+    "id": "L-6GP03B-JUN11-03",
+    "q": 3,
+    "marks": 15,
+    "stem": "",
+    "subs": [
+     {
+      "part": null,
+      "marks": 15,
+      "text": "Explain the link between anarchism and individualism."
+     }
+    ],
+    "shared": false,
+    "page": 2,
+    "pages": [
+     2
+    ],
+    "img": "L-6GP03B-JUN11-03.png",
+    "size": [
+     794,
+     76
+    ]
+   },
+   {
+    "id": "L-6GP03B-JUN11-04",
+    "q": 4,
+    "marks": 15,
+    "stem": "",
+    "subs": [
+     {
+      "part": null,
+      "marks": 15,
+      "text": "On what grounds have conservatives supported One Nation principles?"
+     }
+    ],
+    "shared": false,
+    "page": 2,
+    "pages": [
+     2
+    ],
+    "img": "L-6GP03B-JUN11-04.png",
+    "size": [
+     794,
+     76
+    ]
+   },
+   {
+    "id": "L-6GP03B-JUN11-05",
+    "q": 5,
+    "marks": 15,
+    "stem": "",
+    "subs": [
+     {
+      "part": null,
+      "marks": 15,
+      "text": "Distinguish between economic liberalism and social liberalism. (Total for Section A = 45 marks) Indicate your first question choice on this page. You will be asked to indicate your second question choice on page 6. Put a cross in the box indicating the first question that you have chosen. If you change your mind, put a line through the box and then indicate your new question with a cross Chosen Question Number: Question 1 Question 2 Question 3 Question 4 Question 5 You should start the answer to your second question choice on page 6 You should start the answer to your second question choice on page 6 (Total for Question = 15 marks) Indicate your second question choice on this page. You will be asked to indicate your third question choice on page 9. Put a cross in the box indicating the second question that you have chosen. If you change your mind, put a line through the box and then indicate your new question with a cross Chosen Question Number: Question 1 Question 2 Question 3 Question 4 Question 5 You should start the answer to your third question choice on page 9 You should start the answer to your third question choice on page 9 (Total for Question = 15 marks) Indicate your third question choice on this page. Put a cross in the box indicating the third question that you have chosen. If you change your mind, put a line through the box and then indicate your new question with a cross Chosen Question Number: Question 1 Question 2 Question 3 Question 4 Question 5 You should start the answer to Section B on page 13 You should start the answer to Section B on page 13 (Total for Question = 15 marks) (Total for Section A = 45 marks) SECTION B Answer ONE question from this section."
+     }
+    ],
+    "shared": false,
+    "page": 2,
+    "pages": [
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12
+    ],
+    "img": "L-6GP03B-JUN11-05.png",
+    "size": [
+     794,
+     1570
+    ]
+   },
+   {
+    "id": "L-6GP03B-JUN11-06",
+    "q": 6,
+    "marks": 45,
+    "stem": "",
+    "subs": [
+     {
+      "part": null,
+      "marks": 45,
+      "text": "To what extent have socialists been committed to equality of outcome?"
+     }
+    ],
+    "shared": false,
+    "page": 12,
+    "pages": [
+     12
+    ],
+    "img": "L-6GP03B-JUN11-06.png",
+    "size": [
+     794,
+     76
+    ]
+   },
+   {
+    "id": "L-6GP03B-JUN11-07",
+    "q": 7,
+    "marks": 45,
+    "stem": "",
+    "subs": [
+     {
+      "part": null,
+      "marks": 45,
+      "text": "‘Anarchists demand the impossible.’ Discuss."
+     }
+    ],
+    "shared": false,
+    "page": 12,
+    "pages": [
+     12
+    ],
+    "img": "L-6GP03B-JUN11-07.png",
+    "size": [
+     794,
+     76
+    ]
+   },
+   {
+    "id": "L-6GP03B-JUN11-08",
+    "q": 8,
+    "marks": 45,
+    "stem": "",
+    "subs": [
+     {
+      "part": null,
+      "marks": 45,
+      "text": "To what extent is conservatism a philosophy of imperfection? (Total for Section B = 45 marks) Put a cross in the box indicating the question that you have chosen. If you change your mind, put a line through the box and then indicate your new question with a cross Chosen Question Number: Question 6 Question 7 Question 8 (Total for Question = 45 marks) (Total for Section B = 45 marks)"
+     }
+    ],
+    "shared": false,
+    "page": 12,
+    "pages": [
+     12,
+     13,
+     14,
+     15,
+     16,
+     17,
+     18,
+     19,
+     20
+    ],
+    "img": "L-6GP03B-JUN11-08.png",
+    "size": [
+     794,
+     637
+    ]
+   }
+  ]
+ },
+ {
+  "unit": "6GP03B",
+  "series": "JAN12",
+  "qp": "LEG-6GP03B-QP-JAN12.pdf",
+  "ms": "LEG-6GP03B-MS-JAN12.pdf",
+  "ins": null,
+  "total": 210,
+  "items": [
+   {
+    "id": "L-6GP03B-JAN12-01",
+    "q": 1,
+    "marks": 15,
+    "stem": "",
+    "subs": [
+     {
+      "part": null,
+      "marks": 15,
+      "text": "On what grounds have conservatives defended authority?"
+     }
+    ],
+    "shared": false,
+    "page": 2,
+    "pages": [
+     2
+    ],
+    "img": "L-6GP03B-JAN12-01.png",
+    "size": [
+     794,
+     76
+    ],
+    "ms_page": 3,
+    "ms_img": "L-6GP03B-JAN12-01-ms.png",
+    "ms_size": [
+     689,
+     822
+    ]
+   },
+   {
+    "id": "L-6GP03B-JAN12-02",
+    "q": 2,
+    "marks": 15,
+    "stem": "",
+    "subs": [
+     {
+      "part": null,
+      "marks": 15,
+      "text": "In what sense do socialists have a positive view of human nature?"
+     }
+    ],
+    "shared": false,
+    "page": 2,
+    "pages": [
+     2
+    ],
+    "img": "L-6GP03B-JAN12-02.png",
+    "size": [
+     794,
+     76
+    ],
+    "ms_page": 4,
+    "ms_img": "L-6GP03B-JAN12-02-ms.png",
+    "ms_size": [
+     689,
+     874
+    ]
+   },
+   {
+    "id": "L-6GP03B-JAN12-03",
+    "q": 3,
+    "marks": 15,
+    "stem": "",
+    "subs": [
+     {
+      "part": null,
+      "marks": 15,
+      "text": "How does the anarchist view of the state differ from the Marxist view?"
+     }
+    ],
+    "shared": false,
+    "page": 2,
+    "pages": [
+     2
+    ],
+    "img": "L-6GP03B-JAN12-03.png",
+    "size": [
+     794,
+     74
+    ],
+    "ms_page": 5,
+    "ms_img": "L-6GP03B-JAN12-03-ms.png",
+    "ms_size": [
+     689,
+     909
+    ]
+   },
+   {
+    "id": "L-6GP03B-JAN12-04",
+    "q": 4,
+    "marks": 15,
+    "stem": "",
+    "subs": [
+     {
+      "part": null,
+      "marks": 15,
+      "text": "On what grounds have socialists criticised the liberal view of equality?"
+     }
+    ],
+    "shared": false,
+    "page": 2,
+    "pages": [
+     2
+    ],
+    "img": "L-6GP03B-JAN12-04.png",
+    "size": [
+     794,
+     76
+    ],
+    "ms_page": 6,
+    "ms_img": "L-6GP03B-JAN12-04-ms.png",
+    "ms_size": [
+     689,
+     822
+    ]
+   },
+   {
+    "id": "L-6GP03B-JAN12-05",
+    "q": 5,
+    "marks": 15,
+    "stem": "",
+    "subs": [
+     {
+      "part": null,
+      "marks": 15,
+      "text": "How is liberalism linked to rationalism, and what are the implications of this link? (Total for Section A = 45 marks) Indicate your first question choice on this page. You will be asked to indicate your second question choice on page 6. Put a cross in the box indicating the first question that you have chosen. If you change your mind, put a line through the box and then indicate your new question with a cross Chosen Question Number: Question 1 Question 2 Question 3 Question 4 Question 5 You should start the answer to your second question choice on page 6 You should start the answer to your second question choice on page 6 (Total for Question = 15 marks) Indicate your second question choice on this page. You will be asked to indicate your third question choice on page 9. Put a cross in the box indicating the second question that you have chosen. If you change your mind, put a line through the box and then indicate your new question with a cross Chosen Question Number: Question 1 Question 2 Question 3 Question 4 Question 5 You should start the answer to your third question choice on page 9 You should start the answer to your third question choice on page 9 (Total for Question = 15 marks) Indicate your third question choice on this page. Put a cross in the box indicating the third question that you have chosen. If you change your mind, put a line through the box and then indicate your new question with a cross Chosen Question Number: Question 1 Question 2 Question 3 Question 4 Question 5 You should start the answer to Section B on page 13 You should start the answer to Section B on page 13 (Total for Question = 15 marks) (Total for Section A = 45 marks) SECTION B Answer ONE question from this section."
+     }
+    ],
+    "shared": false,
+    "page": 2,
+    "pages": [
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12
+    ],
+    "img": "L-6GP03B-JAN12-05.png",
+    "size": [
+     794,
+     1570
+    ],
+    "ms_page": 7,
+    "ms_img": "L-6GP03B-JAN12-05-ms.png",
+    "ms_size": [
+     689,
+     892
+    ]
+   },
+   {
+    "id": "L-6GP03B-JAN12-06",
+    "q": 6,
+    "marks": 45,
+    "stem": "",
+    "subs": [
+     {
+      "part": null,
+      "marks": 45,
+      "text": "To what extent is the New Right internally coherent?"
+     }
+    ],
+    "shared": false,
+    "page": 12,
+    "pages": [
+     12
+    ],
+    "img": "L-6GP03B-JAN12-06.png",
+    "size": [
+     794,
+     76
+    ],
+    "ms_page": 8,
+    "ms_img": "L-6GP03B-JAN12-06-ms.png",
+    "ms_size": [
+     689,
+     1443
+    ]
+   },
+   {
+    "id": "L-6GP03B-JAN12-07",
+    "q": 7,
+    "marks": 45,
+    "stem": "",
+    "subs": [
+     {
+      "part": null,
+      "marks": 45,
+      "text": "‘Modern liberals have abandoned individualism and embraced collectivism.’ Discuss."
+     }
+    ],
+    "shared": false,
+    "page": 12,
+    "pages": [
+     12
+    ],
+    "img": "L-6GP03B-JAN12-07.png",
+    "size": [
+     794,
+     74
+    ],
+    "ms_page": 10,
+    "ms_img": "L-6GP03B-JAN12-07-ms.png",
+    "ms_size": [
+     689,
+     1513
+    ]
+   },
+   {
+    "id": "L-6GP03B-JAN12-08",
+    "q": 8,
+    "marks": 45,
+    "stem": "",
+    "subs": [
+     {
+      "part": null,
+      "marks": 45,
+      "text": "To what extent do anarchists agree about the nature of the future anarchist society? (Total for Section B = 45 marks) Put a cross in the box indicating the question that you have chosen. If you change your mind, put a line through the box and then indicate your new question with a cross Chosen Question Number: Question 6 Question 7 Question 8 (Total for Question = 45 marks) (Total for Section B = 45 marks)"
+     }
+    ],
+    "shared": false,
+    "page": 12,
+    "pages": [
+     12,
+     13,
+     14,
+     15,
+     16,
+     17,
+     18,
+     19,
+     20
+    ],
+    "img": "L-6GP03B-JAN12-08.png",
+    "size": [
+     794,
+     646
+    ],
+    "ms_page": 12,
+    "ms_img": "L-6GP03B-JAN12-08-ms.png",
+    "ms_size": [
+     689,
+     912
+    ]
+   }
+  ]
+ },
+ {
+  "unit": "6GP03B",
+  "series": "JAN13",
+  "qp": "LEG-6GP03B-QP-JAN13.pdf",
+  "ms": "LEG-6GP03B-MS-JAN13.pdf",
+  "ins": null,
+  "total": 210,
+  "items": [
+   {
+    "id": "L-6GP03B-JAN13-01",
+    "q": 1,
+    "marks": 15,
+    "stem": "",
+    "subs": [
+     {
+      "part": null,
+      "marks": 15,
+      "text": "Explain the key ideas associated with revisionist socialism."
+     }
+    ],
+    "shared": false,
+    "page": 2,
+    "pages": [
+     2
+    ],
+    "img": "L-6GP03B-JAN13-01.png",
+    "size": [
+     794,
+     72
+    ],
+    "ms_page": 3,
+    "ms_img": "L-6GP03B-JAN13-01-ms.png",
+    "ms_size": [
+     689,
+     1111
+    ]
+   },
+   {
+    "id": "L-6GP03B-JAN13-02",
+    "q": 2,
+    "marks": 15,
+    "stem": "",
+    "subs": [
+     {
+      "part": null,
+      "marks": 15,
+      "text": "On what grounds have conservatives supported paternalism?"
+     }
+    ],
+    "shared": false,
+    "page": 2,
+    "pages": [
+     2
+    ],
+    "img": "L-6GP03B-JAN13-02.png",
+    "size": [
+     794,
+     72
+    ],
+    "ms_page": 5,
+    "ms_img": "L-6GP03B-JAN13-02-ms.png",
+    "ms_size": [
+     689,
+     1129
+    ]
+   },
+   {
+    "id": "L-6GP03B-JAN13-03",
+    "q": 3,
+    "marks": 15,
+    "stem": "",
+    "subs": [
+     {
+      "part": null,
+      "marks": 15,
+      "text": "Explain the link between liberalism and constitutionalism."
+     }
+    ],
+    "shared": false,
+    "page": 2,
+    "pages": [
+     2
+    ],
+    "img": "L-6GP03B-JAN13-03.png",
+    "size": [
+     794,
+     73
+    ],
+    "ms_page": 7,
+    "ms_img": "L-6GP03B-JAN13-03-ms.png",
+    "ms_size": [
+     689,
+     1063
+    ]
+   },
+   {
+    "id": "L-6GP03B-JAN13-04",
+    "q": 4,
+    "marks": 15,
+    "stem": "",
+    "subs": [
+     {
+      "part": null,
+      "marks": 15,
+      "text": "Why do anarchists view the state as inherently evil and oppressive?"
+     }
+    ],
+    "shared": false,
+    "page": 2,
+    "pages": [
+     2
+    ],
+    "img": "L-6GP03B-JAN13-04.png",
+    "size": [
+     794,
+     73
+    ],
+    "ms_page": 9,
+    "ms_img": "L-6GP03B-JAN13-04-ms.png",
+    "ms_size": [
+     689,
+     1115
+    ]
+   },
+   {
+    "id": "L-6GP03B-JAN13-05",
+    "q": 5,
+    "marks": 15,
+    "stem": "",
+    "subs": [
+     {
+      "part": null,
+      "marks": 15,
+      "text": "Why did Marx believe that capitalism is doomed to collapse, and how did he think this collapse would occur? (Total for Section A = 45 marks) Indicate your first question choice on this page. You will be asked to indicate your second question choice on page 6. Put a cross in the box indicating the first question that you have chosen. If you change your mind, put a line through the box and then indicate your new question with a cross Chosen Question Number: Question 1 Question 2 Question 3 Question 4 Question 5 You should start the answer to your second question choice on page 6 You should start the answer to your second question choice on page 6 (Total for Question = 15 marks) Indicate your second question choice on this page. You will be asked to indicate your third question choice on page 9. Put a cross in the box indicating the second question that you have chosen. If you change your mind, put a line through the box and then indicate your new question with a cross Chosen Question Number: Question 1 Question 2 Question 3 Question 4 Question 5 You should start the answer to your third question choice on page 9 You should start the answer to your third question choice on page 9 (Total for Question = 15 marks) Indicate your third question choice on this page. Put a cross in the box indicating the third question that you have chosen. If you change your mind, put a line through the box and then indicate your new question with a cross Chosen Question Number: Question 1 Question 2 Question 3 Question 4 Question 5 You should start the answer to Section B on page 13 You should start the answer to Section B on page 13 (Total for Question = 15 marks) (Total for Section A = 45 marks) SECTION B Answer ONE question from this section."
+     }
+    ],
+    "shared": false,
+    "page": 2,
+    "pages": [
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12
+    ],
+    "img": "L-6GP03B-JAN13-05.png",
+    "size": [
+     794,
+     1593
+    ],
+    "ms_page": 11,
+    "ms_img": "L-6GP03B-JAN13-05-ms.png",
+    "ms_size": [
+     689,
+     1084
+    ]
+   },
+   {
+    "id": "L-6GP03B-JAN13-06",
+    "q": 6,
+    "marks": 45,
+    "stem": "",
+    "subs": [
+     {
+      "part": null,
+      "marks": 45,
+      "text": "To what extent do conservatives support tradition and continuity?"
+     }
+    ],
+    "shared": false,
+    "page": 12,
+    "pages": [
+     12
+    ],
+    "img": "L-6GP03B-JAN13-06.png",
+    "size": [
+     794,
+     72
+    ],
+    "ms_page": 13,
+    "ms_img": "L-6GP03B-JAN13-06-ms.png",
+    "ms_size": [
+     689,
+     1561
+    ]
+   },
+   {
+    "id": "L-6GP03B-JAN13-07",
+    "q": 7,
+    "marks": 45,
+    "stem": "",
+    "subs": [
+     {
+      "part": null,
+      "marks": 45,
+      "text": "‘Anarchism is merely an extreme form of socialist collectivism.’ Discuss."
+     }
+    ],
+    "shared": false,
+    "page": 12,
+    "pages": [
+     12
+    ],
+    "img": "L-6GP03B-JAN13-07.png",
+    "size": [
+     794,
+     72
+    ],
+    "ms_page": 15,
+    "ms_img": "L-6GP03B-JAN13-07-ms.png",
+    "ms_size": [
+     689,
+     1747
+    ]
+   },
+   {
+    "id": "L-6GP03B-JAN13-08",
+    "q": 8,
+    "marks": 45,
+    "stem": "",
+    "subs": [
+     {
+      "part": null,
+      "marks": 45,
+      "text": "To what extent have modern liberals departed from the ideas of classical liberalism? (Total for Section B = 45 marks) Put a cross in the box indicating the question that you have chosen. If you change your mind, put a line through the box and then indicate your new question with a cross Chosen Question Number: Question 6 Question 7 Question 8 (Total for Question = 45 marks) (Total for Section B = 45 marks)"
+     }
+    ],
+    "shared": false,
+    "page": 12,
+    "pages": [
+     12,
+     13,
+     14,
+     15,
+     16,
+     17,
+     18,
+     19,
+     20
+    ],
+    "img": "L-6GP03B-JAN13-08.png",
+    "size": [
+     794,
+     634
+    ],
+    "ms_page": 17,
+    "ms_img": "L-6GP03B-JAN13-08-ms.png",
+    "ms_size": [
+     689,
+     860
+    ]
+   }
+  ]
+ },
+ {
+  "unit": "6GP03B",
+  "series": "JUN13",
+  "qp": "LEG-6GP03B-QP-JUN13.pdf",
+  "ms": "LEG-6GP03B-MS-JUN13.pdf",
+  "ins": null,
+  "total": 210,
+  "items": [
+   {
+    "id": "L-6GP03B-JUN13-01",
+    "q": 1,
+    "marks": 15,
+    "stem": "",
+    "subs": [
+     {
+      "part": null,
+      "marks": 15,
+      "text": "On what grounds have conservatives justified private property?"
+     }
+    ],
+    "shared": false,
+    "page": 2,
+    "pages": [
+     2
+    ],
+    "img": "L-6GP03B-JUN13-01.png",
+    "size": [
+     794,
+     72
+    ],
+    "ms_page": 3,
+    "ms_img": "L-6GP03B-JUN13-01-ms.png",
+    "ms_size": [
+     689,
+     1156
+    ]
+   },
+   {
+    "id": "L-6GP03B-JUN13-02",
+    "q": 2,
+    "marks": 15,
+    "stem": "",
+    "subs": [
+     {
+      "part": null,
+      "marks": 15,
+      "text": "Explain the link between liberalism and individualism."
+     }
+    ],
+    "shared": false,
+    "page": 2,
+    "pages": [
+     2
+    ],
+    "img": "L-6GP03B-JUN13-02.png",
+    "size": [
+     794,
+     73
+    ],
+    "ms_page": 5,
+    "ms_img": "L-6GP03B-JUN13-02-ms.png",
+    "ms_size": [
+     689,
+     1101
+    ]
+   },
+   {
+    "id": "L-6GP03B-JUN13-03",
+    "q": 3,
+    "marks": 15,
+    "stem": "",
+    "subs": [
+     {
+      "part": null,
+      "marks": 15,
+      "text": "Why have democratic socialists believed that the victory of ‘gradualism’ is inevitable?"
+     }
+    ],
+    "shared": false,
+    "page": 2,
+    "pages": [
+     2
+    ],
+    "img": "L-6GP03B-JUN13-03.png",
+    "size": [
+     794,
+     73
+    ],
+    "ms_page": 7,
+    "ms_img": "L-6GP03B-JUN13-03-ms.png",
+    "ms_size": [
+     689,
+     1209
+    ]
+   },
+   {
+    "id": "L-6GP03B-JUN13-04",
+    "q": 4,
+    "marks": 15,
+    "stem": "",
+    "subs": [
+     {
+      "part": null,
+      "marks": 15,
+      "text": "On what grounds have anarchists rejected constitutionalism and consent?"
+     }
+    ],
+    "shared": false,
+    "page": 2,
+    "pages": [
+     2
+    ],
+    "img": "L-6GP03B-JUN13-04.png",
+    "size": [
+     794,
+     73
+    ],
+    "ms_page": 9,
+    "ms_img": "L-6GP03B-JUN13-04-ms.png",
+    "ms_size": [
+     689,
+     1183
+    ]
+   },
+   {
+    "id": "L-6GP03B-JUN13-05",
+    "q": 5,
+    "marks": 15,
+    "stem": "",
+    "subs": [
+     {
+      "part": null,
+      "marks": 15,
+      "text": "Explain how the neoliberal and neoconservative views of the role of the state differ. (Total for Section A = 45 marks) Indicate your first question choice on this page. You will be asked to indicate your second question choice on page 6. Put a cross in the box indicating the first question that you have chosen. If you change your mind, put a line through the box and then indicate your new question with a cross Chosen Question Number: Question 1 Question 2 Question 3 Question 4 Question 5 You should start the answer to your second question choice on page 6 You should start the answer to your second question choice on page 6 (Total for Question = 15 marks) Indicate your second question choice on this page. You will be asked to indicate your third question choice on page 9. Put a cross in the box indicating the second question that you have chosen. If you change your mind, put a line through the box and then indicate your new question with a cross Chosen Question Number: Question 1 Question 2 Question 3 Question 4 Question 5 You should start the answer to your third question choice on page 9 You should start the answer to your third question choice on page 9 (Total for Question = 15 marks) Indicate your third question choice on this page. Put a cross in the box indicating the third question that you have chosen. If you change your mind, put a line through the box and then indicate your new question with a cross Chosen Question Number: Question 1 Question 2 Question 3 Question 4 Question 5 You should start the answer to Section B on page 13 You should start the answer to Section B on page 13 (Total for Question = 15 marks) (Total for Section A = 45 marks) SECTION B Answer ONE question from this section."
+     }
+    ],
+    "shared": false,
+    "page": 2,
+    "pages": [
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12
+    ],
+    "img": "L-6GP03B-JUN13-05.png",
+    "size": [
+     794,
+     1572
+    ],
+    "ms_page": 11,
+    "ms_img": "L-6GP03B-JUN13-05-ms.png",
+    "ms_size": [
+     689,
+     1194
+    ]
+   },
+   {
+    "id": "L-6GP03B-JUN13-06",
+    "q": 6,
+    "marks": 45,
+    "stem": "",
+    "subs": [
+     {
+      "part": null,
+      "marks": 45,
+      "text": "‘Liberal democracy is a contradiction in terms.’ Discuss."
+     }
+    ],
+    "shared": false,
+    "page": 12,
+    "pages": [
+     12
+    ],
+    "img": "L-6GP03B-JUN13-06.png",
+    "size": [
+     794,
+     72
+    ],
+    "ms_page": 13,
+    "ms_img": "L-6GP03B-JUN13-06-ms.png",
+    "ms_size": [
+     689,
+     1792
+    ]
+   },
+   {
+    "id": "L-6GP03B-JUN13-07",
+    "q": 7,
+    "marks": 45,
+    "stem": "",
+    "subs": [
+     {
+      "part": null,
+      "marks": 45,
+      "text": "To what extent is socialism defined by its rejection of capitalism?"
+     }
+    ],
+    "shared": false,
+    "page": 12,
+    "pages": [
+     12
+    ],
+    "img": "L-6GP03B-JUN13-07.png",
+    "size": [
+     794,
+     73
+    ],
+    "ms_page": 16,
+    "ms_img": "L-6GP03B-JUN13-07-ms.png",
+    "ms_size": [
+     689,
+     1807
+    ]
+   },
+   {
+    "id": "L-6GP03B-JUN13-08",
+    "q": 8,
+    "marks": 45,
+    "stem": "",
+    "subs": [
+     {
+      "part": null,
+      "marks": 45,
+      "text": "‘The notion of a stateless society is merely an anarchist fantasy.’ Discuss. (Total for Section B = 45 marks) Put a cross in the box indicating the question that you have chosen. If you change your mind, put a line through the box and then indicate your new question with a cross Chosen Question Number: Question 6 Question 7 Question 8 (Total for Question = 45 marks) (Total for Section B = 45 marks)"
+     }
+    ],
+    "shared": false,
+    "page": 12,
+    "pages": [
+     12,
+     13,
+     14,
+     15,
+     16,
+     17,
+     18,
+     19,
+     20
+    ],
+    "img": "L-6GP03B-JUN13-08.png",
+    "size": [
+     794,
+     634
+    ],
+    "ms_page": 19,
+    "ms_img": "L-6GP03B-JUN13-08-ms.png",
+    "ms_size": [
+     689,
+     774
+    ]
+   }
+  ]
+ },
+ {
+  "unit": "6GP03B",
+  "series": "JUN16",
+  "qp": "LEG-6GP03B-QP-JUN16.pdf",
+  "ms": "LEG-6GP03B-MS-JUN16.pdf",
+  "ins": null,
+  "total": 210,
+  "items": [
+   {
+    "id": "L-6GP03B-JUN16-01",
+    "q": 1,
+    "marks": 15,
+    "stem": "",
+    "subs": [
+     {
+      "part": null,
+      "marks": 15,
+      "text": "How and why have socialists supported collectivism?"
+     }
+    ],
+    "shared": false,
+    "page": 2,
+    "pages": [
+     2
+    ],
+    "img": "L-6GP03B-JUN16-01.png",
+    "size": [
+     794,
+     72
+    ],
+    "ms_page": 4,
+    "ms_img": "L-6GP03B-JUN16-01-ms.png",
+    "ms_size": [
+     711,
+     1077
+    ]
+   },
+   {
+    "id": "L-6GP03B-JUN16-02",
+    "q": 2,
+    "marks": 15,
+    "stem": "",
+    "subs": [
+     {
+      "part": null,
+      "marks": 15,
+      "text": "On what grounds do conservatives justify social hierarchy?"
+     }
+    ],
+    "shared": false,
+    "page": 2,
+    "pages": [
+     2
+    ],
+    "img": "L-6GP03B-JUN16-02.png",
+    "size": [
+     794,
+     73
+    ],
+    "ms_page": 6,
+    "ms_img": "L-6GP03B-JUN16-02-ms.png",
+    "ms_size": [
+     711,
+     1056
+    ]
+   },
+   {
+    "id": "L-6GP03B-JUN16-03",
+    "q": 3,
+    "marks": 15,
+    "stem": "",
+    "subs": [
+     {
+      "part": null,
+      "marks": 15,
+      "text": "Explain the link between liberalism and rationalism."
+     }
+    ],
+    "shared": false,
+    "page": 2,
+    "pages": [
+     2
+    ],
+    "img": "L-6GP03B-JUN16-03.png",
+    "size": [
+     794,
+     72
+    ],
+    "ms_page": 8,
+    "ms_img": "L-6GP03B-JUN16-03-ms.png",
+    "ms_size": [
+     711,
+     1027
+    ]
+   },
+   {
+    "id": "L-6GP03B-JUN16-04",
+    "q": 4,
+    "marks": 15,
+    "stem": "",
+    "subs": [
+     {
+      "part": null,
+      "marks": 15,
+      "text": "How far do Marxists and anarchists disagree over the role of the state?"
+     }
+    ],
+    "shared": false,
+    "page": 2,
+    "pages": [
+     2
+    ],
+    "img": "L-6GP03B-JUN16-04.png",
+    "size": [
+     794,
+     73
+    ],
+    "ms_page": 10,
+    "ms_img": "L-6GP03B-JUN16-04-ms.png",
+    "ms_size": [
+     711,
+     1087
+    ]
+   },
+   {
+    "id": "L-6GP03B-JUN16-05",
+    "q": 5,
+    "marks": 15,
+    "stem": "",
+    "subs": [
+     {
+      "part": null,
+      "marks": 15,
+      "text": "Why have some socialists supported an ‘evolutionary road to socialism’? TOTAL FOR SECTION A = 45 MARKS Indicate your first question choice on this page. You will be asked to indicate your second question choice on page 6. Put a cross in the box indicating the first question that you have chosen. If you change your mind, put a line through the box and then indicate your new question with a cross . Chosen question number: Question 1 Question 2 Question 3 Question 4 Question 5 You should start the answer to your second question choice on page 6 You should start the answer to your second question choice on page 6 (Total for Question = 15 marks) Indicate your second question choice on this page. You will be asked to indicate your third question choice on page 9. Put a cross in the box indicating the second question that you have chosen. If you change your mind, put a line through the box and then indicate your new question with a cross Chosen question number: Question 1 Question 2 Question 3 Question 4 Question 5 You should start the answer to your third question choice on page 9 You should start the answer to your third question choice on page 9 (Total for Question = 15 marks) Indicate your third question choice on this page. Put a cross in the box indicating the third question that you have chosen. If you change your mind, put a line through the box and then indicate your new question with a cross Chosen question number: Question 1 Question 2 Question 3 Question 4 Question 5 You should start the answer to Section B on page 13 You should start the answer to Section B on page 13 (Total for Question = 15 marks) TOTAL FOR SECTION A = 45 MARKS SECTION B Answer ONE question from this Section."
+     }
+    ],
+    "shared": false,
+    "page": 2,
+    "pages": [
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12
+    ],
+    "img": "L-6GP03B-JUN16-05.png",
+    "size": [
+     794,
+     1360
+    ],
+    "ms_page": 12,
+    "ms_img": "L-6GP03B-JUN16-05-ms.png",
+    "ms_size": [
+     711,
+     1106
+    ]
+   },
+   {
+    "id": "L-6GP03B-JUN16-06",
+    "q": 6,
+    "marks": 45,
+    "stem": "",
+    "subs": [
+     {
+      "part": null,
+      "marks": 45,
+      "text": "‘An anarchist society is both desirable and possible.’ Discuss"
+     }
+    ],
+    "shared": false,
+    "page": 12,
+    "pages": [
+     12
+    ],
+    "img": "L-6GP03B-JUN16-06.png",
+    "size": [
+     794,
+     72
+    ],
+    "ms_page": 14,
+    "ms_img": "L-6GP03B-JUN16-06-ms.png",
+    "ms_size": [
+     711,
+     1753
+    ]
+   },
+   {
+    "id": "L-6GP03B-JUN16-07",
+    "q": 7,
+    "marks": 45,
+    "stem": "",
+    "subs": [
+     {
+      "part": null,
+      "marks": 45,
+      "text": "To what extent are liberals divided over the role of the state?"
+     }
+    ],
+    "shared": false,
+    "page": 12,
+    "pages": [
+     12
+    ],
+    "img": "L-6GP03B-JUN16-07.png",
+    "size": [
+     794,
+     71
+    ],
+    "ms_page": 16,
+    "ms_img": "L-6GP03B-JUN16-07-ms.png",
+    "ms_size": [
+     711,
+     1741
+    ]
+   },
+   {
+    "id": "L-6GP03B-JUN16-08",
+    "q": 8,
+    "marks": 45,
+    "stem": "",
+    "subs": [
+     {
+      "part": null,
+      "marks": 45,
+      "text": "‘There is more that unites the New Right than divides it.’ Discuss. TOTAL FOR SECTION B = 45 MARKS Indicate which question you are answering by marking a cross in the box . If you change your mind, put a line through the box and then indicate your new question with a cross Chosen question number: Question 6 Question 7 Question 8 (Total for Question = 45 marks) TOTAL FOR SECTION B = 45 MARKS"
+     }
+    ],
+    "shared": false,
+    "page": 12,
+    "pages": [
+     12,
+     13,
+     14,
+     15,
+     16,
+     17,
+     18,
+     19,
+     20
+    ],
+    "img": "L-6GP03B-JUN16-08.png",
+    "size": [
+     794,
+     452
+    ],
+    "ms_page": 19,
+    "ms_img": "L-6GP03B-JUN16-08-ms.png",
+    "ms_size": [
+     711,
+     788
+    ]
+   }
+  ]
+ },
+ {
+  "unit": "6GP03B",
+  "series": "JUN17",
+  "qp": "LEG-6GP03B-QP-JUN17.pdf",
+  "ms": "LEG-6GP03B-MS-JUN17.pdf",
+  "ins": null,
+  "total": 210,
+  "items": [
+   {
+    "id": "L-6GP03B-JUN17-01",
+    "q": 1,
+    "marks": 15,
+    "stem": "",
+    "subs": [
+     {
+      "part": null,
+      "marks": 15,
+      "text": "How and why have conservatives supported One Nation principles?"
+     }
+    ],
+    "shared": false,
+    "page": 2,
+    "pages": [
+     2
+    ],
+    "img": "L-6GP03B-JUN17-01.png",
+    "size": [
+     794,
+     73
+    ],
+    "ms_page": 4,
+    "ms_img": "L-6GP03B-JUN17-01-ms.png",
+    "ms_size": [
+     690,
+     1132
+    ]
+   },
+   {
+    "id": "L-6GP03B-JUN17-02",
+    "q": 2,
+    "marks": 15,
+    "stem": "",
+    "subs": [
+     {
+      "part": null,
+      "marks": 15,
+      "text": "On what grounds do liberals support democracy?"
+     }
+    ],
+    "shared": false,
+    "page": 2,
+    "pages": [
+     2
+    ],
+    "img": "L-6GP03B-JUN17-02.png",
+    "size": [
+     794,
+     73
+    ],
+    "ms_page": 6,
+    "ms_img": "L-6GP03B-JUN17-02-ms.png",
+    "ms_size": [
+     690,
+     1026
+    ]
+   },
+   {
+    "id": "L-6GP03B-JUN17-03",
+    "q": 3,
+    "marks": 15,
+    "stem": "",
+    "subs": [
+     {
+      "part": null,
+      "marks": 15,
+      "text": "Explain the link between anarchism and egoism."
+     }
+    ],
+    "shared": false,
+    "page": 2,
+    "pages": [
+     2
+    ],
+    "img": "L-6GP03B-JUN17-03.png",
+    "size": [
+     794,
+     73
+    ],
+    "ms_page": 8,
+    "ms_img": "L-6GP03B-JUN17-03-ms.png",
+    "ms_size": [
+     690,
+     884
+    ]
+   },
+   {
+    "id": "L-6GP03B-JUN17-04",
+    "q": 4,
+    "marks": 15,
+    "stem": "",
+    "subs": [
+     {
+      "part": null,
+      "marks": 15,
+      "text": "How and why are socialists committed to social equality?"
+     }
+    ],
+    "shared": false,
+    "page": 2,
+    "pages": [
+     2
+    ],
+    "img": "L-6GP03B-JUN17-04.png",
+    "size": [
+     794,
+     73
+    ],
+    "ms_page": 10,
+    "ms_img": "L-6GP03B-JUN17-04-ms.png",
+    "ms_size": [
+     690,
+     1128
+    ]
+   },
+   {
+    "id": "L-6GP03B-JUN17-05",
+    "q": 5,
+    "marks": 15,
+    "stem": "",
+    "subs": [
+     {
+      "part": null,
+      "marks": 15,
+      "text": "In what ways do conservatives believe in human imperfection? TOTAL FOR SECTION A = 45 MARKS Indicate your first question choice on this page. You will be asked to indicate your second question choice on page 6. Put a cross in the box indicating the first question that you have chosen. If you change your mind, put a line through the box and then indicate your new question with a cross . Chosen question number: Question 1 Question 2 Question 3 Question 4 Question 5 You should start the answer to your second question choice on page 6 You should start the answer to your second question choice on page 6 (Total for Question = 15 marks) Indicate your second question choice on this page. You will be asked to indicate your third question choice on page 9. Put a cross in the box indicating the second question that you have chosen. If you change your mind, put a line through the box and then indicate your new question with a cross . Chosen question number: Question 1 Question 2 Question 3 Question 4 Question 5 You should start the answer to your third question choice on page 9 You should start the answer to your third question choice on page 9 (Total for Question = 15 marks) Indicate your third question choice on this page. Put a cross in the box indicating the third question that you have chosen. If you change your mind, put a line through the box and then indicate your new question with a cross . Chosen question number: Question 1 Question 2 Question 3 Question 4 Question 5 You should start the answer to Section B on page 13 You should start the answer to Section B on page 13 (Total for Question = 15 marks) TOTAL FOR SECTION A = 45 MARKS SECTION B Answer ONE question from this Section."
+     }
+    ],
+    "shared": false,
+    "page": 2,
+    "pages": [
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12
+    ],
+    "img": "L-6GP03B-JUN17-05.png",
+    "size": [
+     794,
+     1355
+    ],
+    "ms_page": 12,
+    "ms_img": "L-6GP03B-JUN17-05-ms.png",
+    "ms_size": [
+     690,
+     995
+    ]
+   },
+   {
+    "id": "L-6GP03B-JUN17-06",
+    "q": 6,
+    "marks": 45,
+    "stem": "",
+    "subs": [
+     {
+      "part": null,
+      "marks": 45,
+      "text": "‘Anarchism is a Utopian fantasy.’ Discuss."
+     }
+    ],
+    "shared": false,
+    "page": 12,
+    "pages": [
+     12
+    ],
+    "img": "L-6GP03B-JUN17-06.png",
+    "size": [
+     794,
+     73
+    ],
+    "ms_page": 14,
+    "ms_img": "L-6GP03B-JUN17-06-ms.png",
+    "ms_size": [
+     690,
+     1687
+    ]
+   },
+   {
+    "id": "L-6GP03B-JUN17-07",
+    "q": 7,
+    "marks": 45,
+    "stem": "",
+    "subs": [
+     {
+      "part": null,
+      "marks": 45,
+      "text": "To what extent is liberalism a coherent doctrine?"
+     }
+    ],
+    "shared": false,
+    "page": 12,
+    "pages": [
+     12
+    ],
+    "img": "L-6GP03B-JUN17-07.png",
+    "size": [
+     794,
+     71
+    ],
+    "ms_page": 17,
+    "ms_img": "L-6GP03B-JUN17-07-ms.png",
+    "ms_size": [
+     690,
+     1788
+    ]
+   },
+   {
+    "id": "L-6GP03B-JUN17-08",
+    "q": 8,
+    "marks": 45,
+    "stem": "",
+    "subs": [
+     {
+      "part": null,
+      "marks": 45,
+      "text": "‘There is more that unites socialists than divides them.’ Discuss. TOTAL FOR SECTION B = 45 MARKS Indicate which question you are answering by marking a cross in the box . If you change your mind, put a line through the box and then indicate your new question with a cross . Chosen question number: Question 6 Question 7 Question 8 (Total for Question = 45 marks) TOTAL FOR SECTION B = 45 MARKS"
+     }
+    ],
+    "shared": false,
+    "page": 12,
+    "pages": [
+     12,
+     13,
+     14,
+     15,
+     16,
+     17,
+     18,
+     19,
+     20
+    ],
+    "img": "L-6GP03B-JUN17-08.png",
+    "size": [
+     794,
+     515
+    ],
+    "ms_page": 20,
+    "ms_img": "L-6GP03B-JUN17-08-ms.png",
+    "ms_size": [
+     690,
+     722
+    ]
+   }
+  ]
+ },
+ {
+  "unit": "6GP03B",
+  "series": "JUN18",
+  "qp": "LEG-6GP03B-QP-JUN18.pdf",
+  "ms": "LEG-6GP03B-MS-JUN18.pdf",
+  "ins": null,
+  "total": 210,
+  "items": [
+   {
+    "id": "L-6GP03B-JUN18-01",
+    "q": 1,
+    "marks": 15,
+    "stem": "",
+    "subs": [
+     {
+      "part": null,
+      "marks": 15,
+      "text": "How and why have some anarchists supported collectivism?"
+     }
+    ],
+    "shared": false,
+    "page": 2,
+    "pages": [
+     2
+    ],
+    "img": "L-6GP03B-JUN18-01.png",
+    "size": [
+     794,
+     76
+    ],
+    "ms_page": 4,
+    "ms_img": "L-6GP03B-JUN18-01-ms.png",
+    "ms_size": [
+     690,
+     1304
+    ]
+   },
+   {
+    "id": "L-6GP03B-JUN18-02",
+    "q": 2,
+    "marks": 15,
+    "stem": "",
+    "subs": [
+     {
+      "part": null,
+      "marks": 15,
+      "text": "Explain why socialists hold a positive view of human nature."
+     }
+    ],
+    "shared": false,
+    "page": 2,
+    "pages": [
+     2
+    ],
+    "img": "L-6GP03B-JUN18-02.png",
+    "size": [
+     794,
+     76
+    ],
+    "ms_page": 5,
+    "ms_img": "L-6GP03B-JUN18-02-ms.png",
+    "ms_size": [
+     690,
+     1007
+    ]
+   },
+   {
+    "id": "L-6GP03B-JUN18-03",
+    "q": 3,
+    "marks": 15,
+    "stem": "",
+    "subs": [
+     {
+      "part": null,
+      "marks": 15,
+      "text": "How and why are liberals committed to constitutionalism?"
+     }
+    ],
+    "shared": false,
+    "page": 2,
+    "pages": [
+     2
+    ],
+    "img": "L-6GP03B-JUN18-03.png",
+    "size": [
+     794,
+     76
+    ],
+    "ms_page": 6,
+    "ms_img": "L-6GP03B-JUN18-03-ms.png",
+    "ms_size": [
+     690,
+     1185
+    ]
+   },
+   {
+    "id": "L-6GP03B-JUN18-04",
+    "q": 4,
+    "marks": 15,
+    "stem": "",
+    "subs": [
+     {
+      "part": null,
+      "marks": 15,
+      "text": "Distinguish between traditional conservative and neoliberal views of society."
+     }
+    ],
+    "shared": false,
+    "page": 2,
+    "pages": [
+     2
+    ],
+    "img": "L-6GP03B-JUN18-04.png",
+    "size": [
+     794,
+     76
+    ],
+    "ms_page": 7,
+    "ms_img": "L-6GP03B-JUN18-04-ms.png",
+    "ms_size": [
+     690,
+     1192
+    ]
+   },
+   {
+    "id": "L-6GP03B-JUN18-05",
+    "q": 5,
+    "marks": 15,
+    "stem": "",
+    "subs": [
+     {
+      "part": null,
+      "marks": 15,
+      "text": "Explain the main ideas of anarcho-capitalism. TOTAL FOR SECTION A = 45 MARKS Indicate your first question choice on this page. You will be asked to indicate your second question choice on page 6. Put a cross in the box indicating the first question that you have chosen. If you change your mind, put a line through the box and then indicate your new question with a cross . Chosen question number: Question 1 Question 2 Question 3 Question 4 Question 5 You should start the answer to your second question choice on page 6 You should start the answer to your second question choice on page 6 (Total for Question = 15 marks) Indicate your second question choice on this page. You will be asked to indicate your third question choice on page 9. Put a cross in the box indicating the second question that you have chosen. If you change your mind, put a line through the box and then indicate your new question with a cross . Chosen question number: Question 1 Question 2 Question 3 Question 4 Question 5 You should start the answer to your third question choice on page 9 You should start the answer to your third question choice on page 9 (Total for Question = 15 marks) Indicate your third question choice on this page. Put a cross in the box indicating the third question that you have chosen. If you change your mind, put a line through the box and then indicate your new question with a cross . Chosen question number: Question 1 Question 2 Question 3 Question 4 Question 5 You should start the answer to Section B on page 13 You should start the answer to Section B on page 13 (Total for Question = 15 marks) TOTAL FOR SECTION A = 45 MARKS SECTION B Answer ONE question from this Section."
+     }
+    ],
+    "shared": false,
+    "page": 2,
+    "pages": [
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12
+    ],
+    "img": "L-6GP03B-JUN18-05.png",
+    "size": [
+     794,
+     1369
+    ],
+    "ms_page": 9,
+    "ms_img": "L-6GP03B-JUN18-05-ms.png",
+    "ms_size": [
+     690,
+     957
+    ]
+   },
+   {
+    "id": "L-6GP03B-JUN18-06",
+    "q": 6,
+    "marks": 45,
+    "stem": "",
+    "subs": [
+     {
+      "part": null,
+      "marks": 45,
+      "text": "To what extent is liberalism defined by its commitment to individualism?"
+     }
+    ],
+    "shared": false,
+    "page": 12,
+    "pages": [
+     12
+    ],
+    "img": "L-6GP03B-JUN18-06.png",
+    "size": [
+     794,
+     76
+    ],
+    "ms_page": 10,
+    "ms_img": "L-6GP03B-JUN18-06-ms.png",
+    "ms_size": [
+     690,
+     1926
+    ]
+   },
+   {
+    "id": "L-6GP03B-JUN18-07",
+    "q": 7,
+    "marks": 45,
+    "stem": "",
+    "subs": [
+     {
+      "part": null,
+      "marks": 45,
+      "text": "‘Conservatives are pragmatic rather than ideological.’ Discuss."
+     }
+    ],
+    "shared": false,
+    "page": 12,
+    "pages": [
+     12
+    ],
+    "img": "L-6GP03B-JUN18-07.png",
+    "size": [
+     794,
+     76
+    ],
+    "ms_page": 12,
+    "ms_img": "L-6GP03B-JUN18-07-ms.png",
+    "ms_size": [
+     690,
+     2032
+    ]
+   },
+   {
+    "id": "L-6GP03B-JUN18-08",
+    "q": 8,
+    "marks": 45,
+    "stem": "",
+    "subs": [
+     {
+      "part": null,
+      "marks": 45,
+      "text": "To what extent is socialism divided by its approach to capitalism? TOTAL FOR SECTION B = 45 MARKS Indicate which question you are answering by marking a cross in the box . If you change your mind, put a line through the box and then indicate your new question with a cross . Chosen question number: Question 6 Question 7 Question 8 (Total for Question = 45 marks) TOTAL FOR SECTION B = 45 MARKS"
+     }
+    ],
+    "shared": false,
+    "page": 12,
+    "pages": [
+     12,
+     13,
+     14,
+     15,
+     16,
+     17,
+     18,
+     19,
+     20
+    ],
+    "img": "L-6GP03B-JUN18-08.png",
+    "size": [
+     794,
+     521
+    ],
+    "ms_page": 16,
+    "ms_img": "L-6GP03B-JUN18-08-ms.png",
+    "ms_size": [
+     690,
+     822
+    ]
+   }
+  ]
+ }
+]
