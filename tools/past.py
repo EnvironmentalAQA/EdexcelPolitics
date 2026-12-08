@@ -10,6 +10,8 @@ A whole question is one item (QP crop + MS crop + text of every part).
 """
 import io, json, os, re, sys
 import pymupdf
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import booklet
 sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 from gen import printimg
 from PIL import Image
@@ -93,12 +95,12 @@ def parse_qp(path, paper):
         ls = [l for l in lines_of(page) if 30 < l["x"] < 560 and not re.search(r"DO NOT WRITE IN THIS AREA", l["t"])]
         bottom = content_bottom(page, ls)
         for k, l in enumerate(ls):
+            if re.search(r"TOTAL FOR PAPER", l["t"]) and l["y"] > 50:   # may sit below the content bottom
+                end = (pn, l["y"])
+                break
             if l["y"] < 50 or l["y"] > bottom + 2:
                 continue
             t = l["t"]
-            if re.search(r"TOTAL FOR PAPER", t):
-                end = (pn, l["y"])
-                break
             mt = re.search(r"Total for Question (\d{1,2}) = (\d{1,3}) marks", t, re.I)
             if mt:
                 qtotals[int(mt.group(1))] = int(mt.group(2))
@@ -366,12 +368,75 @@ def regions(doc, start, stop, top_default=45, skip_blank=True):
     return out
 
 
-def render(doc, regs, path, x0=X0, x1=X1, zoom=1.5):
+BOOKLET_STYLE = "above"      # see tools/booklet.py
+
+
+def _banner(W, text):
+    from PIL import ImageDraw, ImageFont
+    im = Image.new("L", (W, 34), 90)
+    try:
+        f = ImageFont.truetype("arialbd.ttf", 18)
+    except OSError:
+        f = ImageFont.load_default()
+    ImageDraw.Draw(im).text((10, 7), text, fill=255, font=f)
+    return im
+
+
+def blank_answer_lines(img, page, clip, zoom):
+    """Paint dotted answer lines (text rows of dots) and the 'Indicate which question / Chosen question
+    number' box rows white. Website crops only: the printable PDFs keep the lines.
+    Returns (img, number of text lines left)."""
+    from PIL import ImageDraw
+    dr = ImageDraw.Draw(img)
+    left = 0
+    for b in page.get_text("dict", clip=clip)["blocks"]:
+        for l in b.get("lines", []):
+            t = "".join(sp["text"] for sp in l["spans"])
+            x0, y0, x1, y1 = l["bbox"]
+            if re.fullmatch(r"[.\s…]{6,}", t):
+                pass
+            elif re.search(r"Chosen question number|Indicate which question you are answering|put a line through the box|indicate your new question with a cross|^\s*AND EITHER\s*$", t)                     or re.fullmatch(r"(\s*Question\s*\d+\s*\(?[a-z]?\)?\s*\S?\s*)+", t):
+                x0, x1 = clip.x0, clip.x1          # the whole row: the tick boxes are separate glyphs
+            else:
+                if t.strip():
+                    left += 1
+                continue
+            dr.rectangle([(x0 - clip.x0) * zoom - 2, (y0 - clip.y0) * zoom - 2, (x1 - clip.x0) * zoom + 2, (y1 - clip.y0) * zoom + 2], fill=255)
+    return img, left
+
+
+def render(doc, regs, path, x0=X0, x1=X1, zoom=1.5, extra=None, extra_label="", nolines=False):
+    """extra: booklet regions shown below the question under a banner (extra_label)."""
+    if extra:
+        a = render(doc, regs, path, x0, x1, zoom, nolines=nolines)
+        if a is None:
+            return None
+        top = Image.open(path).convert("L")
+        b = render(doc, extra, path + ".bk.png", 30, doc[extra[0][0]].rect.width - 25, zoom)
+        if b is None:
+            return a
+        low = Image.open(path + ".bk.png").convert("L")
+        os.remove(path + ".bk.png")
+        W = max(top.width, low.width)
+        ban = _banner(W, extra_label)
+        out = Image.new("L", (W, top.height + 18 + ban.height + 8 + low.height), 255)
+        out.paste(top, (0, 0))
+        out.paste(ban, (0, top.height + 18))
+        out.paste(low, (0, top.height + 18 + ban.height + 8))
+        out.quantize(colors=16).save(path, optimize=True)
+        return list(out.size)
     ims = []
     for pn, ys, ye in regs:
         page = doc[pn]
-        pix = page.get_pixmap(clip=pymupdf.Rect(x0, ys, x1, min(ye, page.rect.height)), matrix=pymupdf.Matrix(zoom, zoom), colorspace=pymupdf.csGRAY)
-        ims.append(squeeze(trim_bottom(Image.open(io.BytesIO(pix.tobytes("png"))))))
+        clip = pymupdf.Rect(x0, ys, x1, min(ye, page.rect.height))
+        pix = page.get_pixmap(clip=clip, matrix=pymupdf.Matrix(zoom, zoom), colorspace=pymupdf.csGRAY)
+        im = Image.open(io.BytesIO(pix.tobytes("png")))
+        if nolines:
+            im, left = blank_answer_lines(im, page, clip, zoom)
+            if not left:                     # a page of nothing but answer lines
+                continue
+        im = squeeze(trim_bottom(im))
+        ims.append(im)
     if not ims:
         return None
     W = max(i.width for i in ims)
@@ -491,6 +556,15 @@ def main():
                "total": total, "items": []}
         doc = pymupdf.open(qp_path)
         msdoc = pymupdf.open(os.path.join(SRC, fs["MS"])) if fs.get("MS") else None
+        # the booklet at the back of the paper, and the figures printed in the question paper itself
+        last_q = max(p["page"] for p in parts)
+        bk = booklet.booklet(doc, last_q + 1, lines_of, content_bottom, BOOKLET_STYLE)
+        qp_keys = set()
+        for pn in range(0, bk.get("start", len(doc))):
+            for l in lines_of(doc[pn]):
+                m = booklet.CAP[BOOKLET_STYLE].match(l["t"])
+                if m and l["bold"]:
+                    qp_keys.add(booklet._key(*m.groups()))
         for i, qn in enumerate(qnums):
             ps = [p for p in parts if p["q"] == qn]
             first = ps[0]
@@ -506,14 +580,20 @@ def main():
             item = {"id": f"{paper}-{series}-{qn:02d}", "q": qn, "marks": mk, "essay": qn == essay_q, "stem": re.sub(r"\s+", " ", stem),
                     "section": first["section"], "option": first["option"],
                     "subs": subs, "page": regs[0][0] + 1 if regs else first["page"] + 1, "pages": sorted({r[0] + 1 for r in regs})}
+            qtext = stem + " " + " ".join(s["text"] for s in subs)
+            bregs = [r for r in booklet.context_for(qtext, qn, bk, exclude=qp_keys) if not any(r[0] == g[0] for g in regs)]
+            if bregs:
+                item["booklet_pages"] = sorted({r[0] + 1 for r in bregs})
+            blabel = "From the %s Booklet (printed with the paper)" % ("Source" if BOOKLET_STYLE == "above" else "Resource")
             if crops and regs:
                 item["img"] = f"{item['id']}.png"
-                item["size"] = render(doc, regs, os.path.join(IMG, item["img"]))
+                item["size"] = render(doc, regs, os.path.join(IMG, item["img"]), extra=bregs, extra_label=blabel, nolines=True)
             if qn in keys:
                 item["key"] = keys[qn]
             pq, pms = [], []
             if pdfdata and regs and qn != essay_q:
                 pq = print_regions_qp(doc, regs, ps)
+                pq += [printimg.region(doc[pn], 30, doc[pn].rect.width - 25, ys, ye, [], []) for pn, ys, ye in bregs]
             if msdoc is not None:
                 mine = [m for m in msl if m[2] == qn]
                 later = [m for m in msl if m[2] > qn]
