@@ -10,6 +10,23 @@ A whole question is one item (QP crop + MS crop + text of every part).
 """
 import io, json, os, re, sys
 import pymupdf
+
+# A few Pearson PDFs (9PL0 JUN19, 9GE0 JUN19 P1 and OCT21) carry the full bleed page with no trim box, so every coordinate
+# sits 28pt right and down of the other series.  Give such pages the standard A4 trim box when they are opened.
+_pdf_open = pymupdf.open
+
+
+def _open_trimmed(*a, **k):
+    doc = _pdf_open(*a, **k)
+    if doc.is_pdf:
+        for pg in doc:
+            mb, cb = pg.mediabox, pg.cropbox
+            if abs(mb.width - 651.97) < 1 and abs(mb.height - 898.58) < 1 and abs(cb.width - mb.width) < 1:
+                pg.set_cropbox(pymupdf.Rect(28.35, 28.35, 623.62, 870.24))
+    return doc
+
+
+pymupdf.open = _open_trimmed
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import booklet
 sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))

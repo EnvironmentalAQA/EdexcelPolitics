@@ -1,6 +1,140 @@
 [
  {
   "paper": "01",
+  "series": "JUN19",
+  "label": "June 2019",
+  "qp": "EDX-9PL0-01-QP-JUN19.pdf",
+  "ms": "EDX-9PL0-01-MS-JUN19.pdf",
+  "er": "EDX-9PL0-01-ER-JUN19.pdf",
+  "total": 168,
+  "items": [
+   {
+    "id": "01-JUN19-01",
+    "q": 1,
+    "marks": 60,
+    "essay": false,
+    "stem": "",
+    "section": "A Answer ONE question from EITHER Question 1(a) on page 2 OR",
+    "option": null,
+    "subs": [
+     {
+      "part": "a",
+      "marks": 60,
+      "text": "The source below considers the factors which deliver success for political parties in general elections. It reflects on whether the outcomes of general elections are predictable or whether the electorate can spring surprises, making the results more volatile. Some people claim that success in a general election for a political party depends on stable and predictable forces. Few seats change hands in a general election and voting patterns are predictable and constant. In studies of voting behaviour factors such as an individual’s class and family background combined with the area in which they live all merge together to provide a clear indication of the way an individual will vote. On this basis, opinion polls accurately indicate the outcomes of a general election. When many people are asked, they readily identify with both a specific class and endorse the policies of a major political party. The dice is loaded from the start and outcomes of general elections are all too predictable and fixed. However, many now doubt the idea of predictability and the assumptions on which it is based. Instead of predictability they infer unpredictability and volatility with an inability to forecast accurately the outcome of how the public will vote. In fact in 2015, 111 seats changed hands and in 2017, 70. General elections and success in them is built around capturing ideas and having media support. What the political parties say in new policies and their manifestos matters greatly. Opinion polls, as the general election in 2017 showed, are no longer good indicators of the outcome. If anything, the 2017 general election illustrated the importance of age and education as indicators of how people vote. The media can make and break a political party. Riding the wave of media attacks, a political party must have a good leader who can weather any storm and connect with the masses. This is what Blair and Thatcher did and was the basis of their success. Policies and leaders are the crucial factors and, as such, they are the leading indicators for success at the polls. Using the source, evaluate the view that the outcomes of general elections are stable and predictable. In your response you must : • compare and contrast different opinions in the source • examine and debate these views in a balanced way • analyse and evaluate only the information presented in the source. Do not answer Question 1(b) if you have answered Question 1(a). OR 1 (b) This source is adapted from a Hansard report of a debate in the House of Commons held in October 2017. More than 100,000 people had signed a petition calling for the introduction of proportional representation for elections to the Westminster parliament. Here are extracts from the speeches made by Steve Double MP (Conservative Party) and Caroline Lucas MP (Green Party). Steve Double MP Proportional representation will damage democracy by putting more power into the hands of parties. First-past-the-post (FPTP) invariably delivers strong and stable government. Votes are not wasted for we have seen turnout increase in recent times. It is clear and easy to understand. In addition it prevents extremist parties from gaining seats. There is a direct link between the MP and their constituency. The FPTP system enables us to exchange our strongly, passionately held views in the House of Commons. My party is committed to FPTP as the best system for this country. Caroline Lucas MP FPTP is damaging the legitimacy of our system of governance. A winner-takes-all approach to elections promotes adversarial politics. It encourages each of the major parties to seek to defeat their opposition completely, negating the need for post- election cooperation. Policy is likely to change dramatically when governments change. Countries with proportional representation (PR) systems outperform those with FPTP systems; PR would be likely to encourage more people to vote. It is very hard to persuade people to vote when they live in so-called ‘safe seats’. We would also improve the chances of electing a parliament that better reflects modern Britain. (Sourced from: Crown Copyright) Using the source, evaluate the view that proportional representation would improve elections to the House of Commons. In your response you must: • compare and contrast different opinions in the source • examine and debate these views in a balanced way • analyse and evaluate only the information presented in the source. Indicate which question you are answering by marking a cross in the box . If you change your mind, put a line through the box and then indicate your new question with a cross . Chosen question number: Question 1(a) Question 1(b) AND EITHER"
+     }
+    ],
+    "page": 2,
+    "pages": [
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10
+    ],
+    "img": "01-JUN19-01.png",
+    "size": [
+     774,
+     1812
+    ],
+    "ms_page": 5,
+    "ms_img": "01-JUN19-01-ms.png",
+    "ms_size": [
+     1023,
+     4198
+    ]
+   },
+   {
+    "id": "01-JUN19-02",
+    "q": 2,
+    "marks": 60,
+    "essay": false,
+    "stem": "",
+    "section": "A Answer ONE question from EITHER Question 1(a) on page 2 OR",
+    "option": null,
+    "subs": [
+     {
+      "part": "a",
+      "marks": 30,
+      "text": "Evaluate the view that think-tanks, lobbyists and pressure groups have little impact on government decisions. You must consider this view and the alternative to this view in a balanced way. OR"
+     },
+     {
+      "part": "b",
+      "marks": 30,
+      "text": "Evaluate the view that the only political parties that matter in our political system are the Labour and Conservative parties. You must consider this view and the alternative to this view in a balanced way. Indicate which question you are answering by marking a cross in the box . If you change your mind, put a line through the box and then indicate your new question with a cross . Chosen question number: Question 2(a) Question 2(b) BLANK PAGE Answer ONE question from EITHER Question 3(a) OR Question 3(b). EITHER"
+     }
+    ],
+    "page": 10,
+    "pages": [
+     10,
+     11,
+     12,
+     13,
+     14,
+     15,
+     16,
+     18
+    ],
+    "img": "01-JUN19-02.png",
+    "size": [
+     774,
+     514
+    ],
+    "ms_page": 12,
+    "ms_img": "01-JUN19-02-ms.png",
+    "ms_size": [
+     1023,
+     3177
+    ]
+   },
+   {
+    "id": "01-JUN19-03",
+    "q": 3,
+    "marks": 48,
+    "essay": false,
+    "stem": "",
+    "section": "B Answer ONE question from EITHER Question 3(a) OR Question 3(b).",
+    "option": null,
+    "subs": [
+     {
+      "part": "a",
+      "marks": 24,
+      "text": "To what extent do socialists have conflicting views over how the economy should operate? You must use appropriate thinkers you have studied to support your answer and consider both sides in a balanced way . OR"
+     },
+     {
+      "part": "b",
+      "marks": 24,
+      "text": "To what extent are conservatives united in their view of society? You must use appropriate thinkers you have studied to support your answer and consider differing views in a balanced way . Indicate which question you are answering by marking a cross in the box . If you change your mind, put a line through the box and then indicate your new question with a cross . Chosen question number: Question 3(a) Question 3(b)"
+     }
+    ],
+    "page": 18,
+    "pages": [
+     18,
+     19,
+     20,
+     21,
+     22,
+     23
+    ],
+    "img": "01-JUN19-03.png",
+    "size": [
+     774,
+     420
+    ],
+    "ms_page": 18,
+    "ms_img": "01-JUN19-03-ms.png",
+    "ms_size": [
+     1023,
+     1974
+    ]
+   }
+  ]
+ },
+ {
+  "paper": "01",
   "series": "OCT20",
   "label": "October 2020",
   "qp": "EDX-9PL0-01-QP-OCT20.pdf",
@@ -785,6 +919,291 @@
     "ms_size": [
      703,
      3122
+    ]
+   }
+  ]
+ },
+ {
+  "paper": "02",
+  "series": "JUN19",
+  "label": "June 2019",
+  "qp": "EDX-9PL0-02-QP-JUN19.pdf",
+  "ms": "EDX-9PL0-02-MS-JUN19.pdf",
+  "er": "EDX-9PL0-02-ER-JUN19.pdf",
+  "total": 360,
+  "items": [
+   {
+    "id": "02-JUN19-01",
+    "q": 1,
+    "marks": 60,
+    "essay": false,
+    "stem": "",
+    "section": "A answer ONE question from EITHER Question 2(a) OR Question 2(b).",
+    "option": null,
+    "subs": [
+     {
+      "part": "a",
+      "marks": 30,
+      "text": "This source has been adapted from the House of Lords Select Committee on the Constitution report entitled ‘The Union and devolution’, published in 2016. This report considered the effect of devolution on the United Kingdom and the Union. England, Northern Ireland, Scotland and Wales are stronger united than apart. Yet today, the Union is threatened by continuing demands for independence and also the tensions and inequalities created as policies diverge between devolved bodies – over health, education or tax, for example. Power has been devolved in an uneven way: a power-sharing executive, a national assembly or parliament, a combined authority, or English Votes for English Laws. The cumulative impact of devolution on the unity of the United Kingdom has not been properly considered. The benefits of unity and the Union have been taken for granted. A coherent vision for the shape and structure of the United Kingdom is required, without which there cannot be constitutional stability. On the other hand, devolution has been achieved without undermining our unitary state and without the need for federalism or codification of our constitution. The four nations are ‘stronger together’, in a relationship of clear mutual respect. Although nationalism remains strong in the devolved nations, devolution has satisfied some demands for self-government, avoiding a break-up of the union. Policy divergences reflect local democracy and identities, while maintaining the integrity of the United Kingdom. (Source: adapted from https://publications.parliament.uk/pa/ ld201516/ldselect/ldconst/149/149.pdf) Using the source, evaluate the view that devolution is in danger of undermining the unity of the United Kingdom. In your response you must: • compare and contrast different opinions in the source • examine and debate these views in a balanced way • analyse and evaluate only the information presented in the source. Do not answer Question 1(b) if you have answered Question 1(a). OR"
+     },
+     {
+      "part": "b",
+      "marks": 30,
+      "text": "This source is adapted from the House of Commons Political and Constitutional Reform Committee report entitled the ‘Role and powers of the Prime Minister’ published in 2014. This examines whether there is adequate public understanding and clarity about the Prime Minister’s role and powers, and whether the checks and balances on those powers are sufficient. Prime Ministers have significant powers of patronage such as appointing ministers. They set the Cabinet agenda and are able to control the Cabinet - including deciding who chairs the most important Cabinet committees. If a Prime Minister is an electoral asset, they are fairly secure in office and, as long as they have the support of their closest allies in Cabinet and a large Commons majority, they face very few limits to their power. However, Prime Ministers cannot appoint whoever they want to Cabinet. They must reflect the balance of party opinion and appoint the `big beasts’, as it’s better to have them `inside the tent rather than outside’. Theresa May had to retain a balance of `Brexiteers’ and `Remainers’ in her Cabinet, reflecting Conservative Party divisions. Prime Ministers can be brought down by their party. Tony Blair was arguably forced to resign. Margaret Thatcher resigned after losing the support of her Cabinet, when her ‘Poll Tax’ was rejected by the public. Prime Ministers with small majorities, or no majority, cannot take Parliament for granted. Theresa May avoided votes in Parliament which she expected to lose and the Commons prevented Cameron from going to war over Syria. ( Source: adapted from https://publications.parliament.uk/pa/ cm201415/cmselect/cmpolcon/351/351.pdf) Using the source, evaluate the view that Prime Ministers have too much power. In your response you must: • compare and contrast different opinions in the source • examine and debate these views in a balanced way • analyse and evaluate only the information presented in the source. Indicate which question you are answering by marking a cross in the box . If you change your mind, put a line through the box and then indicate your new question with a cross . Chosen question number: Question 1(a) Question 1(b) AND EITHER"
+     }
+    ],
+    "page": 2,
+    "pages": [
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10
+    ],
+    "img": "02-JUN19-01.png",
+    "size": [
+     774,
+     1765
+    ],
+    "ms_page": 5,
+    "ms_img": "02-JUN19-01-ms.png",
+    "ms_size": [
+     1023,
+     5414
+    ]
+   },
+   {
+    "id": "02-JUN19-02",
+    "q": 2,
+    "marks": 60,
+    "essay": false,
+    "stem": "",
+    "section": "A answer ONE question from EITHER Question 2(a) OR Question 2(b).",
+    "option": null,
+    "subs": [
+     {
+      "part": "a",
+      "marks": 30,
+      "text": "Evaluate the view that membership of the EU undermined parliamentary sovereignty. In your answer you should draw on relevant knowledge and understanding of the study of Component 1: UK politics and core political ideas. You must consider this view and the alternative to this view in a balanced way. OR"
+     },
+     {
+      "part": "b",
+      "marks": 30,
+      "text": "Evaluate the view that although the House of Lords has less power than the House of Commons, in practice it exerts more influence on government decisions. In your answer you should draw on relevant knowledge and understanding of the study of Component 1: UK politics and core political ideas. You must consider this view and the alternative to this view in a balanced way. Indicate which question you are answering by marking a cross in the box . If you change your mind, put a line through the box and then indicate your new question with a cross . Chosen question number: Question 2(a) Question 2(b) Answer ONE question EITHER (a) OR (b) from the political idea that you have studied. Anarchism EITHER"
+     }
+    ],
+    "page": 10,
+    "pages": [
+     10,
+     11,
+     12,
+     13,
+     14,
+     15,
+     16,
+     17
+    ],
+    "img": "02-JUN19-02.png",
+    "size": [
+     774,
+     634
+    ],
+    "ms_page": 14,
+    "ms_img": "02-JUN19-02-ms.png",
+    "ms_size": [
+     1023,
+     5543
+    ]
+   },
+   {
+    "id": "02-JUN19-03",
+    "q": 3,
+    "marks": 48,
+    "essay": false,
+    "stem": "",
+    "section": "B",
+    "option": null,
+    "subs": [
+     {
+      "part": "a",
+      "marks": 24,
+      "text": "To what extent does anarchism have a coherent view on the economy? You must use appropriate thinkers you have studied to support your answer and consider both sides in a balanced way. OR"
+     },
+     {
+      "part": "b",
+      "marks": 24,
+      "text": "To what extent is an anarchist society a realistic goal? You must use appropriate thinkers you have studied to support your answer and consider both sides in a balanced way. Ecologism EITHER"
+     }
+    ],
+    "page": 17,
+    "pages": [
+     17
+    ],
+    "img": "02-JUN19-03.png",
+    "size": [
+     774,
+     390
+    ],
+    "ms_page": 23,
+    "ms_img": "02-JUN19-03-ms.png",
+    "ms_size": [
+     1023,
+     3450
+    ]
+   },
+   {
+    "id": "02-JUN19-04",
+    "q": 4,
+    "marks": 48,
+    "essay": false,
+    "stem": "",
+    "section": "B",
+    "option": null,
+    "subs": [
+     {
+      "part": "a",
+      "marks": 24,
+      "text": "To what extent do ecologists have concerns over economic growth? You must use appropriate thinkers you have studied to support your answer and consider both sides in a balanced way. OR"
+     },
+     {
+      "part": "b",
+      "marks": 24,
+      "text": "To what extent do ecologists argue that radical change in society is necessary? You must use appropriate thinkers you have studied to support your answer and consider both sides in a balanced way. Feminism EITHER"
+     }
+    ],
+    "page": 17,
+    "pages": [
+     17,
+     18
+    ],
+    "img": "02-JUN19-04.png",
+    "size": [
+     774,
+     437
+    ],
+    "ms_page": 29,
+    "ms_img": "02-JUN19-04-ms.png",
+    "ms_size": [
+     1023,
+     3537
+    ]
+   },
+   {
+    "id": "02-JUN19-05",
+    "q": 5,
+    "marks": 48,
+    "essay": false,
+    "stem": "",
+    "section": "B",
+    "option": null,
+    "subs": [
+     {
+      "part": "a",
+      "marks": 24,
+      "text": "To what extent do feminists agree over human nature? You must use appropriate thinkers you have studied to support your answer and consider both sides in a balanced way. OR"
+     },
+     {
+      "part": "b",
+      "marks": 24,
+      "text": "To what extent do feminists disagree about the nature of the society they wish to create? You must use appropriate thinkers you have studied to support your answer and consider both sides in a balanced way. Multiculturalism EITHER"
+     }
+    ],
+    "page": 18,
+    "pages": [
+     18
+    ],
+    "img": "02-JUN19-05.png",
+    "size": [
+     774,
+     411
+    ],
+    "ms_page": 35,
+    "ms_img": "02-JUN19-05-ms.png",
+    "ms_size": [
+     1023,
+     2906
+    ]
+   },
+   {
+    "id": "02-JUN19-06",
+    "q": 6,
+    "marks": 48,
+    "essay": false,
+    "stem": "",
+    "section": "B",
+    "option": null,
+    "subs": [
+     {
+      "part": "a",
+      "marks": 24,
+      "text": "To what extent are conservative criticisms of multiculturalism justified? You must use appropriate thinkers you have studied to support your answer and consider both sides in a balanced way. OR"
+     },
+     {
+      "part": "b",
+      "marks": 24,
+      "text": "To what extent do multiculturalists disagree over the role of the state? You must use appropriate thinkers you have studied to support your answer and consider both sides in a balanced way. Nationalism EITHER"
+     }
+    ],
+    "page": 18,
+    "pages": [
+     18,
+     19
+    ],
+    "img": "02-JUN19-06.png",
+    "size": [
+     774,
+     436
+    ],
+    "ms_page": 40,
+    "ms_img": "02-JUN19-06-ms.png",
+    "ms_size": [
+     1023,
+     3079
+    ]
+   },
+   {
+    "id": "02-JUN19-07",
+    "q": 7,
+    "marks": 48,
+    "essay": false,
+    "stem": "",
+    "section": "B",
+    "option": null,
+    "subs": [
+     {
+      "part": "a",
+      "marks": 24,
+      "text": "To what extent is nationalism regressive? You must use appropriate thinkers you have studied to support your answer and consider both sides in a balanced way. OR"
+     },
+     {
+      "part": "b",
+      "marks": 24,
+      "text": "To what extent does nationalism divide rather than unite societies? You must use appropriate thinkers you have studied to support your answer and consider both sides in a balanced way. Indicate which question you are answering by marking a cross in the box . If you change your mind, put a line through the box and then indicate your new question with a cross . Chosen question number: Question 3(a) Question 3(b) Question 4(a) Question 4(b) Question 5(a) Question 5(b) Question 6(a) Question 6(b) Question 7(a) Question 7(b)"
+     }
+    ],
+    "page": 19,
+    "pages": [
+     19,
+     20,
+     21,
+     22,
+     23,
+     24
+    ],
+    "img": "02-JUN19-07.png",
+    "size": [
+     774,
+     410
+    ],
+    "ms_page": 45,
+    "ms_img": "02-JUN19-07-ms.png",
+    "ms_size": [
+     1023,
+     2338
     ]
    }
   ]
@@ -2458,6 +2877,144 @@
  },
  {
   "paper": "3A",
+  "series": "JUN19",
+  "label": "June 2019",
+  "qp": "EDX-9PL0-3A-QP-JUN19.pdf",
+  "ms": "EDX-9PL0-3A-MS-JUN19.pdf",
+  "er": "EDX-9PL0-3A-ER-JUN19.pdf",
+  "total": 126,
+  "items": [
+   {
+    "id": "3A-JUN19-01",
+    "q": 1,
+    "marks": 24,
+    "essay": false,
+    "stem": "",
+    "section": "A Answer ONE question from EITHER Question 1(a) OR Question 1(b).",
+    "option": null,
+    "subs": [
+     {
+      "part": "a",
+      "marks": 12,
+      "text": "Examine how interest groups in the USA are more effective at protecting civil rights than pressure groups in the UK. OR"
+     },
+     {
+      "part": "b",
+      "marks": 12,
+      "text": "Examine how devolution in the UK differs from federalism in the USA. Indicate which question you are answering by marking a cross in the box . If you change your mind, put a line through the box and then indicate your new question with a cross . Chosen question number: Question 1(a) Question 1(b) Answer Question 2."
+     }
+    ],
+    "page": 2,
+    "pages": [
+     2,
+     3,
+     4,
+     5,
+     6
+    ],
+    "img": "3A-JUN19-01.png",
+    "size": [
+     774,
+     463
+    ],
+    "ms_page": 4,
+    "ms_img": "3A-JUN19-01-ms.png",
+    "ms_size": [
+     1023,
+     2641
+    ]
+   },
+   {
+    "id": "3A-JUN19-02",
+    "q": 2,
+    "marks": 12,
+    "essay": false,
+    "stem": "",
+    "section": "B Answer Question 2.",
+    "option": null,
+    "subs": [
+     {
+      "part": null,
+      "marks": 12,
+      "text": "Analyse the different legislative powers of the UK Parliament and the US Congress. In your answer you must consider the relevance of at least one comparative theory. Answer TWO questions from 3(a) OR 3(b) OR 3(c). In your answer you should make connections between relevant areas of politics studied from Government and Politics of the USA. EITHER"
+     }
+    ],
+    "page": 6,
+    "pages": [
+     6,
+     7,
+     8,
+     9
+    ],
+    "img": "3A-JUN19-02.png",
+    "size": [
+     774,
+     475
+    ],
+    "ms_page": 9,
+    "ms_img": "3A-JUN19-02-ms.png",
+    "ms_size": [
+     1023,
+     2051
+    ]
+   },
+   {
+    "id": "3A-JUN19-03",
+    "q": 3,
+    "marks": 90,
+    "essay": false,
+    "stem": "",
+    "section": "C Answer TWO questions from 3(a) OR 3(b) OR 3(c).",
+    "option": null,
+    "subs": [
+     {
+      "part": "a",
+      "marks": 30,
+      "text": "Evaluate the view that US foreign policy is dominated as much by Congress as by the presidency. You must consider this view and the alternative to this view in a balanced way. AND/OR"
+     },
+     {
+      "part": "b",
+      "marks": 30,
+      "text": "Evaluate the view that the effective working of the US Constitution depends more on interest groups than the Supreme Court. You must consider this view and the alternative to this view in a balanced way. AND/OR"
+     },
+     {
+      "part": "c",
+      "marks": 30,
+      "text": "Evaluate the view that the procedures for electing US presidents and members of Congress are not fit for purpose. You must consider this view and the alternative to this view in a balanced way. Indicate the first question you are answering by marking a cross in the box . If you change your mind, put a line through the box and then indicate your new question with a cross . Chosen question number: Question 3(a) Question 3(b) Question 3(c) Indicate the second question you are answering by marking a cross in the box . If you change your mind, put a line through the box and then indicate your new question with a cross . Chosen question number: Question 3(a) Question 3(b) Question 3(c)"
+     }
+    ],
+    "page": 9,
+    "pages": [
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15,
+     16,
+     17,
+     18,
+     19,
+     20,
+     21
+    ],
+    "img": "3A-JUN19-03.png",
+    "size": [
+     774,
+     743
+    ],
+    "ms_page": 13,
+    "ms_img": "3A-JUN19-03-ms.png",
+    "ms_size": [
+     1023,
+     2344
+    ]
+   }
+  ]
+ },
+ {
+  "paper": "3A",
   "series": "OCT20",
   "label": "October 2020",
   "qp": "EDX-9PL0-3A-QP-OCT20.pdf",
@@ -3238,6 +3795,144 @@
     "ms_size": [
      703,
      2890
+    ]
+   }
+  ]
+ },
+ {
+  "paper": "3B",
+  "series": "JUN19",
+  "label": "June 2019",
+  "qp": "EDX-9PL0-3B-QP-JUN19.pdf",
+  "ms": "EDX-9PL0-3B-MS-JUN19.pdf",
+  "er": "EDX-9PL0-3B-ER-JUN19.pdf",
+  "total": 126,
+  "items": [
+   {
+    "id": "3B-JUN19-01",
+    "q": 1,
+    "marks": 24,
+    "essay": false,
+    "stem": "",
+    "section": "A Answer ONE question from EITHER Question 1(a) OR Question 1(b)",
+    "option": null,
+    "subs": [
+     {
+      "part": "a",
+      "marks": 12,
+      "text": "Examine the criticisms that have been made of the World Trade Organisation and the G7/8. OR"
+     },
+     {
+      "part": "b",
+      "marks": 12,
+      "text": "Examine the factors that have led to China and India being described as ‘emerging powers’. Indicate which question you are answering by marking a cross in the box . If you change your mind, put a line through the box and then indicate your new question with a cross . Chosen question number: Question 1(a) Question 1(b) Answer Question 2."
+     }
+    ],
+    "page": 2,
+    "pages": [
+     2,
+     3,
+     4,
+     5,
+     6
+    ],
+    "img": "3B-JUN19-01.png",
+    "size": [
+     774,
+     473
+    ],
+    "ms_page": 4,
+    "ms_img": "3B-JUN19-01-ms.png",
+    "ms_size": [
+     1023,
+     2721
+    ]
+   },
+   {
+    "id": "3B-JUN19-02",
+    "q": 2,
+    "marks": 12,
+    "essay": false,
+    "stem": "",
+    "section": "B Answer Question 2.",
+    "option": null,
+    "subs": [
+     {
+      "part": null,
+      "marks": 12,
+      "text": "Analyse how realists and liberals explain the likelihood of war and conflict. In your answer you must discuss any relevant core political ideas. Answer TWO questions from 3(a) OR 3(b) OR 3(c). In your answer you should make connections between relevant areas of politics studied from Global Politics. EITHER"
+     }
+    ],
+    "page": 6,
+    "pages": [
+     6,
+     7,
+     8,
+     9
+    ],
+    "img": "3B-JUN19-02.png",
+    "size": [
+     774,
+     463
+    ],
+    "ms_page": 10,
+    "ms_img": "3B-JUN19-02-ms.png",
+    "ms_size": [
+     1023,
+     2108
+    ]
+   },
+   {
+    "id": "3B-JUN19-03",
+    "q": 3,
+    "marks": 90,
+    "essay": false,
+    "stem": "",
+    "section": "C Answer TWO questions from 3(a) OR 3(b) OR 3(c).",
+    "option": null,
+    "subs": [
+     {
+      "part": "a",
+      "marks": 30,
+      "text": "Evaluate the extent to which globalisation has made the world unipolar rather than multipolar. You must consider this view and the alternative to this view in a balanced way. AND/OR"
+     },
+     {
+      "part": "b",
+      "marks": 30,
+      "text": "Evaluate the extent to which human rights are more effectively protected by humanitarian intervention than by international courts and tribunals. You must consider this view and the alternative to this view in a balanced way. AND/OR"
+     },
+     {
+      "part": "c",
+      "marks": 30,
+      "text": "Evaluate the extent to which regional bodies are effectively able to challenge individual states for influence in global politics. You must consider this view and the alternative to this view in a balanced way. Indicate the first question you are answering by marking a cross in the box . If you change your mind, put a line through the box and then indicate your new question with a cross . Chosen question number: Question 3(a) Question 3(b) Question 3(c) Indicate the second question you are answering by marking a cross in the box . If you change your mind, put a line through the box and then indicate your new question with a cross . Chosen question number: Question 3(a) Question 3(b) Question 3(c)"
+     }
+    ],
+    "page": 9,
+    "pages": [
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15,
+     16,
+     17,
+     18,
+     19,
+     20,
+     21
+    ],
+    "img": "3B-JUN19-03.png",
+    "size": [
+     774,
+     736
+    ],
+    "ms_page": 14,
+    "ms_img": "3B-JUN19-03-ms.png",
+    "ms_size": [
+     1023,
+     2357
     ]
    }
   ]
