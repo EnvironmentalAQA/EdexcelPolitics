@@ -39,7 +39,7 @@ NOTES = [
         "ICC (2002): prosecutes genocide, war crimes and crimes against humanity; major states (US, China, Russia) are not members; arrest warrants (e.g. for Putin, 2023) are hard to enforce.",
         "International tribunals: ICTY (former Yugoslavia) and ICTR (Rwanda) prosecuted war crimes – evidence of growing accountability.",
         "Humanitarian intervention: successes (Sierra Leone 2000), failures or controversy (Iraq 2003, Libya 2011 leading to instability), non-intervention (Rwanda 1994, Syria). Debates about state sovereignty versus human rights and selectivity.",
-        "Environment: Kyoto Protocol set binding targets only for developed states; Paris Agreement (2015) used nationally determined contributions for all states – more inclusive but non-binding. The US withdrew under Trump, rejoined under Biden and withdrew again in 2025. COP26 (Glasgow) agreed to 'phase down' coal; COP28 (Dubai) agreed to transition away from fossil fuels.",
+        "Environment: Kyoto Protocol set binding targets only for developed states; Paris Agreement (2015) used nationally determined contributions for all states – more inclusive, but the targets are not legally binding. The US withdrew under Trump, rejoined under Biden and withdrew again in 2025. COP26 (Glasgow) agreed to 'phase down' coal; COP28 (Dubai) agreed to transition away from fossil fuels.",
         "Obstacles: the tragedy of the commons, sovereignty, free-riding, the developed vs developing divide on responsibility and finance.",
     ])]),
     Note("power-developments", [(E, [

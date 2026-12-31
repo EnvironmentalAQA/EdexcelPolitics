@@ -44,7 +44,7 @@ NOTES = [
             "Functions: represent, aggregate interests, recruit and train leaders, formulate policy, provide government and opposition, encourage participation.",
             "Funding: membership fees, donations (large donors, trade unions for Labour), state funding (<b>Short money</b> for opposition parties in the Commons, Cranborne money in the Lords). Political Parties, Elections and Referendums Act 2000 regulates donations.",
             "<b>Conservatives</b>: origins in Toryism; one-nation (Disraeli, Cameron's 'compassionate conservatism'), Thatcherism/New Right (free markets, privatisation), recent divisions over Europe, immigration, net zero.",
-            "<b>Labour</b>: founded 1900 by trade unions and socialist societies; Old Labour (Clause IV, nationalisation), New Labour (Third Way, Blair), Corbyn's left turn, Starmer's move to the centre.",
+            "<b>Labour</b>: founded 1900 by trade unions and socialist societies; Old Labour (Clause IV, nationalisation), New Labour (Third Way, Blair), Corbyn's left turn, Starmer's move to the centre; Andy Burnham leader and PM since July 2026.",
             "<b>Liberal Democrats</b>: classical and modern liberalism; constitutional reform, PR, civil liberties; coalition 2010–15.",
             "Minor parties: SNP, Reform UK, Greens, Plaid Cymru, DUP; their impact on the system (2024: Reform 14% of the vote but 5 seats).",
             "Party systems: two-party, dominant-party, multi-party; arguments that the UK is now multi-party in votes but two-party in seats.",
@@ -62,7 +62,7 @@ NOTES = [
             "<b>FPTP</b> (Westminster): single-member constituencies, plurality wins. Strong single-party government, MP–constituency link, simple; but disproportional, safe seats, wasted votes, tactical voting (2024: Labour 34% of the vote, 63% of seats).",
             "<b>AMS</b> (Scottish Parliament, Senedd until 2026): constituency seats by FPTP plus regional list seats using d'Hondt to correct disproportionality; more proportional, coalitions common.",
             "<b>STV</b> (Northern Ireland Assembly, Scottish local): multi-member constituencies, ranked preferences, quota (Droop); proportional, voter choice between candidates of the same party.",
-            "<b>Supplementary vote</b> (formerly for mayors and PCCs; replaced by FPTP from 2023): first and second preferences.",
+            "<b>Supplementary vote</b> (for mayors and PCCs until replaced by FPTP in 2023; a 2026 Act restores it for mayors): first and second preferences.",
             "Impact on government, parties and voters; the 2011 AV referendum rejected change (67.9% No).",
         ]),
         (W, [
@@ -78,7 +78,7 @@ NOTES = [
             "Case studies: <b>1979</b> (Thatcher: Winter of Discontent, class dealignment begins), <b>1997</b> (Blair landslide: Black Wednesday, sleaze, New Labour, The Sun switched), and a recent election (2019: Brexit, 'red wall'; 2024: Labour landslide on 34%, Reform surge, record low two-party share).",
             "Social factors: class (dealignment), age (strongest predictor since 2017), education, ethnicity, region.",
             "Other factors: valence (competence, leadership), issue voting, rational choice, partisan dealignment, campaigns, tactical voting.",
-            "Media: newspapers (partisan), broadcasters (impartial by law), social media (targeting, echo chambers); opinion polls (bandwagon and boycott effects, 2015 and 1992 polling errors).",
+            "Media: newspapers (partisan), broadcasters (impartial by law), social media (targeting, echo chambers); opinion polls (bandwagon and boomerang effects, 2015 and 1992 polling errors).",
         ]),
         (W, [
             "Weigh long-term factors (class, age) against short-term ones (leadership, campaigns) with data from specific elections.",
@@ -104,7 +104,7 @@ NOTES = [
     Note("parliament", [
         ("Key content", [
             "House of Commons: elected, legislative supremacy (Parliament Acts 1911, 1949), confidence, financial privilege; scrutiny through PMQs, select committees (Wright reforms 2010), opposition days.",
-            "House of Lords: appointed (life peers), hereditary (92), bishops; revising chamber, expertise, Salisbury convention.",
+            "House of Lords: appointed (life peers), bishops (the last hereditary peers left in 2026); revising chamber, expertise, Salisbury convention.",
             "Legislative process: first reading, second reading, committee stage, report stage, third reading, ping-pong, royal assent; Private Members' Bills.",
             "Backbench influence: rebellions (Rwanda bill), committees, the Backbench Business Committee.",
         ]),
@@ -118,9 +118,9 @@ NOTES = [
     Note("pm-executive", [
         ("Key content", [
             "Executive: PM, cabinet, ministers, civil service. Powers: royal prerogative, patronage, legislation, setting the agenda.",
-            "Collective ministerial responsibility (resignations: Cook 2003; suspended for Brexit votes 2019) and individual ministerial responsibility (resignations: Rudd 2018).",
+            "Collective ministerial responsibility (resignation: Cook 2003; suspended for the 1975 and 2016 referendums) and individual ministerial responsibility (resignations: Rudd 2018).",
             "PM power depends on parliamentary majority, party unity, public popularity, events; prime ministerial vs cabinet government; presidentialisation.",
-            "Examples: Thatcher, Blair, May, Johnson, Truss, Sunak, Starmer.",
+            "Examples: Thatcher, Blair, May, Johnson, Truss, Sunak, Starmer, Burnham (from July 2026).",
         ]),
         (W, [
             "Weigh factors such as majority and party unity with specific examples.",

@@ -40,7 +40,7 @@ NOTES = [
         ]),
         ("In depth: funding and the debate on the party system", [
             "Funding: membership fees, donations (largest from individuals and businesses), trade union affiliation to Labour, short money for opposition parties in Parliament. Political Parties, Elections and Referendums Act 2000 set limits on campaign spending and requires disclosure of donations above a threshold. Debate on state funding: would reduce reliance on wealthy donors but cost taxpayers and entrench existing parties.",
-            "Is the UK a two-party system? For: only Labour and the Conservatives have formed governments since 1945; FPTP rewards concentrated support. Against: in 2024 the two main parties won under 60% of the vote combined; multi-party politics in devolved bodies; strong regional parties; dominant-party periods (Labour 1997–2010).",
+            "Is the UK a two-party system? For: only Labour and the Conservatives have led governments since 1945; FPTP rewards concentrated support. Against: in 2024 the two main parties won under 60% of the vote combined; multi-party politics in devolved bodies; strong regional parties; dominant-party periods (Labour 1997–2010).",
         ]),
     ], ("Evaluate the extent to which the UK still has a two-party system (30)", [
         "Introduction: define a two-party system (two parties dominate votes, seats and government) and set out a judgement.",
@@ -55,8 +55,8 @@ NOTES = [
             "<b>First past the post</b> (Westminster, English local elections): single-member constituencies, plurality wins. Effects: strong single-party government usually, strong constituency link, but disproportionate results, safe seats, wasted votes, tactical voting, and minority-vote majorities (Labour won about 63% of seats on about 34% of the vote in 2024).",
             "<b>Additional member system</b> (Scottish Parliament, Senedd until 2026, London Assembly): voters have two votes – constituency (FPTP) and regional list (d'Hondt top-up). More proportional, keeps a constituency link, but creates two types of member and often coalitions or minority government.",
             "<b>Single transferable vote</b> (Northern Ireland Assembly, Scottish local elections): multi-member constituencies, preferential voting, Droop quota. Highly proportional, voter choice between candidates of the same party, suits power-sharing; but large constituencies and complex counting.",
-            "<b>Supplementary vote</b> (formerly for mayors – replaced by FPTP under the Elections Act 2022): first and second preferences, top two go to a run-off.",
-            "Referendums: used for constitutional questions (1975 EEC, 1997 devolution, 2011 AV, 2014 Scotland, 2016 EU). Not legally binding, but politically binding.",
+            "<b>Supplementary vote</b> (for mayors until the Elections Act 2022 replaced it with FPTP; restored for mayors by the English Devolution and Community Empowerment Act 2026): first and second preferences, top two go to a run-off.",
+            "Referendums: used for constitutional questions (1975 EEC, 1997 devolution, 2011 AV, 2014 Scotland, 2016 EU). Not usually legally binding (the 2011 AV vote was an exception), but hard for governments to ignore.",
         ]),
         ("In depth: comparing systems and the reform debate", [
             "Disproportionality measures: the gap between vote share and seat share; FPTP routinely produces the largest gaps.",
@@ -112,7 +112,7 @@ NOTES = [
             "Legislation: bills pass through first reading, second reading, committee stage (public bill committee), report, third reading, then the Lords and royal assent. Government dominates the agenda; few amendments succeed against a large majority.",
             "Scrutiny: PMQs (often theatre), ministerial questions, select committees (more effective since the Wright reforms 2010 – elected chairs and members), urgent questions, opposition days.",
             "Representation: MPs balance constituency, party and conscience; the House is more diverse than ever but not a microcosm of society.",
-            "The House of Lords: life peers, hereditary peers (now being removed), bishops; expertise and independence (crossbenchers), revising chamber; Salisbury convention means it does not block manifesto bills.",
+            "The House of Lords: life peers, bishops (the last hereditary peers were removed in 2026); expertise and independence (crossbenchers), revising chamber; Salisbury convention means it does not block manifesto bills.",
             "Large majorities weaken Parliament (Blair 1997, Johnson 2019, Starmer 2024); hung parliaments strengthen it (May 2017–19, repeatedly defeated over Brexit).",
         ]),
     ], ("Evaluate the view that Parliament is effective in scrutinising the executive (30)", [
@@ -127,7 +127,7 @@ NOTES = [
         ("In depth: power of the PM and cabinet", [
             "PM's powers: patronage (appoints and dismisses ministers), sets the government's agenda, chairs cabinet, leader of the largest party, prerogative powers exercised through ministers (military action, treaties), media presence.",
             "Limits: size of the majority, party unity, cabinet heavyweights, events, the media, public opinion, the Lords, the courts.",
-            "Case studies: Thatcher (dominant until removed by her party in 1990), Blair (huge majorities, sofa government, Iraq weakened him), Cameron (coalition constraints, resigned after the referendum), May (lost her majority, cabinet resignations over Brexit), Johnson (won 2019 landslide, forced out after ministerial resignations in 2022), Truss (49 days – undone by the markets after the mini-budget), Sunak, Starmer (large majority, early controversy over welfare cuts and rebellions).",
+            "Case studies: Thatcher (dominant until removed by her party in 1990), Blair (huge majorities, sofa government, Iraq weakened him), Cameron (coalition constraints, resigned after the referendum), May (lost her majority, cabinet resignations over Brexit), Johnson (won 2019 landslide, forced out after ministerial resignations in 2022), Truss (49 days – undone by the markets after the mini-budget), Sunak, Starmer (landslide in 2024, but forced to resign in 2026 after rebellions over welfare cuts and heavy election losses; replaced by Andy Burnham).",
             "Presidentialism debate: spatial leadership, personalisation of elections, centralised Number 10 machinery; counter-argument – the PM depends on party support and can be removed far more easily than a US president.",
         ]),
         ("In depth: ministerial responsibility", [
@@ -136,7 +136,7 @@ NOTES = [
         ]),
     ], ("Evaluate the view that the PM is now effectively a president (30)", [
         "For: personalised elections and media focus, spatial leadership, use of special advisers and a centralised Number 10.",
-        "Against: the PM depends on parliamentary majority and party – Thatcher, May, Johnson and Truss were removed by their own MPs.",
+        "Against: the PM depends on parliamentary majority and party – Thatcher, May, Johnson, Truss and Starmer were forced out by their own parties.",
         "Cabinet still matters in crises and coalition (2010–15).",
         "Conclusion: PM power is contingent, not presidential.",
     ]), [("Prerogative powers", "powers once held by the monarch, now exercised by ministers"), ("Spatial leadership", "the PM distancing themselves from their party and government")],

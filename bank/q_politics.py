@@ -9,14 +9,18 @@ DESC = ["Comprehensive knowledge and understanding; perceptive analysis and high
         "Isolated knowledge; little or no analysis or evaluation."]
 
 
+TOPS = {30: (30, 24, 18, 12, 6), 24: (24, 19, 14, 9, 4), 12: (12, 9, 6, 3)}  # top mark of each level, from the 9PL0 mark schemes
+
+
 def levels(marks):
-    n = 5 if marks == 30 else 4
-    size = marks // n
+    tops = TOPS[marks]
+    n = len(tops)
     out = []
-    for i in range(n):
-        hi = marks - size * i
-        lo = 1 if i == n - 1 else hi - size + 1
+    for i, hi in enumerate(tops):
+        lo = tops[i + 1] + 1 if i < n - 1 else 1
         out.append(f"Level {n - i} ({lo}–{hi}): {DESC[i if n == 5 else [0, 1, 3, 4][i]]}")
+    if marks > 12:
+        out.append("An answer that does not consider both views in a balanced way cannot go beyond Level 2.")
     return out + ["Note: 0 marks – no rewardable material."]
 
 
