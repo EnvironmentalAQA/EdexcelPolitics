@@ -38,8 +38,8 @@ QUESTIONS = [
         "3 Judgement"], title="Constitution fit for purpose"),
     ES("US-E11", "us-constitution", "Evaluate the view that checks and balances work effectively in the US political system.", [
         "1 Checks between branches",
-        "2 Effective: vetoes and overrides, Senate confirmations, Supreme Court rulings (Trump v Hawaii limits), impeachment",
-        "2 Ineffective: gridlock or unified government (2025 Republican trifecta), executive orders, partisan polarisation",
+        "2 Effective: vetoes and overrides, Senate confirmations, Supreme Court rulings against presidents (student loans 2023, emergency tariffs 2026), impeachment",
+        "2 Ineffective: gridlock or unified government (Republican trifecta 2025–26), executive orders, partisan polarisation",
         "3 Judgement"], title="Checks and balances"),
     ES("US-E12", "us-constitution", "Evaluate the extent to which the federal government dominates the states.", [
         "1 Federalism and its development (dual, cooperative, new federalism)",
@@ -99,7 +99,7 @@ QUESTIONS = [
         "3 Judgement"], title="Formal and informal powers"),
     ES("US-E18", "us-presidency", "Evaluate the extent to which the President is more powerful in foreign policy than in domestic policy.", [
         "1 Two presidencies thesis (Wildavsky)",
-        "2 Foreign: commander-in-chief, executive agreements, tariffs under emergency powers",
+        "2 Foreign: commander-in-chief, executive agreements, tariffs under emergency powers (until the Supreme Court struck them down in 2026)",
         "2 Limits: War Powers Resolution, Senate treaty ratification, funding; domestic powers via executive orders",
         "3 Judgement"], title="Two presidencies"),
     # ================================================================ 3A.4 Supreme Court and civil rights

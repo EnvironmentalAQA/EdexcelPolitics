@@ -10,7 +10,7 @@ NOTES = [
             "<b>Statute law</b> is the most important source because of parliamentary sovereignty (e.g. Parliament Act 1911, European Union (Withdrawal) Act 2018). <b>Conventions</b> (Salisbury convention, ministerial responsibility, the monarch's assent) are unwritten and can be broken. <b>Common law</b> includes judicial precedent and residual rights. <b>Works of authority</b> guide procedure. <b>Treaties</b> (ECHR) bind the UK internationally.",
             "Arguments for codification: clarity, entrenched rights, limits on executive power, judges could uphold a higher law. Against: loss of flexibility, judicial politicisation, difficulty of agreeing content, the current system works.",
             "Devolution: Scotland Act 1998 (and 2012, 2016 adding tax powers), Government of Wales Act 1998 (2006, Wales Act 2017), Northern Ireland Act 1998 (power-sharing, frequently suspended). English devolution through metro mayors. The Sewel convention says Westminster will not normally legislate on devolved matters without consent – put in statute in 2016 but not legally enforceable (Miller 2017).",
-            "Recent change: Internal Market Act 2020, Elections Act 2022 (voter ID), Dissolution and Calling of Parliament Act 2022, Lords reform proposals (removing hereditary peers bill 2024).",
+            "Recent change: Internal Market Act 2020, Elections Act 2022 (voter ID), Dissolution and Calling of Parliament Act 2022, House of Lords (Hereditary Peers) Act 2026 (removed the last hereditary peers).",
         ]),
         (X, [
             "Miller 2017: Supreme Court ruled ministers needed parliamentary approval to trigger Article 50 – shows the rule of law and parliamentary sovereignty.",
@@ -23,7 +23,7 @@ NOTES = [
             "Select committees: chairs elected by MPs since 2010; examples – Treasury Committee on the 2022 mini-budget, Privileges Committee report on Johnson (2023). Liaison Committee questions the PM.",
             "Opposition: Leader of the Opposition, shadow cabinet, opposition days (20 a year), Urgent Questions.",
             "Lords: defeats the government many times each session (over 100 defeats per session under Johnson/Sunak), e.g. amendments to the Rwanda bill, Illegal Migration Bill; but the Parliament Acts mean it can only delay for about a year.",
-            "Representation: MPs as delegates, trustees or party representatives (Burke's trustee model); social make-up of the Commons (2024: about 40% women, about 13% from ethnic minorities).",
+            "Representation: MPs as delegates, trustees or party representatives (Burke's trustee model); social make-up of the Commons (2024: about 40% women, about 14% from ethnic minorities).",
             "Backbenchers: Private Members' Bills (Assisted Dying Bill 2024), rebellions (Conservative rebellions over Covid restrictions), whips and the payroll vote.",
         ]),
         (X, [

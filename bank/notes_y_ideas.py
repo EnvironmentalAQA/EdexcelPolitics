@@ -63,8 +63,8 @@ NOTES = [
     D("anarchism", [
         ("In depth: core ideas and strands", [
             "Core: rejection of the state as coercive, compulsory, exploitative and corrupting; liberty; economic freedom; utopianism.",
-            "<b>Collectivist anarchism</b>: Bakunin (the state protects the propertied; revolution; collective ownership), Kropotkin (mutual aid – cooperation is natural; anarcho-communism). Goldman: the state and organised religion oppress women and the masses.",
-            "<b>Individualist anarchism</b>: Stirner (egoism; the 'union of egoists'), Proudhon (mutualism; 'property is theft' but supports possession for use), anarcho-capitalism (private provision of all services).",
+            "<b>Collectivist anarchism</b>: Bakunin (the state protects the propertied; revolution; collective ownership), Kropotkin (mutual aid – cooperation is natural; anarcho-communism), Proudhon (mutualism; 'property is theft', but he supports possession for use). Goldman: the state and organised religion oppress women and the masses.",
+            "<b>Individualist anarchism</b>: Stirner (egoism; the 'union of egoists'), anarcho-capitalism (private provision of all services).",
             "Methods: revolutionary violence, direct action, civil disobedience, education.",
         ]),
     ], ("To what extent do anarchists agree about the economy? (24)", [
@@ -93,7 +93,7 @@ NOTES = [
     D("feminism", [
         ("In depth: core ideas and strands", [
             "Core: sex and gender (Beauvoir: 'one is not born, but rather becomes, a woman'), patriarchy, the personal is political, equality and difference feminism, intersectionality.",
-            "<b>Liberal feminism</b>: equal rights through reform (Wollstonecraft, Friedan). <b>Socialist feminism</b>: patriarchy linked to capitalism (Rowbotham – women's domestic labour sustains capitalism). <b>Radical feminism</b>: patriarchy is the root of oppression (Millett – sexual politics; Gilman – economic dependence). <b>Post-modern</b> and <b>intersectional feminism</b>: hooks – race, class and gender interact; Butler – gender as performance.",
+            "<b>Liberal feminism</b>: equal rights through reform (Wollstonecraft, Friedan). <b>Socialist feminism</b>: patriarchy linked to capitalism (Rowbotham – women's domestic labour sustains capitalism; Gilman – women's economic dependence on men). <b>Radical feminism</b>: patriarchy is the root of oppression (Millett – sexual politics). <b>Post-modern</b> and <b>intersectional feminism</b>: hooks – race, class and gender interact; Butler – gender as performance.",
         ]),
     ], ("To what extent do feminists agree on patriarchy? (24)", [
         "All accept that women face inequality.",

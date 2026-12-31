@@ -80,7 +80,7 @@ QUESTIONS = [
           "3 Weighing transparency rules against reform"], title="Party funding"),
     ES("UKP-E14", "parties", "Evaluate the extent to which the Labour Party remains committed to its traditional socialist values.", [
         "1 Origins: trade unions, Clause IV (1918), Attlee's nationalisation and welfare state",
-        "2 Continuity: workers' rights (Employment Rights Bill), public ownership of rail (Great British Railways), NHS",
+        "2 Continuity: workers' rights (Employment Rights Act 2025), public ownership of rail (Great British Railways), NHS",
         "2 Change: New Labour, Clause IV rewritten 1995, Starmer's fiscal rules and acceptance of markets; two-child limit debates",
         "3 Factions: Corbyn era versus Starmer leadership"], title="Labour and socialism"),
     ES("UKP-E15", "parties", "Evaluate the extent to which the Conservative Party is still a one-nation party.", [
@@ -99,10 +99,10 @@ QUESTIONS = [
         "2 Not centre-left: coalition with Conservatives 2010–15, tuition fees, economic liberalism (Orange Book)",
         "3 2024 campaign and appeal to former Conservative voters"], d=3, title="Liberal Democrats"),
     # ================================================================ 1.3 Electoral systems
-    S("UKP-S14", "electoral-systems", "The additional member system used for the Scottish Parliament and Senedd until 2021 was designed to combine the "
+    S("UKP-S14", "electoral-systems", "The additional member system, used for the Scottish Parliament and (until the 2026 election) for the Senedd, was designed to combine the "
       "constituency link with a fairer result. Supporters say it has produced more representative bodies, more women and smaller parties, and governments "
       "that must build consensus. Critics say it creates two classes of representative, gives party leaders control over list candidates, and still produced "
-      "an SNP government close to a majority. Wales has now replaced it with a closed-list system.",
+      "an SNP majority in 2011. Wales has now replaced it with a closed-list system.",
       "AMS has been a success in the UK.", [
           "1 Features of AMS: constituency and regional list votes, d'Hondt top-up",
           "2 Proportionality, smaller parties represented, coalition and minority government (Scotland 2007, 2011 majority)",
@@ -336,7 +336,7 @@ QUESTIONS = [
     S("UKG-S13", "parliament", "Supporters of the House of Lords argue that it is an effective revising chamber. Its members include experts from medicine, law, "
       "science and business; no party has a majority; and it regularly defeats the government, forcing ministers to think again. Critics argue that an "
       "unelected chamber has no place in a democracy, that it is too large, that appointments reward party donors, and that the Commons can override it "
-      "using the Parliament Acts. The House of Lords (Hereditary Peers) Bill seeks to remove the remaining hereditary peers.",
+      "using the Parliament Acts. The House of Lords (Hereditary Peers) Act 2026 removed the last hereditary peers, but every remaining member is still unelected.",
       "the House of Lords should be replaced by an elected chamber.", [
           "1 Composition and powers; Parliament Acts 1911/1949; Salisbury Convention",
           "2 Expertise, independence (crossbenchers), defeats of the government",
@@ -344,7 +344,7 @@ QUESTIONS = [
           "3 Risk of rivalry with Commons if elected"], title="Lords reform"),
     ES("UKG-E14", "parliament", "Evaluate the extent to which backbench MPs have significant influence.", [
         "1 Roles: representation, legislation, scrutiny, select committees",
-        "2 Influence: rebellions (May's Brexit deal 2019), private members' bills (assisted dying 2025), welfare rebellion 2025",
+        "2 Influence: rebellions (May's Brexit deal 2019), private members' bills (assisted dying passed the Commons in 2025 but ran out of time in the Lords in 2026), welfare rebellion 2025",
         "2 Limits: whips, payroll vote, large majorities",
         "3 Judgement"], title="Backbench MPs"),
     ES("UKG-E15", "parliament", "Evaluate the view that the House of Commons is more powerful than the House of Lords.", [
@@ -379,7 +379,7 @@ QUESTIONS = [
       "prime ministerial power depends mainly on circumstances.", [
           "1 Formal powers: royal prerogative, patronage, agenda",
           "2 Circumstances: majority, events, party unity, media",
-          "2 Personal leadership and use of formal powers (Starmer's 2024 majority, cabinet reshuffles)",
+          "2 Personal leadership and use of formal powers (cabinet reshuffles); Starmer resigned in 2026 despite his 2024 landslide",
           "3 Judgement"], title="PM power and circumstances"),
     ES("UKG-E18", "pm-executive", "Evaluate the extent to which the cabinet is still an important part of UK government.", [
         "1 Roles of cabinet: decision-making, coordination, legitimising",
@@ -550,7 +550,7 @@ QUESTIONS = [
         "2 Conservative critique: shared culture required",
         "2 Cantle's community cohesion"], d=5, title="National identity"),
     ID("OI-M13", "multiculturalism", "To what extent do multiculturalists agree about the role of the state?", [
-        "1 Liberal: neutral state, minority rights (Kymlicka)",
+        "1 Liberal: minority rights within liberal limits, because no state is culturally neutral (Kymlicka)",
         "1 Pluralist: active state support (Parekh)",
         "2 Cantle: state promotes cohesion",
         "2 Cosmopolitan: global citizenship"], title="Multiculturalism and the state"),
