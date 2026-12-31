@@ -233,6 +233,17 @@ def hlines(page):
     return sorted(set(round(y, 1) for y in ys))
 
 
+# Mark schemes whose question numbers are not bold or not in the usual column: (page, y) where each question starts, read by eye.
+MS_STARTS = {
+    "01-MS-JUN22": {1: (4, 115), 2: (16, 60), 3: (27, 60)},
+    "01-MS-OCT21": {1: (4, 195), 2: (12, 60), 3: (22, 58)},
+    "02-MS-OCT21": {1: (4, 95), 2: (16, 452), 3: (30, 90), 4: (36, 304), 5: (43, 304), 6: (51, 28), 7: (58, 28)},
+    "3A-MS-OCT20": {2: (10, 80)},
+    "3A-MS-OCT21": {1: (3, 60), 2: (8, 60), 3: (11, 60)},
+    "3A-MS-JUN22": {1: (4, 58), 2: (7, 60), 3: (11, 60)},
+}
+
+
 def parse_ms(path):
     """Mark-scheme rows: (page, row_top, q, 0) for the first row of each question (bold "4 (a)" in the Question column)."""
     doc = pymupdf.open(path)
@@ -258,6 +269,8 @@ def parse_ms(path):
             above = [y for y in hl if y < l["y"] - 1]
             top = above[-1] if above else l["y"] - 8
             labels.append((pn, top, q, 0))
+    fixed = MS_STARTS.get(os.path.basename(path)[9:-4], {})
+    labels = sorted([l for l in labels if l[2] not in fixed] + [(pn, y, q, 0) for q, (pn, y) in fixed.items()], key=lambda l: l[2])
     n = len(doc)
     doc.close()
     return labels, n
@@ -367,7 +380,7 @@ def regions(doc, start, stop, top_default=45, skip_blank=True):
     """start/stop = (page, y); stop None = to the end marker / document end."""
     out = []
     pn0, y0 = start
-    pn1, y1 = stop if stop else (min(pn0 + 6, len(doc) - 1), None)
+    pn1, y1 = stop if stop else (min(pn0 + 15, len(doc) - 1), None)
     for pn in range(pn0, pn1 + 1):
         page = doc[pn]
         ls = lines_of(page)
@@ -420,6 +433,16 @@ def blank_answer_lines(img, page, clip, zoom):
                 continue
             dr.rectangle([(x0 - clip.x0) * zoom - 2, (y0 - clip.y0) * zoom - 2, (x1 - clip.x0) * zoom + 2, (y1 - clip.y0) * zoom + 2], fill=255)
     return img, left
+
+
+def ms_tail(doc, regs):
+    """The last question has no next question to stop it: end at the transcript, grid or back page that follows the mark scheme."""
+    for i, (pn, _, _) in enumerate(regs):
+        t = re.sub(r"\s+", " ", doc[pn].get_text()).strip()
+        if i and (len(t) < 40 or re.search(r"Assessment objectives? (?:grid|mapping|coverage)|Copyright information", t, re.I)
+                  or re.search(r"Trans?cri?pt|^Pearson Education Limited|^Edexcel and BTEC|^Oxford Cambridge and RSA|^OCR \(|contact us", t[:400], re.I)):
+            return regs[:i]
+    return regs
 
 
 def render(doc, regs, path, x0=X0, x1=X1, zoom=1.5, extra=None, extra_label="", nolines=False):
@@ -621,7 +644,7 @@ def main():
                         sp = (later[0][0], later[0][1] + 6) if later else None
                         mregs = regions(msdoc, st, sp, top_default=40, skip_blank=False)
                         if not later:   # last question: stop at the end of the table on its last page
-                            mregs = mregs[:4]
+                            mregs = ms_tail(msdoc, mregs)
                         if crops:
                             item["ms_img"] = f"{item['id']}-ms.png"
                             item["ms_size"] = render(msdoc, mregs, os.path.join(IMG, item["ms_img"]), x0=30, x1=max(msdoc[g[0]].rect.width for g in mregs or [(0,)]) - 25, zoom=1.3)
