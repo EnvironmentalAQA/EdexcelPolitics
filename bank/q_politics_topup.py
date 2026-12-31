@@ -11,7 +11,7 @@ QUESTIONS = [
         "3 Judgement"], title="Pressure groups and democracy"),
     S("UKP-S18", "parties", "Recent elections suggest the UK is moving away from two-party politics. In 2024 Labour won a landslide of seats on about 34% of the vote, "
       "while Reform UK, the Liberal Democrats and the Greens together won about a third of the votes. Smaller parties now run devolved governments and many councils. "
-      "Yet Labour and the Conservatives still won the great majority of seats, and only they have formed UK governments since 1945. First-past-the-post continues "
+      "Yet Labour and the Conservatives still won the great majority of seats, and only they have led UK governments since 1945. First-past-the-post continues "
       "to reward the two largest parties and punish those whose support is evenly spread.",
       "the UK now has a multi-party system.", [
           "1 Definitions: two-party, dominant-party and multi-party systems",
@@ -73,11 +73,11 @@ QUESTIONS = [
         "2 Agreement: equality as a goal",
         "2 Disagreement: reformist versus revolutionary; postmodern / intersectional (hooks)"], title="Feminism and the state"),
     ID("OI-M16", "multiculturalism", "To what extent do multiculturalists agree about national identity?", [
-        "1 Liberal (Kymlicka), pluralist (Parekh), cosmopolitan (Modood on difference)",
+        "1 Liberal (Kymlicka), pluralist (Parekh; Modood on an inclusive national identity), cosmopolitan (Waldron)",
         "2 Agreement: diversity is positive, recognition of minorities",
         "2 Disagreement: shared civic identity versus deep diversity; cosmopolitan mixing"], title="Multiculturalism and identity"),
     ID("OI-N16", "nationalism", "To what extent is nationalism a progressive ideology?", [
-        "1 Liberal (Mazzini), anti-colonial (Garvey), conservative (Herder / Maurras) and expansionist nationalism",
+        "1 Liberal (Mazzini), anti-colonial (Garvey), cultural (Herder), conservative and expansionist (Maurras) nationalism",
         "2 Progressive: self-determination, liberation from empire, democracy",
         "2 Regressive: chauvinism, racialism, expansion (Maurras)"], title="Progressive nationalism"),
     # ================================================================ Paper 3A: USA
@@ -86,7 +86,7 @@ QUESTIONS = [
         "2 UK: statute, common law, conventions, authoritative works, treaties",
         "2 Consequences for entrenchment and judicial power"], title="Constitutional sources"),
     A("US-A19", "us-congress", "Analyse the differences between the powers of the US Senate and the UK House of Lords.", [
-        "1 Senate elected, co-equal; Lords appointed / hereditary, subordinate (Parliament Acts)",
+        "1 Senate elected, co-equal; Lords appointed (last hereditary peers removed in 2026), subordinate (Parliament Acts)",
         "2 Senate exclusive powers: confirmation, ratification of treaties, impeachment trials",
         "2 Structural theory: separation of powers versus fusion; cultural theory: legitimacy of election"], title="Senate and Lords"),
     ES("US-E25", "us-presidency", "Evaluate the view that the US president is more powerful in foreign policy than domestic policy.", [
@@ -126,7 +126,7 @@ QUESTIONS = [
     X("GP-X23", "global-governance-hr-env", "Examine the strengths and weaknesses of the Paris Agreement compared with the Kyoto Protocol.", [
         "1 Kyoto: binding targets for developed states only",
         "2 Paris: nationally determined contributions for all states, five-year reviews",
-        "2 Weaknesses: Paris not binding, withdrawals; Kyoto excluded major emitters"], title="Kyoto and Paris"),
+        "2 Weaknesses: Paris targets not legally binding, withdrawals; Kyoto excluded major emitters"], title="Kyoto and Paris"),
     ES("GP-E30", "power-developments", "Evaluate the extent to which the world is now multipolar.", [
         "1 Unipolar, bipolar and multipolar orders",
         "2 Multipolar: rise of China, India, BRICS expansion, Russia's military role",
